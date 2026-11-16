@@ -1,0 +1,11 @@
+@Mujahidul-Islam_IT-Officer_IT.xml is the speccy file for pc configuration. There are lot of information about the pc. The filename contains the Employee name then his role or designation then the Department. I want to make a managment web application using MERN STACK where I can see and manage everything. 
+What will be on this application?
+There will be profiles for each employee who has the pc. I mean the pc information will be gathered from the speccy file. There should be options to manage the profiles or users from the admin panel.
+I need the total IP Management options on this application. I mean Total used IP's, Their MAC Addresses, Free IP's etc. Add the options to set the speed limits on that ip ranges on this application etc.
+Then there should be options to add device types for the ip used. I mean there should be routers and attendancne devices which consumes IP addresses.
+
+Then We need to options for managing and tracing the pc maintenance, ups (necessary equipments related to with that pc). We need uniqe identifier for the equipments with barcodes. which will be stored on the application and also printed on stickers on that pc with a minimum specs with that number and the user name. Also we will make docs for each pc and a "IT Service Acknowledge" Form to track them physically also. The main target is to get signatures and make every step and equipment replace and servicing transparent for smooth IT operation. So we will need two docs for each pc. One is for the pc specs with details and other is "IT Service Acknowledge" form where we can writedown the parts, equipments or service repaired, replaced or services easily with SN (Serial No if necessary) with that employee or that users signatures. We need signatures for individual parts or service. So design that form neatly and spaceworthy. 
+On the application we need options to setup the company name,address, logo, tagline etc to show them on the documents. On the bottom it will show the Developer name with the company. Developer name "Mujahidul Islam", Role: IT Officer (IT Engineering), Contact No: 01608864209 etc on the bottom of each docs.
+We will use a logo of the developer company.
+
+Finally we should be able to export the docs on a excel workbook on different different sheets (where necessary).
