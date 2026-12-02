@@ -1,0 +1,2809 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<speccydata version="1.34.084" formatversion="2.0" languageID="0" time="20261124T055514" localtime="20261124T115514+0600">
+	<mainsection title="Summary">
+		<section title="Operating System" id="1">
+			<entry title="Windows 10 Pro 64-bit" value="" />
+		</section>
+		<section title="CPU" id="2">
+			<entry title="Intel Core 2 Duo E7300 @ 2.66GHz" value="50 °C" />
+			<entry title="Wolfdale 45nm Technology" value="" />
+		</section>
+		<section title="RAM" id="3">
+			<entry title="4.00GB Dual-Channel DDR2 @ 332MHz (5-5-5-15)" value="" />
+		</section>
+		<section title="Motherboard" id="4">
+			<entry value="" />
+		</section>
+		<section title="Graphics" id="5">
+			<entry title="PHL 206V6 (1440x900@60Hz)" value="" />
+			<entry title="Intel G41 Express Chipset (Intel)" value="" />
+		</section>
+		<section title="Storage" id="6">
+			<entry title="119GB P3-128 ATA Device (SATA (SSD))" value="42 °C" />
+		</section>
+		<section title="Optical Drives" id="7">
+			<entry title="No optical disk drives detected" value="" />
+		</section>
+		<section title="Audio" id="8">
+			<entry title="High Definition Audio Device" value="" />
+		</section>
+	</mainsection>
+	<mainsection title="Operating System" id="1">
+		<entry>
+			<entry title="Model" value="Windows 10" />
+			<entry title="Edition" value="Pro" />
+			<entry title="Architecture" value="64-bit" />
+			<entry title="Service Pack" value="" />
+		</entry>
+		<entry value="Computer type: Desktop" />
+		<entry value="Installation Date: 8/9/2025 3:11:57 PM" />
+		<section title="Windows Security Center">
+			<entry title="User Account Control (UAC)" value="Enabled" />
+			<entry title="Notify level" value="2 - Default" />
+			<entry title="Firewall" value="Enabled" />
+		</section>
+		<section title="Windows Update">
+			<entry title="AutoUpdate" value="Not configured" />
+		</section>
+		<section title="Windows Defender">
+			<entry title="Windows Defender" value="Enabled" />
+		</section>
+		<section title="Antivirus">
+			<entry title="Antivirus" value="Enabled" />
+			<entry title="Display Name" value="Windows Defender" />
+			<entry title="Virus Signature Database" value="Up to date" />
+		</section>
+		<section title=".NET Frameworks installed">
+			<entry title="v4.8 Full" value="" />
+			<entry title="v4.8 Client" value="" />
+			<entry title="v3.5 SP1" value="" />
+			<entry title="v3.0 SP2" value="" />
+			<entry title="v2.0 SP2" value="" />
+		</section>
+		<section title="Internet Explorer">
+			<entry title="Version" value="11.3636.19041.0" />
+		</section>
+		<section title="PowerShell">
+			<entry title="Version" value="5.1.19041.1" />
+		</section>
+		<section title="Environment Variables">
+			<entry title="USERPROFILE" value="C:\Users\MONIR" />
+			<entry title="SystemRoot" value="C:\WINDOWS" />
+			<section title="User Variables">
+				<entry title="OneDrive" value="C:\Users\MONIR\OneDrive" />
+				<entry title="Path" value="C:\Users\MONIR\AppData\Local\Microsoft\WindowsApps" />
+				<entry title="TEMP" value="C:\Users\MONIR\AppData\Local\Temp" />
+				<entry title="TMP" value="C:\Users\MONIR\AppData\Local\Temp" />
+			</section>
+			<section title="Machine Variables">
+				<entry title="ComSpec" value="C:\WINDOWS\system32\cmd.exe" />
+				<entry title="DriverData" value="C:\Windows\System32\Drivers\DriverData" />
+				<entry title="NUMBER_OF_PROCESSORS" value="2" />
+				<entry title="OS" value="Windows_NT" />
+				<entry title="Path" value="C:\WINDOWS\system32" />
+				<entry value="C:\WINDOWS" />
+				<entry value="C:\WINDOWS\System32\Wbem" />
+				<entry value="C:\WINDOWS\System32\WindowsPowerShell\v1.0\" />
+				<entry value="C:\WINDOWS\System32\OpenSSH\" />
+				<entry title="PATHEXT" value=".COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC" />
+				<entry title="PROCESSOR_ARCHITECTURE" value="AMD64" />
+				<entry title="PROCESSOR_IDENTIFIER" value="Intel64 Family 6 Model 23 Stepping 6, GenuineIntel" />
+				<entry title="PROCESSOR_LEVEL" value="6" />
+				<entry title="PROCESSOR_REVISION" value="1706" />
+				<entry title="PSModulePath" value="C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules\" />
+				<entry title="TEMP" value="C:\WINDOWS\TEMP" />
+				<entry title="TMP" value="C:\WINDOWS\TEMP" />
+				<entry title="USERNAME" value="SYSTEM" />
+				<entry title="windir" value="C:\WINDOWS" />
+			</section>
+		</section>
+		<section title="Power Profile">
+			<entry title="Active power scheme" value="Balanced" />
+			<entry title="Hibernation" value="Enabled" />
+			<entry title="Turn Off Monitor after: (On AC Power)" value="Never" />
+			<entry title="Turn Off Hard Disk after: (On AC Power)" value="20 min" />
+			<entry title="Suspend after: (On AC Power)" value="Never" />
+			<entry title="Screen saver" value="Disabled" />
+		</section>
+		<section title="Uptime">
+			<section title="Current Session">
+				<entry title="Current Time" value="11/24/2026 11:55:14 AM" />
+				<entry title="Current Uptime" value="3,143 sec (0d, 00h, 52m, 23s)" />
+				<entry title="Last Boot Time" value="11/24/2026 11:02:51 AM" />
+			</section>
+		</section>
+		<section title="Services">
+			<entry title="Running" value="Application Information" />
+			<entry title="Running" value="AppX Deployment Service (AppXSVC)" />
+			<entry title="Running" value="AVCTP service" />
+			<entry title="Running" value="Background Tasks Infrastructure Service" />
+			<entry title="Running" value="Base Filtering Engine" />
+			<entry title="Running" value="Bluetooth Audio Gateway Service" />
+			<entry title="Running" value="Bluetooth Support Service" />
+			<entry title="Running" value="Capability Access Manager Service" />
+			<entry title="Running" value="Clipboard User Service_548e6" />
+			<entry title="Running" value="CNG Key Isolation" />
+			<entry title="Running" value="COM+ Event System" />
+			<entry title="Running" value="Computer Browser" />
+			<entry title="Running" value="Connected Devices Platform Service" />
+			<entry title="Running" value="Connected Devices Platform User Service_548e6" />
+			<entry title="Running" value="Connected User Experiences and Telemetry" />
+			<entry title="Running" value="CoreMessaging" />
+			<entry title="Running" value="Credential Manager" />
+			<entry title="Running" value="Cryptographic Services" />
+			<entry title="Running" value="Data Usage" />
+			<entry title="Running" value="DCOM Server Process Launcher" />
+			<entry title="Running" value="Delivery Optimization" />
+			<entry title="Running" value="Device Association Service" />
+			<entry title="Running" value="DHCP Client" />
+			<entry title="Running" value="Diagnostic Policy Service" />
+			<entry title="Running" value="Diagnostic Service Host" />
+			<entry title="Running" value="Diagnostic System Host" />
+			<entry title="Running" value="Display Policy Service" />
+			<entry title="Running" value="Distributed Link Tracking Client" />
+			<entry title="Running" value="DNS Client" />
+			<entry title="Running" value="Function Discovery Provider Host" />
+			<entry title="Running" value="Function Discovery Resource Publication" />
+			<entry title="Running" value="Geolocation Service" />
+			<entry title="Running" value="Group Policy Client" />
+			<entry title="Running" value="Human Interface Device Service" />
+			<entry title="Running" value="IP Helper" />
+			<entry title="Running" value="Local Session Manager" />
+			<entry title="Running" value="Microsoft Defender Antivirus Network Inspection Service" />
+			<entry title="Running" value="Microsoft Defender Antivirus Service" />
+			<entry title="Running" value="Microsoft Defender Core Service" />
+			<entry title="Running" value="Microsoft Office Click-to-Run Service" />
+			<entry title="Running" value="Microsoft Store Install Service" />
+			<entry title="Running" value="Network Connected Devices Auto-Setup" />
+			<entry title="Running" value="Network Connection Broker" />
+			<entry title="Running" value="Network List Service" />
+			<entry title="Running" value="Network Location Awareness" />
+			<entry title="Running" value="Network Setup Service" />
+			<entry title="Running" value="Network Store Interface Service" />
+			<entry title="Running" value="Optimize drives" />
+			<entry title="Running" value="Peer Name Resolution Protocol" />
+			<entry title="Running" value="Peer Networking Identity Manager" />
+			<entry title="Running" value="Phone Service" />
+			<entry title="Running" value="Plug and Play" />
+			<entry title="Running" value="Portable Device Enumerator Service" />
+			<entry title="Running" value="Power" />
+			<entry title="Running" value="Print Spooler" />
+			<entry title="Running" value="Program Compatibility Assistant Service" />
+			<entry title="Running" value="Radio Management Service" />
+			<entry title="Running" value="Remote Access Connection Manager" />
+			<entry title="Running" value="Remote Procedure Call (RPC)" />
+			<entry title="Running" value="RPC Endpoint Mapper" />
+			<entry title="Running" value="RustDesk Service" />
+			<entry title="Running" value="Secure Socket Tunneling Protocol Service" />
+			<entry title="Running" value="Security Accounts Manager" />
+			<entry title="Running" value="Security Center" />
+			<entry title="Running" value="Server" />
+			<entry title="Running" value="Shell Hardware Detection" />
+			<entry title="Running" value="SSDP Discovery" />
+			<entry title="Running" value="State Repository Service" />
+			<entry title="Running" value="Storage Service" />
+			<entry title="Running" value="Sync Host_548e6" />
+			<entry title="Running" value="SysMain" />
+			<entry title="Running" value="System Event Notification Service" />
+			<entry title="Running" value="System Events Broker" />
+			<entry title="Running" value="Task Scheduler" />
+			<entry title="Running" value="TCP/IP NetBIOS Helper" />
+			<entry title="Running" value="Themes" />
+			<entry title="Running" value="Time Broker" />
+			<entry title="Running" value="Touch Keyboard and Handwriting Panel Service" />
+			<entry title="Running" value="UltraViewer Service" />
+			<entry title="Running" value="Update Orchestrator Service" />
+			<entry title="Running" value="User Manager" />
+			<entry title="Running" value="User Profile Service" />
+			<entry title="Running" value="Web Account Manager" />
+			<entry title="Running" value="Windows Audio" />
+			<entry title="Running" value="Windows Audio Endpoint Builder" />
+			<entry title="Running" value="Windows Connection Manager" />
+			<entry title="Running" value="Windows Defender Firewall" />
+			<entry title="Running" value="Windows Event Log" />
+			<entry title="Running" value="Windows Font Cache Service" />
+			<entry title="Running" value="Windows License Manager Service" />
+			<entry title="Running" value="Windows Management Instrumentation" />
+			<entry title="Running" value="Windows Push Notifications System Service" />
+			<entry title="Running" value="Windows Push Notifications User Service_548e6" />
+			<entry title="Running" value="Windows Search" />
+			<entry title="Running" value="Windows Security Service" />
+			<entry title="Running" value="Windows Update" />
+			<entry title="Running" value="Windows Update Medic Service" />
+			<entry title="Running" value="WinHTTP Web Proxy Auto-Discovery Service" />
+			<entry title="Running" value="Workstation" />
+			<entry title="Stopped" value="ActiveX Installer (AxInstSV)" />
+			<entry title="Stopped" value="Agent Activation Runtime_548e6" />
+			<entry title="Stopped" value="AllJoyn Router Service" />
+			<entry title="Stopped" value="App Readiness" />
+			<entry title="Stopped" value="Application Identity" />
+			<entry title="Stopped" value="Application Layer Gateway Service" />
+			<entry title="Stopped" value="Application Management" />
+			<entry title="Stopped" value="AssignedAccessManager Service" />
+			<entry title="Stopped" value="Auto Time Zone Updater" />
+			<entry title="Stopped" value="Background Intelligent Transfer Service" />
+			<entry title="Stopped" value="BitLocker Drive Encryption Service" />
+			<entry title="Stopped" value="Block Level Backup Engine Service" />
+			<entry title="Stopped" value="Bluetooth User Support Service_548e6" />
+			<entry title="Stopped" value="BranchCache" />
+			<entry title="Stopped" value="CaptureService_548e6" />
+			<entry title="Stopped" value="Cellular Time" />
+			<entry title="Stopped" value="Certificate Propagation" />
+			<entry title="Stopped" value="Client License Service (ClipSVC)" />
+			<entry title="Stopped" value="COM+ System Application" />
+			<entry title="Stopped" value="ConsentUX_548e6" />
+			<entry title="Stopped" value="Contact Data_548e6" />
+			<entry title="Stopped" value="CredentialEnrollmentManagerUserSvc_548e6" />
+			<entry title="Stopped" value="Data Sharing Service" />
+			<entry title="Stopped" value="Declared Configuration(DC) service" />
+			<entry title="Stopped" value="Device Install Service" />
+			<entry title="Stopped" value="Device Management Enrollment Service" />
+			<entry title="Stopped" value="Device Management Wireless Application Protocol (WAP) Push message Routing Service" />
+			<entry title="Stopped" value="Device Setup Manager" />
+			<entry title="Stopped" value="DeviceAssociationBroker_548e6" />
+			<entry title="Stopped" value="DevicePicker_548e6" />
+			<entry title="Stopped" value="DevicesFlow_548e6" />
+			<entry title="Stopped" value="DevQuery Background Discovery Broker" />
+			<entry title="Stopped" value="Diagnostic Execution Service" />
+			<entry title="Stopped" value="DialogBlockingService" />
+			<entry title="Stopped" value="Display Enhancement Service" />
+			<entry title="Stopped" value="Distributed Transaction Coordinator" />
+			<entry title="Stopped" value="Downloaded Maps Manager" />
+			<entry title="Stopped" value="Embedded Mode" />
+			<entry title="Stopped" value="Encrypting File System (EFS)" />
+			<entry title="Stopped" value="Enterprise App Management Service" />
+			<entry title="Stopped" value="Extensible Authentication Protocol" />
+			<entry title="Stopped" value="Fax" />
+			<entry title="Stopped" value="File History Service" />
+			<entry title="Stopped" value="FileSyncHelper" />
+			<entry title="Stopped" value="GameDVR and Broadcast User Service_548e6" />
+			<entry title="Stopped" value="GameInput Service" />
+			<entry title="Stopped" value="GraphicsPerfSvc" />
+			<entry title="Stopped" value="HV Host Service" />
+			<entry title="Stopped" value="Hyper-V Data Exchange Service" />
+			<entry title="Stopped" value="Hyper-V Guest Service Interface" />
+			<entry title="Stopped" value="Hyper-V Guest Shutdown Service" />
+			<entry title="Stopped" value="Hyper-V Heartbeat Service" />
+			<entry title="Stopped" value="Hyper-V PowerShell Direct Service" />
+			<entry title="Stopped" value="Hyper-V Remote Desktop Virtualization Service" />
+			<entry title="Stopped" value="Hyper-V Time Synchronization Service" />
+			<entry title="Stopped" value="Hyper-V Volume Shadow Copy Requestor" />
+			<entry title="Stopped" value="IKE and AuthIP IPsec Keying Modules" />
+			<entry title="Stopped" value="Internet Connection Sharing (ICS)" />
+			<entry title="Stopped" value="IObit Uninstaller Service" />
+			<entry title="Stopped" value="IP Translation Configuration Service" />
+			<entry title="Stopped" value="IPsec Policy Agent" />
+			<entry title="Stopped" value="KtmRm for Distributed Transaction Coordinator" />
+			<entry title="Stopped" value="Language Experience Service" />
+			<entry title="Stopped" value="Link-Layer Topology Discovery Mapper" />
+			<entry title="Stopped" value="Local Profile Assistant Service" />
+			<entry title="Stopped" value="McpManagementService" />
+			<entry title="Stopped" value="MessagingService_548e6" />
+			<entry title="Stopped" value="Microsoft Diagnostics Hub Standard Collector Service" />
+			<entry title="Stopped" value="Microsoft Account Sign-in Assistant" />
+			<entry title="Stopped" value="Microsoft App-V Client" />
+			<entry title="Stopped" value="Microsoft Cloud Identity Service" />
+			<entry title="Stopped" value="Microsoft Copilot Elevation Service (MicrosoftCopilotElevationService)" />
+			<entry title="Stopped" value="Microsoft Edge Elevation Service (MicrosoftEdgeElevationService)" />
+			<entry title="Stopped" value="Microsoft Edge Update Service (edgeupdate)" />
+			<entry title="Stopped" value="Microsoft Edge Update Service (edgeupdatem)" />
+			<entry title="Stopped" value="Microsoft iSCSI Initiator Service" />
+			<entry title="Stopped" value="Microsoft Keyboard Filter" />
+			<entry title="Stopped" value="Microsoft Passport" />
+			<entry title="Stopped" value="Microsoft Passport Container" />
+			<entry title="Stopped" value="Microsoft Software Shadow Copy Provider" />
+			<entry title="Stopped" value="Microsoft Storage Spaces SMP" />
+			<entry title="Stopped" value="Microsoft Update Health Service" />
+			<entry title="Stopped" value="Microsoft Windows SMS Router Service." />
+			<entry title="Stopped" value="Natural Authentication" />
+			<entry title="Stopped" value="Net.Tcp Port Sharing Service" />
+			<entry title="Stopped" value="Netlogon" />
+			<entry title="Stopped" value="Network Connections" />
+			<entry title="Stopped" value="Network Connectivity Assistant" />
+			<entry title="Stopped" value="Offline Files" />
+			<entry title="Stopped" value="OneDrive Updater Service" />
+			<entry title="Stopped" value="OpenSSH Authentication Agent" />
+			<entry title="Stopped" value="Parental Controls" />
+			<entry title="Stopped" value="Payments and NFC/SE Manager" />
+			<entry title="Stopped" value="Peer Networking Grouping" />
+			<entry title="Stopped" value="Performance Counter DLL Host" />
+			<entry title="Stopped" value="Performance Logs &amp; Alerts" />
+			<entry title="Stopped" value="PNRP Machine Name Publication Service" />
+			<entry title="Stopped" value="Printer Extensions and Notifications" />
+			<entry title="Stopped" value="PrintWorkflow_548e6" />
+			<entry title="Stopped" value="Problem Reports Control Panel Support" />
+			<entry title="Stopped" value="Quality Windows Audio Video Experience" />
+			<entry title="Stopped" value="Recommended Troubleshooting Service" />
+			<entry title="Stopped" value="Remote Access Auto Connection Manager" />
+			<entry title="Stopped" value="Remote Desktop Configuration" />
+			<entry title="Stopped" value="Remote Desktop Services" />
+			<entry title="Stopped" value="Remote Desktop Services UserMode Port Redirector" />
+			<entry title="Stopped" value="Remote Procedure Call (RPC) Locator" />
+			<entry title="Stopped" value="Remote Registry" />
+			<entry title="Stopped" value="Retail Demo Service" />
+			<entry title="Stopped" value="Routing and Remote Access" />
+			<entry title="Stopped" value="Secondary Logon" />
+			<entry title="Stopped" value="Sensor Data Service" />
+			<entry title="Stopped" value="Sensor Monitoring Service" />
+			<entry title="Stopped" value="Sensor Service" />
+			<entry title="Stopped" value="Shared PC Account Manager" />
+			<entry title="Stopped" value="Smart Card" />
+			<entry title="Stopped" value="Smart Card Device Enumeration Service" />
+			<entry title="Stopped" value="Smart Card Removal Policy" />
+			<entry title="Stopped" value="SNMP Trap" />
+			<entry title="Stopped" value="Software Protection" />
+			<entry title="Stopped" value="Spatial Data Service" />
+			<entry title="Stopped" value="Spot Verifier" />
+			<entry title="Stopped" value="Still Image Acquisition Events" />
+			<entry title="Stopped" value="Storage Tiers Management" />
+			<entry title="Stopped" value="Telephony" />
+			<entry title="Stopped" value="Udk User Service_548e6" />
+			<entry title="Stopped" value="UPnP Device Host" />
+			<entry title="Stopped" value="User Data Access_548e6" />
+			<entry title="Stopped" value="User Data Storage_548e6" />
+			<entry title="Stopped" value="User Experience Virtualization Service" />
+			<entry title="Stopped" value="Virtual Disk" />
+			<entry title="Stopped" value="Volume Shadow Copy" />
+			<entry title="Stopped" value="Volumetric Audio Compositor Service" />
+			<entry title="Stopped" value="WalletService" />
+			<entry title="Stopped" value="WarpJITSvc" />
+			<entry title="Stopped" value="WebClient" />
+			<entry title="Stopped" value="Wi-Fi Direct Services Connection Manager Service" />
+			<entry title="Stopped" value="Windows Backup" />
+			<entry title="Stopped" value="Windows Biometric Service" />
+			<entry title="Stopped" value="Windows Camera Frame Server" />
+			<entry title="Stopped" value="Windows Connect Now - Config Registrar" />
+			<entry title="Stopped" value="Windows Defender Advanced Threat Protection Service" />
+			<entry title="Stopped" value="Windows Encryption Provider Host Service" />
+			<entry title="Stopped" value="Windows Error Reporting Service" />
+			<entry title="Stopped" value="Windows Event Collector" />
+			<entry title="Stopped" value="Windows Image Acquisition (WIA)" />
+			<entry title="Stopped" value="Windows Insider Service" />
+			<entry title="Stopped" value="Windows Installer" />
+			<entry title="Stopped" value="Windows Management Service" />
+			<entry title="Stopped" value="Windows Media Player Network Sharing Service" />
+			<entry title="Stopped" value="Windows Mixed Reality OpenXR Service" />
+			<entry title="Stopped" value="Windows Mobile Hotspot Service" />
+			<entry title="Stopped" value="Windows Modules Installer" />
+			<entry title="Stopped" value="Windows Perception Service" />
+			<entry title="Stopped" value="Windows Perception Simulation Service" />
+			<entry title="Stopped" value="Windows Presentation Foundation Font Cache 3.0.0.0" />
+			<entry title="Stopped" value="Windows PushToInstall Service" />
+			<entry title="Stopped" value="Windows Remote Management (WS-Management)" />
+			<entry title="Stopped" value="Windows Time" />
+			<entry title="Stopped" value="Wired AutoConfig" />
+			<entry title="Stopped" value="WLAN AutoConfig" />
+			<entry title="Stopped" value="WMI Performance Adapter" />
+			<entry title="Stopped" value="Work Folders" />
+			<entry title="Stopped" value="WWAN AutoConfig" />
+			<entry title="Stopped" value="Xbox Accessory Management Service" />
+			<entry title="Stopped" value="Xbox Live Auth Manager" />
+			<entry title="Stopped" value="Xbox Live Game Save" />
+			<entry title="Stopped" value="Xbox Live Networking Service" />
+		</section>
+		<section title="TimeZone">
+			<entry title="TimeZone" value="GMT +6:00 Hours" />
+			<entry title="Language" value="English (United States)" />
+			<entry title="Location" value="United States" />
+			<entry title="Format" value="English (United States)" />
+			<entry title="Currency" value="$" />
+			<entry title="Date Format" value="M/d/yyyy" />
+			<entry title="Time Format" value="h:mm:ss tt" />
+		</section>
+		<section title="Scheduler">
+			<entry title="11/24/2026 12:34 PM;" value="MicrosoftEdgeUpdateTaskMachineUA" />
+			<entry title="11/24/2026 2:31 PM;" value="Opera scheduled assistant Autoupdate 1774672437" />
+			<entry title="11/24/2026 2:31 PM;" value="Opera scheduled Autoupdate 1754461948" />
+			<entry title="11/24/2026 3:04 PM;" value="MicrosoftEdgeUpdateTaskMachineCore" />
+			<entry title="11/24/2026 3:35 PM;" value="OneDrive Reporting Task-S-1-5-21-4191619921-3762429121-783380148-1002" />
+			<entry title="11/24/2026 3:36 PM;" value="OneDrive Per-Machine Standalone Update Task" />
+			<entry value="IObit BF2026Sale (One-time)" />
+			<entry value="OneDrive Startup Task-S-1-5-21-4191619921-3762429121-783380148-1002" />
+			<entry value="Uninstaller_SkipUac_MONIR" />
+		</section>
+		<section title="Hotfixes">
+			<section title="Installed" />
+			<section title="Not Installed" />
+		</section>
+		<section title="System Folders">
+			<entry title="Application Data" value="C:\ProgramData" />
+			<entry title="Cookies" value="C:\Users\MONIR\AppData\Local\Microsoft\Windows\INetCookies" />
+			<entry title="Desktop" value="C:\Users\MONIR\Desktop" />
+			<entry title="Documents" value="C:\Users\Public\Documents" />
+			<entry title="Fonts" value="C:\WINDOWS\Fonts" />
+			<entry title="Global Favorites" value="C:\Users\MONIR\Favorites" />
+			<entry title="Internet History" value="C:\Users\MONIR\AppData\Local\Microsoft\Windows\History" />
+			<entry title="Local Application Data" value="C:\Users\MONIR\AppData\Local" />
+			<entry title="Music" value="C:\Users\Public\Music" />
+			<entry title="Path for burning CD" value="C:\Users\MONIR\AppData\Local\Microsoft\Windows\Burn\Burn" />
+			<entry title="Physical Desktop" value="C:\Users\MONIR\Desktop" />
+			<entry title="Pictures" value="C:\Users\Public\Pictures" />
+			<entry title="Program Files" value="C:\Program Files" />
+			<entry title="Public Desktop" value="C:\Users\Public\Desktop" />
+			<entry title="Start Menu" value="C:\ProgramData\Microsoft\Windows\Start Menu" />
+			<entry title="Start Menu Programs" value="C:\ProgramData\Microsoft\Windows\Start Menu\Programs" />
+			<entry title="Startup" value="C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup" />
+			<entry title="Templates" value="C:\ProgramData\Microsoft\Windows\Templates" />
+			<entry title="Temporary Internet Files" value="C:\Users\MONIR\AppData\Local\Microsoft\Windows\INetCache" />
+			<entry title="User Favorites" value="C:\Users\MONIR\Favorites" />
+			<entry title="Videos" value="C:\Users\Public\Videos" />
+			<entry title="Windows Directory" value="C:\WINDOWS" />
+			<entry title="Windows/System" value="C:\WINDOWS\system32" />
+		</section>
+		<section title="Process List">
+			<section title="AggregatorHost.exe">
+				<entry title="Process ID" value="5748" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\AggregatorHost.exe" />
+				<entry title="Memory Usage" value="5.76 MB" />
+				<entry title="Peak Memory Usage" value="6.88 MB" />
+			</section>
+			<section title="ApplicationFrameHost.exe">
+				<entry title="Process ID" value="2052" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\ApplicationFrameHost.exe" />
+				<entry title="Memory Usage" value="27 MB" />
+				<entry title="Peak Memory Usage" value="28 MB" />
+			</section>
+			<section title="audiodg.exe">
+				<entry title="Process ID" value="8276" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\audiodg.exe" />
+				<entry title="Memory Usage" value="13 MB" />
+				<entry title="Peak Memory Usage" value="14 MB" />
+			</section>
+			<section title="browser_assistant.exe">
+				<entry title="Process ID" value="9764" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Users\MONIR\AppData\Local\Programs\Opera\assistant\browser_assistant.exe" />
+				<entry title="Memory Usage" value="8.80 MB" />
+				<entry title="Peak Memory Usage" value="9.49 MB" />
+			</section>
+			<section title="browser_assistant.exe">
+				<entry title="Process ID" value="6740" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Users\MONIR\AppData\Local\Programs\Opera\assistant\browser_assistant.exe" />
+				<entry title="Memory Usage" value="19 MB" />
+				<entry title="Peak Memory Usage" value="21 MB" />
+			</section>
+			<section title="CNAB5RPD.EXE">
+				<entry title="Process ID" value="5976" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\CNAB5RPD.EXE" />
+				<entry title="Memory Usage" value="3.78 MB" />
+				<entry title="Peak Memory Usage" value="4.56 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="9888" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="5.88 MB" />
+				<entry title="Peak Memory Usage" value="19 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="10136" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="3.99 MB" />
+				<entry title="Peak Memory Usage" value="167 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="10228" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="8.89 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="10836" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="7.86 MB" />
+				<entry title="Peak Memory Usage" value="48 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="10616" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="5.91 MB" />
+				<entry title="Peak Memory Usage" value="29 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="6956" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="7.61 MB" />
+				<entry title="Peak Memory Usage" value="30 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="10192" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="38 MB" />
+				<entry title="Peak Memory Usage" value="152 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="9936" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="2.92 MB" />
+				<entry title="Peak Memory Usage" value="80 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="9900" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="18 MB" />
+				<entry title="Peak Memory Usage" value="42 MB" />
+			</section>
+			<section title="csrss.exe">
+				<entry title="Process ID" value="440" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\csrss.exe" />
+				<entry title="Memory Usage" value="4.97 MB" />
+				<entry title="Peak Memory Usage" value="5.77 MB" />
+			</section>
+			<section title="csrss.exe">
+				<entry title="Process ID" value="532" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\csrss.exe" />
+				<entry title="Memory Usage" value="5.37 MB" />
+				<entry title="Peak Memory Usage" value="12 MB" />
+			</section>
+			<section title="ctfmon.exe">
+				<entry title="Process ID" value="5528" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\ctfmon.exe" />
+				<entry title="Memory Usage" value="18 MB" />
+				<entry title="Peak Memory Usage" value="18 MB" />
+			</section>
+			<section title="dasHost.exe">
+				<entry title="Process ID" value="2032" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\dasHost.exe" />
+				<entry title="Memory Usage" value="12 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="DefenderAiPlatformHost.exe">
+				<entry title="Process ID" value="4416" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\DefenderAiPlatformHost.exe" />
+				<entry title="Memory Usage" value="3.44 MB" />
+				<entry title="Peak Memory Usage" value="5.26 MB" />
+			</section>
+			<section title="DefenderSessionHelper.exe">
+				<entry title="Process ID" value="3192" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\DefenderSessionHelper.exe" />
+				<entry title="Memory Usage" value="3.02 MB" />
+				<entry title="Peak Memory Usage" value="4.16 MB" />
+			</section>
+			<section title="dllhost.exe">
+				<entry title="Process ID" value="5188" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\dllhost.exe" />
+				<entry title="Memory Usage" value="13 MB" />
+				<entry title="Peak Memory Usage" value="13 MB" />
+			</section>
+			<section title="dllhost.exe">
+				<entry title="Process ID" value="11712" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\dllhost.exe" />
+				<entry title="Memory Usage" value="14 MB" />
+				<entry title="Peak Memory Usage" value="14 MB" />
+			</section>
+			<section title="dllhost.exe">
+				<entry title="Process ID" value="4984" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\dllhost.exe" />
+				<entry title="Memory Usage" value="10 MB" />
+				<entry title="Peak Memory Usage" value="11 MB" />
+			</section>
+			<section title="dwm.exe">
+				<entry title="Process ID" value="412" />
+				<entry title="User" value="DWM-1" />
+				<entry title="Domain" value="Window Manager" />
+				<entry title="Path" value="C:\Windows\System32\dwm.exe" />
+				<entry title="Memory Usage" value="65 MB" />
+				<entry title="Peak Memory Usage" value="70 MB" />
+			</section>
+			<section title="explorer.exe">
+				<entry title="Process ID" value="5852" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\explorer.exe" />
+				<entry title="Memory Usage" value="148 MB" />
+				<entry title="Peak Memory Usage" value="165 MB" />
+			</section>
+			<section title="FileCoAuth.exe">
+				<entry title="Process ID" value="8028" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files\Microsoft OneDrive\26.212.1029.0006\FileCoAuth.exe" />
+				<entry title="Memory Usage" value="28 MB" />
+				<entry title="Peak Memory Usage" value="28 MB" />
+			</section>
+			<section title="fontdrvhost.exe">
+				<entry title="Process ID" value="832" />
+				<entry title="User" value="UMFD-1" />
+				<entry title="Domain" value="Font Driver Host" />
+				<entry title="Path" value="C:\Windows\System32\fontdrvhost.exe" />
+				<entry title="Memory Usage" value="8.98 MB" />
+				<entry title="Peak Memory Usage" value="8.99 MB" />
+			</section>
+			<section title="fontdrvhost.exe">
+				<entry title="Process ID" value="824" />
+				<entry title="User" value="UMFD-0" />
+				<entry title="Domain" value="Font Driver Host" />
+				<entry title="Path" value="C:\Windows\System32\fontdrvhost.exe" />
+				<entry title="Memory Usage" value="3.95 MB" />
+				<entry title="Peak Memory Usage" value="4.22 MB" />
+			</section>
+			<section title="lsass.exe">
+				<entry title="Process ID" value="684" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\lsass.exe" />
+				<entry title="Memory Usage" value="18 MB" />
+				<entry title="Peak Memory Usage" value="21 MB" />
+			</section>
+			<section title="Memory Compression">
+				<entry title="Process ID" value="1636" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Memory Usage" value="163 MB" />
+				<entry title="Peak Memory Usage" value="169 MB" />
+			</section>
+			<section title="MpDefenderCoreService.exe">
+				<entry title="Process ID" value="3204" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpDefenderCoreService.exe" />
+				<entry title="Memory Usage" value="15 MB" />
+				<entry title="Peak Memory Usage" value="21 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="3352" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="35 MB" />
+				<entry title="Peak Memory Usage" value="126 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="10308" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="32 MB" />
+				<entry title="Peak Memory Usage" value="42 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="9176" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="19 MB" />
+				<entry title="Peak Memory Usage" value="20 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="8068" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="23 MB" />
+				<entry title="Peak Memory Usage" value="24 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="60" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="45 MB" />
+				<entry title="Peak Memory Usage" value="60 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="1788" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="9.77 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="1340" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="181 MB" />
+				<entry title="Peak Memory Usage" value="246 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="6392" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="66 MB" />
+				<entry title="Peak Memory Usage" value="71 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="8112" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="24 MB" />
+				<entry title="Peak Memory Usage" value="26 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="1168" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="26 MB" />
+				<entry title="Peak Memory Usage" value="31 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="9032" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="26 MB" />
+				<entry title="Peak Memory Usage" value="27 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="6580" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="454 MB" />
+				<entry title="Peak Memory Usage" value="1.67 GB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="8072" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="55 MB" />
+				<entry title="Peak Memory Usage" value="116 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="1868" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="38 MB" />
+				<entry title="Peak Memory Usage" value="47 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="10688" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="23 MB" />
+				<entry title="Peak Memory Usage" value="56 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="11040" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="42 MB" />
+				<entry title="Peak Memory Usage" value="148 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="11096" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="9.11 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="10540" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="18 MB" />
+				<entry title="Peak Memory Usage" value="58 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="1732" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="1.07 MB" />
+				<entry title="Peak Memory Usage" value="20 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="2484" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="64 MB" />
+				<entry title="Peak Memory Usage" value="115 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="9604" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="9.19 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="3340" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="4.69 MB" />
+				<entry title="Peak Memory Usage" value="19 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="4328" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="8.61 MB" />
+				<entry title="Peak Memory Usage" value="44 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="6716" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="5.60 MB" />
+				<entry title="Peak Memory Usage" value="104 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="11508" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="96 MB" />
+				<entry title="Peak Memory Usage" value="361 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="12152" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="3.36 MB" />
+				<entry title="Peak Memory Usage" value="661 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="2884" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="34 MB" />
+				<entry title="Peak Memory Usage" value="42 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="1544" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="94 MB" />
+				<entry title="Peak Memory Usage" value="128 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="6432" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="14 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="msedgewebview2.exe">
+				<entry title="Process ID" value="9516" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe" />
+				<entry title="Memory Usage" value="17 MB" />
+				<entry title="Peak Memory Usage" value="22 MB" />
+			</section>
+			<section title="MsMpEng.exe">
+				<entry title="Process ID" value="3344" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MsMpEng.exe" />
+				<entry title="Memory Usage" value="260 MB" />
+				<entry title="Peak Memory Usage" value="900 MB" />
+			</section>
+			<section title="NisSrv.exe">
+				<entry title="Process ID" value="8908" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\NisSrv.exe" />
+				<entry title="Memory Usage" value="11 MB" />
+				<entry title="Peak Memory Usage" value="12 MB" />
+			</section>
+			<section title="OfficeClickToRun.exe">
+				<entry title="Process ID" value="2716" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files\Common Files\microsoft shared\ClickToRun\OfficeClickToRun.exe" />
+				<entry title="Memory Usage" value="34 MB" />
+				<entry title="Peak Memory Usage" value="89 MB" />
+			</section>
+			<section title="OneDrive.exe">
+				<entry title="Process ID" value="6564" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files\Microsoft OneDrive\OneDrive.exe" />
+				<entry title="Memory Usage" value="45 MB" />
+				<entry title="Peak Memory Usage" value="76 MB" />
+			</section>
+			<section title="Registry">
+				<entry title="Process ID" value="92" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Memory Usage" value="27 MB" />
+				<entry title="Peak Memory Usage" value="93 MB" />
+			</section>
+			<section title="RuntimeBroker.exe">
+				<entry title="Process ID" value="8080" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\RuntimeBroker.exe" />
+				<entry title="Memory Usage" value="32 MB" />
+				<entry title="Peak Memory Usage" value="34 MB" />
+			</section>
+			<section title="RuntimeBroker.exe">
+				<entry title="Process ID" value="6444" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\RuntimeBroker.exe" />
+				<entry title="Memory Usage" value="28 MB" />
+				<entry title="Peak Memory Usage" value="31 MB" />
+			</section>
+			<section title="RuntimeBroker.exe">
+				<entry title="Process ID" value="11444" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\RuntimeBroker.exe" />
+				<entry title="Memory Usage" value="19 MB" />
+				<entry title="Peak Memory Usage" value="23 MB" />
+			</section>
+			<section title="RuntimeBroker.exe">
+				<entry title="Process ID" value="10904" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\RuntimeBroker.exe" />
+				<entry title="Memory Usage" value="9.70 MB" />
+				<entry title="Peak Memory Usage" value="13 MB" />
+			</section>
+			<section title="RuntimeBroker.exe">
+				<entry title="Process ID" value="7908" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\RuntimeBroker.exe" />
+				<entry title="Memory Usage" value="27 MB" />
+				<entry title="Peak Memory Usage" value="31 MB" />
+			</section>
+			<section title="RuntimeBroker.exe">
+				<entry title="Process ID" value="540" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\RuntimeBroker.exe" />
+				<entry title="Memory Usage" value="8.52 MB" />
+				<entry title="Peak Memory Usage" value="12 MB" />
+			</section>
+			<section title="rustdesk.exe">
+				<entry title="Process ID" value="3272" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files\RustDesk\rustdesk.exe" />
+				<entry title="Memory Usage" value="10 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="rustdesk.exe">
+				<entry title="Process ID" value="4364" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files\RustDesk\rustdesk.exe" />
+				<entry title="Memory Usage" value="90 MB" />
+				<entry title="Peak Memory Usage" value="95 MB" />
+			</section>
+			<section title="rustdesk.exe">
+				<entry title="Process ID" value="10648" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files\RustDesk\rustdesk.exe" />
+				<entry title="Memory Usage" value="15 MB" />
+				<entry title="Peak Memory Usage" value="17 MB" />
+			</section>
+			<section title="rustdesk.exe">
+				<entry title="Process ID" value="8612" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files\RustDesk\rustdesk.exe" />
+				<entry title="Memory Usage" value="79 MB" />
+				<entry title="Peak Memory Usage" value="84 MB" />
+			</section>
+			<section title="SearchApp.exe">
+				<entry title="Process ID" value="7956" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe" />
+				<entry title="Memory Usage" value="197 MB" />
+				<entry title="Peak Memory Usage" value="218 MB" />
+			</section>
+			<section title="SearchApp.exe">
+				<entry title="Process ID" value="6512" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe" />
+				<entry title="Memory Usage" value="57 MB" />
+				<entry title="Peak Memory Usage" value="67 MB" />
+			</section>
+			<section title="SearchFilterHost.exe">
+				<entry title="Process ID" value="11108" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\SearchFilterHost.exe" />
+				<entry title="Memory Usage" value="7.43 MB" />
+				<entry title="Peak Memory Usage" value="7.44 MB" />
+			</section>
+			<section title="SearchIndexer.exe">
+				<entry title="Process ID" value="2996" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\SearchIndexer.exe" />
+				<entry title="Memory Usage" value="28 MB" />
+				<entry title="Peak Memory Usage" value="28 MB" />
+			</section>
+			<section title="SearchProtocolHost.exe">
+				<entry title="Process ID" value="6316" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\SearchProtocolHost.exe" />
+				<entry title="Memory Usage" value="20 MB" />
+				<entry title="Peak Memory Usage" value="20 MB" />
+			</section>
+			<section title="SecurityHealthService.exe">
+				<entry title="Process ID" value="7132" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\SecurityHealthService.exe" />
+				<entry title="Memory Usage" value="15 MB" />
+				<entry title="Peak Memory Usage" value="17 MB" />
+			</section>
+			<section title="SecurityHealthSystray.exe">
+				<entry title="Process ID" value="7144" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\SecurityHealthSystray.exe" />
+				<entry title="Memory Usage" value="8.71 MB" />
+				<entry title="Peak Memory Usage" value="9.36 MB" />
+			</section>
+			<section title="services.exe">
+				<entry title="Process ID" value="676" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\services.exe" />
+				<entry title="Memory Usage" value="8.58 MB" />
+				<entry title="Peak Memory Usage" value="9.89 MB" />
+			</section>
+			<section title="ShellExperienceHost.exe">
+				<entry title="Process ID" value="8976" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe" />
+				<entry title="Memory Usage" value="36 MB" />
+				<entry title="Peak Memory Usage" value="56 MB" />
+			</section>
+			<section title="sihost.exe">
+				<entry title="Process ID" value="5096" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\sihost.exe" />
+				<entry title="Memory Usage" value="25 MB" />
+				<entry title="Peak Memory Usage" value="27 MB" />
+			</section>
+			<section title="smartscreen.exe">
+				<entry title="Process ID" value="8608" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\smartscreen.exe" />
+				<entry title="Memory Usage" value="23 MB" />
+				<entry title="Peak Memory Usage" value="23 MB" />
+			</section>
+			<section title="smss.exe">
+				<entry title="Process ID" value="332" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\smss.exe" />
+				<entry title="Memory Usage" value="836 KB" />
+				<entry title="Peak Memory Usage" value="1.20 MB" />
+			</section>
+			<section title="Speccy64.exe">
+				<entry title="Process ID" value="408" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files\Speccy\Speccy64.exe" />
+				<entry title="Memory Usage" value="48 MB" />
+				<entry title="Peak Memory Usage" value="49 MB" />
+			</section>
+			<section title="spoolsv.exe">
+				<entry title="Process ID" value="2524" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\spoolsv.exe" />
+				<entry title="Memory Usage" value="20 MB" />
+				<entry title="Peak Memory Usage" value="25 MB" />
+			</section>
+			<section title="StartMenuExperienceHost.exe">
+				<entry title="Process ID" value="6308" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe" />
+				<entry title="Memory Usage" value="53 MB" />
+				<entry title="Peak Memory Usage" value="72 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="5452" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.91 MB" />
+				<entry title="Peak Memory Usage" value="7.47 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="5676" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="15 MB" />
+				<entry title="Peak Memory Usage" value="18 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2344" />
+				<entry title="User" value="NETWORK SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.22 MB" />
+				<entry title="Peak Memory Usage" value="8.93 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="7648" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.61 MB" />
+				<entry title="Peak Memory Usage" value="9.12 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="8352" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="11 MB" />
+				<entry title="Peak Memory Usage" value="11 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1312" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="16 MB" />
+				<entry title="Peak Memory Usage" value="21 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="800" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="28 MB" />
+				<entry title="Peak Memory Usage" value="28 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="7224" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="17 MB" />
+				<entry title="Peak Memory Usage" value="21 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="924" />
+				<entry title="User" value="NETWORK SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="15 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="972" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="9.58 MB" />
+				<entry title="Peak Memory Usage" value="10 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="392" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.68 MB" />
+				<entry title="Peak Memory Usage" value="8.66 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="376" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="5.04 MB" />
+				<entry title="Peak Memory Usage" value="5.65 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="384" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="13 MB" />
+				<entry title="Peak Memory Usage" value="13 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="10036" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="12 MB" />
+				<entry title="Peak Memory Usage" value="34 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3120" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="17 MB" />
+				<entry title="Peak Memory Usage" value="17 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="432" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="9.73 MB" />
+				<entry title="Peak Memory Usage" value="12 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1012" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.88 MB" />
+				<entry title="Peak Memory Usage" value="10 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1100" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="12 MB" />
+				<entry title="Peak Memory Usage" value="12 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1144" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.18 MB" />
+				<entry title="Peak Memory Usage" value="6.68 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1344" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="15 MB" />
+				<entry title="Peak Memory Usage" value="16 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1400" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="13 MB" />
+				<entry title="Peak Memory Usage" value="14 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1448" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.79 MB" />
+				<entry title="Peak Memory Usage" value="7.86 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1460" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="13 MB" />
+				<entry title="Peak Memory Usage" value="18 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1472" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="5.78 MB" />
+				<entry title="Peak Memory Usage" value="6.16 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1548" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.98 MB" />
+				<entry title="Peak Memory Usage" value="9.46 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1560" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="9.64 MB" />
+				<entry title="Peak Memory Usage" value="10 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1648" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.14 MB" />
+				<entry title="Peak Memory Usage" value="8.30 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1676" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.73 MB" />
+				<entry title="Peak Memory Usage" value="7.71 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1724" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.98 MB" />
+				<entry title="Peak Memory Usage" value="8.31 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1736" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.55 MB" />
+				<entry title="Peak Memory Usage" value="8.68 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1808" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="5.88 MB" />
+				<entry title="Peak Memory Usage" value="6.32 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1860" />
+				<entry title="User" value="NETWORK SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="9.55 MB" />
+				<entry title="Peak Memory Usage" value="12 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1964" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.96 MB" />
+				<entry title="Peak Memory Usage" value="7.71 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2004" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.58 MB" />
+				<entry title="Peak Memory Usage" value="9.48 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1116" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.91 MB" />
+				<entry title="Peak Memory Usage" value="10 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="8" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.52 MB" />
+				<entry title="Peak Memory Usage" value="7.34 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="12028" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="12 MB" />
+				<entry title="Peak Memory Usage" value="13 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2184" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="14 MB" />
+				<entry title="Peak Memory Usage" value="14 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2256" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.18 MB" />
+				<entry title="Peak Memory Usage" value="8.21 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="11076" />
+				<entry title="User" value="NETWORK SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="17 MB" />
+				<entry title="Peak Memory Usage" value="21 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3456" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="11 MB" />
+				<entry title="Peak Memory Usage" value="12 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="11024" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="11 MB" />
+				<entry title="Peak Memory Usage" value="12 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="5348" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="9.88 MB" />
+				<entry title="Peak Memory Usage" value="11 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2264" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.19 MB" />
+				<entry title="Peak Memory Usage" value="8.33 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2376" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.00 MB" />
+				<entry title="Peak Memory Usage" value="6.64 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2388" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.11 MB" />
+				<entry title="Peak Memory Usage" value="9.84 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2472" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="12 MB" />
+				<entry title="Peak Memory Usage" value="13 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2660" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="17 MB" />
+				<entry title="Peak Memory Usage" value="27 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2700" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="15 MB" />
+				<entry title="Peak Memory Usage" value="20 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2768" />
+				<entry title="User" value="NETWORK SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.54 MB" />
+				<entry title="Peak Memory Usage" value="8.27 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2824" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.40 MB" />
+				<entry title="Peak Memory Usage" value="7.23 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2840" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.53 MB" />
+				<entry title="Peak Memory Usage" value="10 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2920" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.89 MB" />
+				<entry title="Peak Memory Usage" value="13 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3020" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="20 MB" />
+				<entry title="Peak Memory Usage" value="21 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3064" />
+				<entry title="User" value="NETWORK SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="12 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="8120" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.56 MB" />
+				<entry title="Peak Memory Usage" value="6.80 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1872" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="34 MB" />
+				<entry title="Peak Memory Usage" value="93 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2368" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="22 MB" />
+				<entry title="Peak Memory Usage" value="83 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3096" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.98 MB" />
+				<entry title="Peak Memory Usage" value="11 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3180" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.00 MB" />
+				<entry title="Peak Memory Usage" value="6.97 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="12284" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="15 MB" />
+				<entry title="Peak Memory Usage" value="19 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3196" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.82 MB" />
+				<entry title="Peak Memory Usage" value="9.34 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3232" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="5.77 MB" />
+				<entry title="Peak Memory Usage" value="8.72 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3284" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="3.88 MB" />
+				<entry title="Peak Memory Usage" value="5.93 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3300" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="17 MB" />
+				<entry title="Peak Memory Usage" value="19 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="11636" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="17 MB" />
+				<entry title="Peak Memory Usage" value="19 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="112" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.64 MB" />
+				<entry title="Peak Memory Usage" value="7.73 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="7264" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.39 MB" />
+				<entry title="Peak Memory Usage" value="7.44 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="7220" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.51 MB" />
+				<entry title="Peak Memory Usage" value="7.60 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="6656" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.32 MB" />
+				<entry title="Peak Memory Usage" value="8.36 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="11300" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.77 MB" />
+				<entry title="Peak Memory Usage" value="7.79 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3388" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="3.74 MB" />
+				<entry title="Peak Memory Usage" value="5.83 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3684" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.18 MB" />
+				<entry title="Peak Memory Usage" value="13 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="4108" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="5.29 MB" />
+				<entry title="Peak Memory Usage" value="7.03 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="4736" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="15 MB" />
+				<entry title="Peak Memory Usage" value="17 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="4244" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="30 MB" />
+				<entry title="Peak Memory Usage" value="35 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="5316" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="19 MB" />
+				<entry title="Peak Memory Usage" value="20 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="5340" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.84 MB" />
+				<entry title="Peak Memory Usage" value="9.48 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="6004" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.24 MB" />
+				<entry title="Peak Memory Usage" value="7.25 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="5840" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.46 MB" />
+				<entry title="Peak Memory Usage" value="6.46 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="696" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.90 MB" />
+				<entry title="Peak Memory Usage" value="7.53 MB" />
+			</section>
+			<section title="System">
+				<entry title="Process ID" value="4" />
+				<entry title="Memory Usage" value="136 KB" />
+				<entry title="Peak Memory Usage" value="888 KB" />
+			</section>
+			<section title="System Idle Process">
+				<entry title="Process ID" value="0" />
+			</section>
+			<section title="SystemSettings.exe">
+				<entry title="Process ID" value="3460" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\ImmersiveControlPanel\SystemSettings.exe" />
+				<entry title="Memory Usage" value="2.27 MB" />
+				<entry title="Peak Memory Usage" value="102 MB" />
+			</section>
+			<section title="taskhostw.exe">
+				<entry title="Process ID" value="5212" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\taskhostw.exe" />
+				<entry title="Memory Usage" value="13 MB" />
+				<entry title="Peak Memory Usage" value="16 MB" />
+			</section>
+			<section title="TextInputHost.exe">
+				<entry title="Process ID" value="8576" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe" />
+				<entry title="Memory Usage" value="31 MB" />
+				<entry title="Peak Memory Usage" value="44 MB" />
+			</section>
+			<section title="UltraViewer_Service.exe">
+				<entry title="Process ID" value="3324" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files (x86)\UltraViewer\UltraViewer_Service.exe" />
+				<entry title="Memory Usage" value="9.41 MB" />
+				<entry title="Peak Memory Usage" value="30 MB" />
+			</section>
+			<section title="UninstallMonitor.exe">
+				<entry title="Process ID" value="7484" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files (x86)\IObit\IObit Uninstaller\UninstallMonitor.exe" />
+				<entry title="Memory Usage" value="36 MB" />
+				<entry title="Peak Memory Usage" value="43 MB" />
+			</section>
+			<section title="unsecapp.exe">
+				<entry title="Process ID" value="10156" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\wbem\unsecapp.exe" />
+				<entry title="Memory Usage" value="6.74 MB" />
+				<entry title="Peak Memory Usage" value="7.42 MB" />
+			</section>
+			<section title="UserOOBEBroker.exe">
+				<entry title="Process ID" value="4576" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Windows\System32\oobe\UserOOBEBroker.exe" />
+				<entry title="Memory Usage" value="9.45 MB" />
+				<entry title="Peak Memory Usage" value="9.68 MB" />
+			</section>
+			<section title="WhatsApp.Root.exe">
+				<entry title="Process ID" value="10184" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files\WindowsApps\5319275A.51895FA4EA97F_2.2646.100.0_x64__cv1g1gvanyjgm\WhatsApp.Root.exe" />
+				<entry title="Memory Usage" value="86 MB" />
+				<entry title="Peak Memory Usage" value="218 MB" />
+			</section>
+			<section title="WhatsApp.Root.exe">
+				<entry title="Process ID" value="5496" />
+				<entry title="User" value="MONIR" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+				<entry title="Path" value="C:\Program Files\WindowsApps\5319275A.WhatsAppDesktop_2.2645.101.0_x64__cv1g1gvanyjgm\WhatsApp.Root.exe" />
+				<entry title="Memory Usage" value="115 MB" />
+				<entry title="Peak Memory Usage" value="246 MB" />
+			</section>
+			<section title="wininit.exe">
+				<entry title="Process ID" value="524" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\wininit.exe" />
+				<entry title="Memory Usage" value="5.96 MB" />
+				<entry title="Peak Memory Usage" value="7.15 MB" />
+			</section>
+			<section title="winlogon.exe">
+				<entry title="Process ID" value="596" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\winlogon.exe" />
+				<entry title="Memory Usage" value="10 MB" />
+				<entry title="Peak Memory Usage" value="17 MB" />
+			</section>
+			<section title="WmiPrvSE.exe">
+				<entry title="Process ID" value="4236" />
+				<entry title="User" value="NETWORK SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\wbem\WmiPrvSE.exe" />
+				<entry title="Memory Usage" value="22 MB" />
+				<entry title="Peak Memory Usage" value="25 MB" />
+			</section>
+			<section title="WmiPrvSE.exe">
+				<entry title="Process ID" value="2908" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\wbem\WmiPrvSE.exe" />
+				<entry title="Memory Usage" value="9.41 MB" />
+				<entry title="Peak Memory Usage" value="9.41 MB" />
+			</section>
+		</section>
+		<section title="Device Tree">
+			<section title="ACPI x64-based PC">
+				<section title="Microsoft ACPI-Compliant System">
+					<entry value="ACPI Fixed Feature Button" />
+					<entry value="ACPI Power Button" />
+					<entry value="ACPI Thermal Zone" />
+					<entry value="Intel Core2 Duo CPU E7300 @ 2.66GHz" />
+					<entry value="Intel Core2 Duo CPU E7300 @ 2.66GHz" />
+					<entry value="System board" />
+					<section title="PCI Express Root Complex">
+						<entry value="CPU to IO Controller" />
+						<entry value="Motherboard resources" />
+						<entry value="PCI Express Root Port" />
+						<entry value="PCI-to-PCI Bridge" />
+						<entry value="SM Bus Controller" />
+						<entry value="System board" />
+						<section title="Intel(R) G41 Express Chipset (Microsoft Corporation - WDDM 1.1)">
+							<entry value="Generic PnP Monitor" />
+						</section>
+						<section title="High Definition Audio Controller">
+							<section title="High Definition Audio Device">
+								<entry value="Line In (High Definition Audio Device)" />
+								<entry value="Microphone (High Definition Audio Device)" />
+								<entry value="Microphone (High Definition Audio Device)" />
+								<entry value="Speakers (High Definition Audio Device)" />
+							</section>
+						</section>
+						<section title="PCI Express Root Port">
+							<entry value="Realtek PCIe FE Family Controller" />
+						</section>
+						<section title="Intel(R) 82801G (ICH7 Family) USB Universal Host Controller - 27C8">
+							<entry value="USB Root Hub" />
+						</section>
+						<section title="Intel(R) 82801G (ICH7 Family) USB Universal Host Controller - 27C9">
+							<entry value="USB Root Hub" />
+						</section>
+						<section title="Intel(R) 82801G (ICH7 Family) USB Universal Host Controller - 27CA">
+							<section title="USB Root Hub">
+								<section title="Generic Bluetooth Radio">
+									<entry value="Bluetooth Device (Personal Area Network)" />
+									<entry value="Bluetooth Device (RFCOMM Protocol TDI)" />
+									<entry value="Microsoft Bluetooth LE Enumerator" />
+									<section title="Microsoft Bluetooth Enumerator">
+										<entry value="AAP Server" />
+										<entry value="AirPods Pro" />
+										<entry value="AirPods Pro Avrcp Transport" />
+										<entry value="AirPods Pro Avrcp Transport" />
+										<section title="AirPods Pro Stereo">
+											<entry value="Headphones (AirPods Pro Stereo)" />
+										</section>
+										<section title="AirPods Pro Hands-Free AG">
+											<section title="AirPods Pro Hands-Free AG Audio">
+												<entry value="Headset (AirPods Pro Hands-Free AG Audio)" />
+												<entry value="Headset (AirPods Pro Hands-Free AG Audio)" />
+											</section>
+										</section>
+									</section>
+								</section>
+							</section>
+						</section>
+						<section title="Intel(R) 82801G (ICH7 Family) USB Universal Host Controller - 27CB">
+							<section title="USB Root Hub">
+								<section title="USB Input Device">
+									<entry value="HID-compliant mouse" />
+								</section>
+								<section title="USB Composite Device">
+									<section title="USB Input Device">
+										<entry value="HID Keyboard Device" />
+									</section>
+									<section title="USB Input Device">
+										<entry value="HID-compliant consumer control device" />
+										<entry value="HID-compliant system controller" />
+									</section>
+								</section>
+							</section>
+						</section>
+						<section title="Intel(R) 82801G (ICH7 Family) USB2 Enhanced Host Controller - 27CC">
+							<entry value="USB Root Hub" />
+						</section>
+						<section title="LPC Controller">
+							<entry value="Direct memory access controller" />
+							<entry value="Motherboard resources" />
+							<entry value="Motherboard resources" />
+							<entry value="Numeric data processor" />
+							<entry value="Programmable interrupt controller" />
+							<entry value="System CMOS/real time clock" />
+							<entry value="System speaker" />
+							<entry value="System timer" />
+						</section>
+						<section title="Intel(R) 82801G (ICH7 Family) Ultra ATA Storage Controllers - 27DF">
+							<entry value="ATA Channel 0" />
+							<entry value="ATA Channel 1" />
+						</section>
+						<section title="Intel(R) 82801GB/GR/GH (ICH7 Family) Serial ATA Storage Controller - 27C0">
+							<entry value="ATA Channel 0" />
+							<section title="ATA Channel 1">
+								<entry value="P3-128 ATA Device" />
+							</section>
+						</section>
+					</section>
+				</section>
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="CPU" id="2">
+		<section title="Intel Core 2 Duo E7300">
+			<entry title="Cores" value="2" />
+			<entry title="Threads" value="2" />
+			<entry title="Name" value="Intel Core 2 Duo E7300" />
+			<entry title="Code Name" value="Wolfdale" />
+			<entry title="Package" value="Socket 775 LGA" />
+			<entry title="Technology" value="45nm" />
+			<entry title="Specification" value="Intel Core2 Duo CPU E7300 @ 2.66GHz" />
+			<entry title="Family" value="6" />
+			<entry title="Extended Family" value="6" />
+			<entry title="Model" value="7" />
+			<entry title="Extended Model" value="17" />
+			<entry title="Stepping" value="6" />
+			<entry title="Revision" value="M0" />
+			<entry title="Instructions" value="MMX, SSE, SSE2, SSE3, SSSE3, SSE4.1, Intel 64, NX" />
+			<entry title="Virtualization" value="Not supported" />
+			<entry title="Hyperthreading" value="Not supported" />
+			<entry title="Bus Speed" value="265.9 MHz" />
+			<entry title="Rated Bus Speed" value="1063.7 MHz" />
+			<entry title="Stock Core Speed" value="2666 MHz" />
+			<entry title="Stock Bus Speed" value="266 MHz" />
+			<entry title="Average Temperature" value="50 °C" />
+			<section title="Caches">
+				<entry title="L1 Data Cache Size" value="2 x 32 KBytes" />
+				<entry title="L1 Instructions Cache Size" value="2 x 32 KBytes" />
+				<entry title="L2 Unified Cache Size" value="3072 KBytes" />
+			</section>
+			<section title="Cores">
+				<section title="Core 0">
+					<entry title="Core Speed" value="2659.2 MHz" />
+					<entry title="Multiplier" value="x 10.0" />
+					<entry title="Bus Speed" value="265.9 MHz" />
+					<entry title="Rated Bus Speed" value="1063.7 MHz" />
+					<entry title="Temperature" value="47 °C" />
+					<entry title="Threads" value="APIC ID: 0" />
+				</section>
+				<section title="Core 1">
+					<entry title="Core Speed" value="2659.2 MHz" />
+					<entry title="Multiplier" value="x 10.0" />
+					<entry title="Bus Speed" value="265.9 MHz" />
+					<entry title="Rated Bus Speed" value="1063.7 MHz" />
+					<entry title="Temperature" value="53 °C" />
+					<entry title="Threads" value="APIC ID: 1" />
+				</section>
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="RAM" id="3">
+		<section title="Memory slots">
+			<entry title="Total memory slots" value="4" />
+			<entry title="Used memory slots" value="2" />
+			<entry title="Free memory slots" value="2" />
+		</section>
+		<section title="Memory">
+			<entry title="Type" value="DDR2" />
+			<entry title="Size" value="4096 MBytes" />
+			<entry title="Channels #" value="Dual" />
+			<entry title="DRAM Frequency" value="332.4 MHz" />
+			<entry title="CAS# Latency (CL)" value="5 clocks" />
+			<entry title="RAS# to CAS# Delay (tRCD)" value="5 clocks" />
+			<entry title="RAS# Precharge (tRP)" value="5 clocks" />
+			<entry title="Cycle Time (tRAS)" value="15 clocks" />
+			<entry title="Command Rate (CR)" value="2T" />
+		</section>
+		<section title="Physical Memory">
+			<entry title="Memory Usage" value="78 %" />
+			<entry title="Total Physical" value="3.97 GB" />
+			<entry title="Available Physical" value="887 MB" />
+			<entry title="Total Virtual" value="6.22 GB" />
+			<entry title="Available Virtual" value="1.86 GB" />
+		</section>
+		<section title="SPD">
+			<entry title="Number Of SPD Modules" value="2" />
+			<section title="Slot #1">
+				<entry title="Type" value="DDR2" />
+				<entry title="Size" value="2048 MBytes" />
+				<entry title="Manufacturer" value="A-Data Technology" />
+				<entry title="Max Bandwidth" value="PC2-6400 (400 MHz)" />
+				<entry title="Part Number" value="DQVE1B16" />
+				<entry title="Week/year" value="17 / 09" />
+				<section title="Timing table">
+					<section title="JEDEC #1">
+						<entry title="Frequency" value="200.0 MHz" />
+						<entry title="CAS# Latency" value="3.0" />
+						<entry title="RAS# To CAS#" value="3" />
+						<entry title="RAS# Precharge" value="3" />
+						<entry title="tRAS" value="9" />
+						<entry title="tRC" value="12" />
+						<entry title="Voltage" value="1.800 V" />
+					</section>
+					<section title="JEDEC #2">
+						<entry title="Frequency" value="266.7 MHz" />
+						<entry title="CAS# Latency" value="4.0" />
+						<entry title="RAS# To CAS#" value="4" />
+						<entry title="RAS# Precharge" value="4" />
+						<entry title="tRAS" value="12" />
+						<entry title="tRC" value="16" />
+						<entry title="Voltage" value="1.800 V" />
+					</section>
+					<section title="JEDEC #3">
+						<entry title="Frequency" value="400.0 MHz" />
+						<entry title="CAS# Latency" value="5.0" />
+						<entry title="RAS# To CAS#" value="5" />
+						<entry title="RAS# Precharge" value="5" />
+						<entry title="tRAS" value="18" />
+						<entry title="tRC" value="23" />
+						<entry title="Voltage" value="1.800 V" />
+					</section>
+				</section>
+			</section>
+			<section title="Slot #2">
+				<entry title="Type" value="DDR2" />
+				<entry title="Size" value="2048 MBytes" />
+				<entry title="Manufacturer" value="GEIL" />
+				<entry title="Max Bandwidth" value="PC2-6400 (400 MHz)" />
+				<entry title="Part Number" value="CL5-5-5 DDR2800" />
+				<entry title="Serial Number" value="0000010D" />
+				<entry title="Week/year" value="23 / 09" />
+				<section title="Timing table">
+					<section title="JEDEC #1">
+						<entry title="Frequency" value="266.7 MHz" />
+						<entry title="CAS# Latency" value="4.0" />
+						<entry title="RAS# To CAS#" value="4" />
+						<entry title="RAS# Precharge" value="4" />
+						<entry title="tRAS" value="12" />
+						<entry title="tRC" value="16" />
+						<entry title="Voltage" value="1.800 V" />
+					</section>
+					<section title="JEDEC #2">
+						<entry title="Frequency" value="333.3 MHz" />
+						<entry title="CAS# Latency" value="5.0" />
+						<entry title="RAS# To CAS#" value="5" />
+						<entry title="RAS# Precharge" value="5" />
+						<entry title="tRAS" value="15" />
+						<entry title="tRC" value="20" />
+						<entry title="Voltage" value="1.800 V" />
+					</section>
+					<section title="JEDEC #3">
+						<entry title="Frequency" value="400.0 MHz" />
+						<entry title="CAS# Latency" value="6.0" />
+						<entry title="RAS# To CAS#" value="6" />
+						<entry title="RAS# Precharge" value="6" />
+						<entry title="tRAS" value="18" />
+						<entry title="tRC" value="24" />
+						<entry title="Voltage" value="1.800 V" />
+					</section>
+				</section>
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="Motherboard" id="4">
+		<entry title="Chipset Vendor" value="Intel" />
+		<entry title="Chipset Model" value="G41" />
+		<entry title="Chipset Revision" value="A3" />
+		<entry title="Southbridge Vendor" value="Intel" />
+		<entry title="Southbridge Model" value="82801GB (ICH7/R)" />
+		<entry title="Southbridge Revision" value="A1" />
+		<section title="BIOS">
+			<entry title="Brand" value="American Megatrends Inc." />
+			<entry title="Version" value="080015" />
+			<entry title="Date" value="9/28/2018" />
+		</section>
+		<section title="PCI Data" />
+	</mainsection>
+	<mainsection title="Graphics" id="5">
+		<section title="Monitor">
+			<entry title="Name" value="PHL 206V6 on Intel G41 Express Chipset (Microsoft Corporation - WDDM 1.1)" />
+			<entry title="Current Resolution" value="1440x900 pixels" />
+			<entry title="Work Resolution" value="1440x860 pixels" />
+			<entry title="State" value="Enabled, Primary, Output devices support" />
+			<entry title="Monitor Width" value="1440" />
+			<entry title="Monitor Height" value="900" />
+			<entry title="Monitor BPP" value="32 bits per pixel" />
+			<entry title="Monitor Frequency" value="60 Hz" />
+			<entry title="Device" value="\\.\DISPLAY1\Monitor0" />
+		</section>
+		<section title="Intel G41 Express Chipset">
+			<entry title="Manufacturer" value="Intel" />
+			<entry title="Model" value="G41 Express Chipset" />
+			<entry title="Device ID" value="8086-2E32" />
+			<entry title="Revision" value="4" />
+			<entry title="Subvendor" value="Intel (8086)" />
+			<entry title="Current Performance Level" value="Level 0" />
+			<entry title="Driver version" value="8.15.10.2702" />
+			<section title="Count of performance levels : 1">
+				<entry title='Level 1 - &quot;Perf Level 0&quot;' value="" />
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="Storage" id="6">
+		<section title="Hard drives">
+			<section title="P3-128 ATA Device (SSD)">
+				<entry title="Heads" value="16" />
+				<entry title="Cylinders" value="15,566" />
+				<entry title="Tracks" value="3,969,330" />
+				<entry title="Sectors" value="250,067,790" />
+				<entry title="SATA type" value="SATA-III 6.0Gb/s" />
+				<entry title="Device type" value="Fixed" />
+				<entry title="ATA Standard" value="ACS3" />
+				<entry title="Serial Number" value="0015614037067" />
+				<entry title="Firmware Version Number" value="VE0R6327" />
+				<entry title="LBA Size" value="48-bit LBA" />
+				<entry title="Power On Count" value="656 times" />
+				<entry title="Power On Time" value="168.0 days" />
+				<entry title="Speed" value="Not used (SSD Drive)" />
+				<entry title="Features" value="S.M.A.R.T., NCQ, TRIM, SSD" />
+				<entry title="Max. Transfer Mode" value="SATA III 6.0Gb/s" />
+				<entry title="Used Transfer Mode" value="SATA II 3.0Gb/s" />
+				<entry title="Interface" value="SATA" />
+				<entry title="Capacity" value="119 GB" />
+				<entry title="Real size" value="128,035,676,160 bytes" />
+				<entry title="RAID Type" value="None" />
+				<section title="S.M.A.R.T">
+					<entry title="Status" value="Good" />
+					<entry title="Temperature" value="41 °C" />
+					<entry title="Temperature Range" value="OK (less than 50 °C)" />
+					<section title="S.M.A.R.T attributes">
+						<section title="01">
+							<entry title="Attribute name" value="Read Error Rate" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="05">
+							<entry title="Attribute name" value="Reallocated Sectors Count" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="10" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="09">
+							<entry title="Attribute name" value="Power-On Hours (POH)" />
+							<entry title="Real value" value="168d 1h" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000FC1" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="0C">
+							<entry title="Attribute name" value="Device Power Cycle Count" />
+							<entry title="Real value" value="656" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000290" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="A1">
+							<entry title="Attribute name" value="Number of Valid Spare Block" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="A3">
+							<entry title="Attribute name" value="Number of Initial Invalid Block" />
+							<entry title="Real value" value="3,000" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000BB8" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="A4">
+							<entry title="Attribute name" value="Total Erase Count" />
+							<entry title="Real value" value="78" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="000000004E" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="A6">
+							<entry title="Attribute name" value="Minimum Erase Count" />
+							<entry title="Real value" value="3" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000003" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="A7">
+							<entry title="Attribute name" value="Average Erase Count" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="AB">
+							<entry title="Attribute name" value="Program Fail Count" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="AC">
+							<entry title="Attribute name" value="Erase Fail Count" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="AE">
+							<entry title="Attribute name" value="Unexpected Power Loss" />
+							<entry title="Real value" value="229" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="00000000E5" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="AF">
+							<entry title="Attribute name" value="Program Fail Count (Chip)" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="BB">
+							<entry title="Attribute name" value="Reported Uncorrectable Errors" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="C2">
+							<entry title="Attribute name" value="Temperature" />
+							<entry title="Real value" value="41 °C" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000029" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="C3">
+							<entry title="Attribute name" value="Hardware ECC Recovered" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="C4">
+							<entry title="Attribute name" value="Reallocation Event Count" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="C7">
+							<entry title="Attribute name" value="UltraDMA CRC Error Count" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="CE">
+							<entry title="Attribute name" value="Flying Height" />
+							<entry title="Real value" value="57" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000039" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="CF">
+							<entry title="Attribute name" value="Spin High Current" />
+							<entry title="Real value" value="98" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000062" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="E8">
+							<entry title="Attribute name" value="Endurance Remaining" />
+							<entry title="Real value" value="100" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000064" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="F1">
+							<entry title="Attribute name" value="Total LBAs Written" />
+							<entry title="Real value" value="3,589" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000000E05" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="F2">
+							<entry title="Attribute name" value="Total LBAs Read" />
+							<entry title="Real value" value="7,930" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="0000001EFA" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="FA">
+							<entry title="Attribute name" value="Read Error Retry Rate" />
+							<entry title="Real value" value="4,272" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="0" />
+							<entry title="Raw Value" value="00000010B0" />
+							<entry title="Status" value="Good" />
+						</section>
+					</section>
+				</section>
+				<section title="Partition 0">
+					<entry title="Partition ID" value="Disk #0, Partition #0" />
+					<entry title="File System" value="NTFS" />
+					<entry title="Volume Serial Number" value="A0525A16" />
+					<entry title="Size" value="499 MB" />
+					<entry title="Used Space" value="32.8 MB (6%)" />
+					<entry title="Free Space" value="467 MB (94%)" />
+				</section>
+				<section title="Partition 1">
+					<entry title="Partition ID" value="Disk #0, Partition #1" />
+					<entry title="Disk Letter" value="C:" />
+					<entry title="File System" value="NTFS" />
+					<entry title="Volume Serial Number" value="4856FFB5" />
+					<entry title="Size" value="118 GB" />
+					<entry title="Used Space" value="46 GB (39%)" />
+					<entry title="Free Space" value="72 GB (61%)" />
+				</section>
+				<section title="Partition 2">
+					<entry title="Partition ID" value="Disk #0, Partition #2" />
+					<entry title="File System" value="NTFS" />
+					<entry title="Volume Serial Number" value="10EB5268" />
+					<entry title="Size" value="504 MB" />
+					<entry title="Used Space" value="420 MB (83%)" />
+					<entry title="Free Space" value="84 MB (17%)" />
+				</section>
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="Optical Drives" id="7">
+		<entry title="No optical disk drives detected" value="" />
+	</mainsection>
+	<mainsection title="Audio" id="8">
+		<section title="Sound Card">
+			<entry title="High Definition Audio Device" value="" />
+		</section>
+		<section title="Playback Devices">
+			<entry title="Speakers (High Definition Audio Device)" value="" />
+			<entry title="Headset (AirPods Pro Hands-Free AG Audio)" value="" />
+			<entry title="Headphones (AirPods Pro Stereo)" value="(default)" />
+		</section>
+		<section title="Recording Devices">
+			<entry title="Microphone (High Definition Audio Device)" value="(default)" />
+			<entry title="Line In (High Definition Audio Device)" value="" />
+			<entry title="Microphone (High Definition Audio Device)" value="(default)" />
+			<entry title="Headset (AirPods Pro Hands-Free AG Audio)" value="" />
+		</section>
+	</mainsection>
+	<mainsection title="Peripherals" id="9">
+		<section title="HID Keyboard Device">
+			<entry title="Device Kind" value="Keyboard" />
+			<entry title="Device Name" value="HID Keyboard Device" />
+			<entry title="Vendor" value="A4 Tech Co Ltd" />
+			<entry title="Location" value="USB Input Device" />
+			<section title="Driver">
+				<entry title="Date" value="6-21-2006" />
+				<entry title="Version" value="10.0.19041.1" />
+				<entry title="File" value="C:\WINDOWS\system32\DRIVERS\kbdhid.sys" />
+				<entry title="File" value="C:\WINDOWS\system32\DRIVERS\kbdclass.sys" />
+			</section>
+		</section>
+		<section title="HID-compliant mouse">
+			<entry title="Device Kind" value="Mouse" />
+			<entry title="Device Name" value="HID-compliant mouse" />
+			<entry title="Vendor" value="A4 Tech Co Ltd" />
+			<entry title="Location" value="USB Input Device" />
+			<section title="Driver">
+				<entry title="Date" value="6-21-2006" />
+				<entry title="Version" value="10.0.19041.1" />
+				<entry title="File" value="C:\WINDOWS\system32\DRIVERS\mouhid.sys" />
+				<entry title="File" value="C:\WINDOWS\system32\DRIVERS\mouclass.sys" />
+			</section>
+		</section>
+		<section title="Printers">
+			<section title="\\192.168.55.65\EPSON L130 Series">
+				<entry title="Share Name" value="EPSON L130 Series (Robin)" />
+				<entry title="Printer Port" value="USB002" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="360 * 360 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="EPSON L130 Series (v2.00)" />
+					<entry title="Driver Path" value="C:\WINDOWS\system32\spool\DRIVERS\x64\3\E_YMAIN6E.DLL" />
+				</section>
+			</section>
+			<section title="Fax">
+				<entry title="Printer Port" value="SHRFAX:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="200 * 200 dpi Monochrome" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft Shared Fax Driver (v4.00)" />
+					<entry title="Driver Path" value="C:\WINDOWS\system32\spool\DRIVERS\x64\3\FXSDRV.DLL" />
+				</section>
+			</section>
+			<section title="Microsoft Print to PDF">
+				<entry title="Printer Port" value="PORTPROMPT:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft Print To PDF (v6.03)" />
+					<entry title="Driver Path" value="C:\WINDOWS\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+			<section title="Microsoft XPS Document Writer">
+				<entry title="Printer Port" value="PORTPROMPT:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft XPS Document Writer v4 (v6.03)" />
+					<entry title="Driver Path" value="C:\WINDOWS\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+			<section title="Nitro PDF Creator">
+				<entry title="Printer Port" value="Nitro PDF 13 Port:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Nitro PDF Driver 13 (v6.03)" />
+					<entry title="Driver Path" value="C:\WINDOWS\system32\spool\DRIVERS\x64\3\PSCRIPT5.DLL" />
+				</section>
+			</section>
+			<section title="OneNote (Desktop)">
+				<entry title="Printer Port" value="nul:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Send to Microsoft OneNote 16 Driver (v6.03)" />
+					<entry title="Driver Path" value="C:\WINDOWS\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+			<section title="RustDesk Printer (Default Printer)">
+				<entry title="Printer Port" value="RustDesk Printer" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="RustDesk v4 Printer Driver (v6.03)" />
+					<entry title="Driver Path" value="C:\WINDOWS\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+			<section title="OneNote for Windows 10">
+				<entry title="Printer Port" value="Microsoft.Office.OneNote_16001.14326.22594.0_x64__8wekyb3d8bbwe_microsoft.onenoteim_S-1-5-21-4191619921-3762429121-783380148-1002" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="300 * 300 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft Software Printer Driver (v6.03)" />
+					<entry title="Driver Path" value="C:\WINDOWS\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="Network" id="10">
+		<entry title="You are connected to the internet" value="" />
+		<entry title="Connected through" value="Realtek PCIe FE Family Controller" />
+		<entry title="IP Address" value="192.168.55.61" />
+		<entry title="Subnet mask" value="255.255.255.0" />
+		<entry title="Gateway server" value="192.168.55.1" />
+		<entry title="Preferred DNS server" value="8.8.8.8" />
+		<entry title="Alternate DNS server" value="1.1.1.1" />
+		<entry title="DHCP" value="Disabled" />
+		<entry title="Adapter Type" value="Ethernet" />
+		<entry title="NetBIOS over TCP/IP" value="Enabled via DHCP" />
+		<entry title="NETBIOS Node Type" value="Hybrid node" />
+		<entry title="Link Speed" value="20.8 KBps" />
+		<section title="Computer Name">
+			<entry title="NetBIOS Name" value="DESKTOP-7MA1DLC" />
+			<entry title="DNS Name" value="DESKTOP-7MA1DLC" />
+			<entry title="Membership" value="Part of workgroup" />
+			<entry title="Workgroup" value="WORKGROUP" />
+		</section>
+		<section title="Remote Desktop">
+			<entry title="Disabled" value="" />
+			<section title="Console">
+				<entry title="State" value="Active" />
+				<entry title="Domain" value="DESKTOP-7MA1DLC" />
+			</section>
+		</section>
+		<section title="WinInet Info">
+			<entry value="LAN Connection" />
+			<entry value="Local system uses a local area network to connect to the Internet" />
+			<entry value="Local system has RAS to connect to the Internet" />
+		</section>
+		<section title="Wi-Fi Info">
+			<entry value="Wi-Fi not enabled" />
+		</section>
+		<section title="WinHTTPInfo">
+			<entry title="WinHTTPSessionProxyType" value="No proxy" />
+			<entry title="Session Proxy" value="" />
+			<entry title="Session Proxy Bypass" value="" />
+			<entry title="Connect Retries" value="5" />
+			<entry title="Connect Timeout (ms)" value="60,000" />
+			<entry title="HTTP Version" value="HTTP 1.1" />
+			<entry title="Max Connects Per 1.0 Servers" value="INFINITE" />
+			<entry title="Max Connects Per Servers" value="INFINITE" />
+			<entry title="Max HTTP automatic redirects" value="10" />
+			<entry title="Max HTTP status continue" value="10" />
+			<entry title="Send Timeout (ms)" value="30,000" />
+			<entry title="IEProxy Auto Detect" value="Yes" />
+			<entry title="IEProxy Auto Config" value="" />
+			<entry title="IEProxy" value="" />
+			<entry title="IEProxy Bypass" value="" />
+			<entry title="Default Proxy Config Access Type" value="No proxy" />
+			<entry title="Default Config Proxy" value="" />
+			<entry title="Default Config Proxy Bypass" value="" />
+		</section>
+		<section title="Sharing and Discovery">
+			<entry title="Network Discovery" value="Enabled" />
+			<entry title="File and Printer Sharing" value="Enabled" />
+			<entry title="File and printer sharing service" value="Enabled" />
+			<entry title="Simple File Sharing" value="Enabled" />
+			<entry title="Administrative Shares" value="Enabled" />
+			<entry title="Network access: Sharing and security model for local accounts" value="Classic - local users authenticate as themselves" />
+		</section>
+		<section title="Adapters List">
+			<section title="Enabled">
+				<section title="Bluetooth Device (Personal Area Network)">
+					<entry title="Connection Name" value="Bluetooth Network Connection" />
+					<entry title="DHCP enabled" value="Yes" />
+					<entry title="MAC Address" value="00-1A-7D-DA-71-13" />
+				</section>
+				<section title="Realtek PCIe FE Family Controller">
+					<entry title="Connection Name" value="Ethernet" />
+					<entry title="NetBIOS over TCPIP" value="Yes" />
+					<entry title="DHCP enabled" value="No" />
+					<entry title="MAC Address" value="00-E0-4C-DE-22-92" />
+					<entry title="IP Address" value="192.168.55.61" />
+					<entry title="Subnet mask" value="255.255.255.0" />
+					<entry title="Gateway server" value="192.168.55.1" />
+					<entry title="DNS Server" value="8.8.8.8" />
+					<entry value="1.1.1.1" />
+				</section>
+			</section>
+		</section>
+		<section title="Network Shares">
+			<entry title="Users" value="C:\Users" />
+		</section>
+		<section title="Current TCP Connections">
+			<section title="C:\Program Files (x86)\Microsoft\EdgeWebView\Application\157.0.4341.60\msedgewebview2.exe (10688)">
+				<entry title="Local 192.168.55.61:50281" value="ESTABLISHED Remote 57.144.141.32:443 (HTTPS)" />
+			</section>
+			<section title="C:\Windows\System32\smartscreen.exe (8608)">
+				<entry title="Local 192.168.55.61:50292" value="ESTABLISHED Remote 57.155.48.216:443 (HTTPS)" />
+			</section>
+			<section title="C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe (7956)">
+				<entry title="Local 192.168.55.61:50276" value="ESTABLISHED Remote 2.19.212.196:443 (HTTPS)" />
+				<entry title="Local 192.168.55.61:50282" value="ESTABLISHED Remote 23.55.44.100:443 (HTTPS)" />
+				<entry title="Local 192.168.55.61:50283" value="ESTABLISHED Remote 204.79.197.222:443 (HTTPS)" />
+				<entry title="Local 192.168.55.61:50284" value="ESTABLISHED Remote 23.11.38.161:80 (HTTP)" />
+				<entry title="Local 192.168.55.61:50285" value="ESTABLISHED Remote 13.107.253.59:443 (HTTPS)" />
+				<entry title="Local 192.168.55.61:50286" value="ESTABLISHED Remote 131.253.33.254:443 (HTTPS)" />
+				<entry title="Local 192.168.55.61:50287" value="ESTABLISHED Remote 13.107.246.72:443 (HTTPS)" />
+			</section>
+			<section title="CNAB5RPD.EXE (5976)">
+				<entry title="Local 0.0.0.0:49707" value="LISTEN" />
+			</section>
+			<section title="lsass.exe (684)">
+				<entry title="Local 0.0.0.0:49664" value="LISTEN" />
+			</section>
+			<section title="rustdesk.exe (4364)">
+				<entry title="Local 192.168.55.61:50271" value="LISTEN" />
+				<entry title="Local 192.168.55.61:50271" value="ESTABLISHED Remote 192.168.55.253:52285" />
+				<entry title="Local 192.168.55.61:50299" value="SYN-SENT Remote 192.168.55.253:21114" />
+			</section>
+			<section title="services.exe (676)">
+				<entry title="Local 0.0.0.0:49670" value="LISTEN" />
+			</section>
+			<section title="spoolsv.exe (2524)">
+				<entry title="Local 0.0.0.0:49668" value="LISTEN" />
+				<entry title="Local 192.168.55.61:49713" value="ESTABLISHED Remote 192.168.55.65:49668" />
+				<entry title="Local 192.168.55.61:49712" value="ESTABLISHED Remote 192.168.55.65:49668" />
+				<entry title="Local 192.168.55.61:49711" value="ESTABLISHED Remote 192.168.55.65:49668" />
+				<entry title="Local 192.168.55.61:49710" value="ESTABLISHED Remote 192.168.55.65:135 (DCE)" />
+			</section>
+			<section title="svchost.exe (11076)">
+				<entry title="Local 0.0.0.0:7680" value="LISTEN" />
+			</section>
+			<section title="svchost.exe (1312)">
+				<entry title="Local 0.0.0.0:49666" value="LISTEN" />
+			</section>
+			<section title="svchost.exe (1344)">
+				<entry title="Local 0.0.0.0:49667" value="LISTEN" />
+			</section>
+			<section title="svchost.exe (3300)">
+				<entry title="Local 192.168.55.61:49708" value="ESTABLISHED Remote 4.213.25.242:443 (HTTPS)" />
+			</section>
+			<section title="svchost.exe (5676)">
+				<entry title="Local 0.0.0.0:5040" value="LISTEN" />
+			</section>
+			<section title="svchost.exe (924)">
+				<entry title="Local 0.0.0.0:135 (DCE)" value="LISTEN" />
+			</section>
+			<section title="System Process">
+				<entry title="Local 192.168.55.61:50270" value="TIME-WAIT Remote 192.168.55.253:21116" />
+				<entry title="Local 192.168.55.61:50291" value="TIME-WAIT Remote 192.168.55.253:21116" />
+				<entry title="Local 192.168.55.61:50275" value="TIME-WAIT Remote 192.168.55.253:21116" />
+				<entry title="Local 192.168.55.61:50274" value="TIME-WAIT Remote 192.168.55.253:21116" />
+				<entry title="Local 192.168.55.61:50267" value="TIME-WAIT Remote 192.168.55.253:21116" />
+				<entry title="Local 192.168.55.61:50294" value="TIME-WAIT Remote 74.151.238.138:443 (HTTPS)" />
+				<entry title="Local 192.168.55.61:50293" value="TIME-WAIT Remote 192.168.55.253:21116" />
+			</section>
+			<section title="System Process">
+				<entry title="Local 0.0.0.0:445 (Windows shares)" value="LISTEN" />
+				<entry title="Local 0.0.0.0:5357" value="LISTEN" />
+				<entry title="Local 192.168.55.61:50290" value="ESTABLISHED Remote 192.168.55.21:445 (Windows shares)" />
+				<entry title="Local 192.168.55.61:139 (NetBIOS session service)" value="LISTEN" />
+			</section>
+			<section title="wininit.exe (524)">
+				<entry title="Local 0.0.0.0:49665" value="LISTEN" />
+			</section>
+		</section>
+	</mainsection>
+</speccydata>

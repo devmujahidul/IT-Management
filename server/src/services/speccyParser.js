@@ -46,6 +46,44 @@ function sectionEntries(sections, title) {
     .flatMap((section) => section.entries);
 }
 
+const NETWORK_FIELD = /^(mac address|ip address|ipv4 address|ipv6 address|subnet mask|default gateway|gateway server|gateway|dns server|dhcp enabled|connection name|netbios over tcpip)$/i;
+
+function collectNetworkEntries(sections, output = []) {
+  for (const section of sections) {
+    for (const entry of section.entries) {
+      if (entry.value && NETWORK_FIELD.test(entry.title.trim())) {
+        output.push({ name: entry.title, value: entry.value });
+      }
+      collectNetworkEntries(entry.children, output);
+    }
+    collectNetworkEntries(section.sections, output);
+  }
+  return output;
+}
+
+function uniqueEntries(entries) {
+  const seen = new Set();
+  return entries.filter((entry) => {
+    const key = `${entry.name}|${entry.value}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
+function networkValue(entries, pattern) {
+  return entries.find((entry) => pattern.test(entry.name))?.value || "";
+}
+
+export function extractNetworkInfo(sections) {
+  const networkInterfaces = uniqueEntries(collectNetworkEntries(sections || []));
+  return {
+    ipAddress: networkValue(networkInterfaces, /ipv4|ip address/i),
+    macAddress: networkValue(networkInterfaces, /mac/i),
+    networkInterfaces
+  };
+}
+
 function parseSpeccyDate(value) {
   if (!value) return undefined;
   const match = /^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})([+-]\d{4})?$/.exec(value);
@@ -95,18 +133,13 @@ export async function parseSpeccyFile(filePath) {
     }
   }
 
-  const networkSections = allSections.filter((section) =>
-    section.title.toLowerCase().includes("network")
-  );
   return {
     ...parseIdentity(filePath),
     sourceFile: path.basename(filePath),
     speccyCapturedAt: parseSpeccyDate(root.$?.localtime),
+    ...extractNetworkInfo(sections),
     summary,
     components,
-    networkInterfaces: networkSections.flatMap((section) =>
-      section.entries.map((entry) => ({ name: entry.title, value: entry.value }))
-    ),
     rawReport: { sections }
   };
 }

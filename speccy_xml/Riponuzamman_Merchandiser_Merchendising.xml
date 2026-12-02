@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<speccydata version="1.34.084" formatversion="2.0" languageID="0" time="20261123T032413" localtime="20261123T092413+0600">
+	<mainsection title="Summary">
+		<section title="Operating System" id="1">
+			<entry value="" />
+		</section>
+		<section title="CPU" id="2">
+			<entry value="" />
+		</section>
+		<section title="RAM" id="3">
+			<entry value="" />
+		</section>
+		<section title="Motherboard" id="4">
+			<entry value="" />
+		</section>
+		<section title="Graphics" id="5">
+			<entry value="" />
+		</section>
+		<section title="Storage" id="6">
+			<entry value="" />
+		</section>
+		<section title="Optical Drives" id="7">
+			<entry value="" />
+		</section>
+		<section title="Audio" id="8">
+			<entry value="" />
+		</section>
+	</mainsection>
+	<mainsection title="Operating System" id="1">
+		<entry value="" />
+	</mainsection>
+	<mainsection title="CPU" id="2">
+		<entry value="" />
+	</mainsection>
+	<mainsection title="RAM" id="3">
+		<entry value="" />
+	</mainsection>
+	<mainsection title="Motherboard" id="4">
+		<entry value="" />
+	</mainsection>
+	<mainsection title="Graphics" id="5">
+		<entry value="" />
+	</mainsection>
+	<mainsection title="Storage" id="6">
+		<entry value="" />
+	</mainsection>
+	<mainsection title="Optical Drives" id="7">
+		<entry value="" />
+	</mainsection>
+	<mainsection title="Audio" id="8">
+		<entry value="" />
+	</mainsection>
+	<mainsection title="Peripherals" id="9">
+		<section title="HID Keyboard Device">
+			<entry title="Device Kind" value="Keyboard" />
+			<entry title="Device Name" value="HID Keyboard Device" />
+			<entry title="Vendor" value="A4 Tech Co Ltd" />
+			<entry title="Location" value="USB Input Device" />
+			<section title="Driver">
+				<entry title="Date" value="6-21-2006" />
+				<entry title="Version" value="10.0.19041.1" />
+				<entry title="File" value="C:\Windows\system32\DRIVERS\kbdhid.sys" />
+				<entry title="File" value="C:\Windows\system32\DRIVERS\kbdclass.sys" />
+			</section>
+		</section>
+		<section title="HID-compliant mouse">
+			<entry title="Device Kind" value="Mouse" />
+			<entry title="Device Name" value="HID-compliant mouse" />
+			<entry title="Vendor" value="Logitech" />
+			<entry title="Location" value="USB Input Device" />
+			<section title="Driver">
+				<entry title="Date" value="6-21-2006" />
+				<entry title="Version" value="10.0.19041.1" />
+				<entry title="File" value="C:\Windows\system32\DRIVERS\mouhid.sys" />
+				<entry title="File" value="C:\Windows\system32\DRIVERS\mouclass.sys" />
+			</section>
+		</section>
+		<section title="Microsoft enhanced Point and Print driver">
+			<entry title="Device Kind" value="Printer" />
+			<entry title="Device Name" value="Microsoft enhanced Point and Print driver" />
+			<entry title="Vendor" value="Microsoft" />
+			<entry title="Comment" value="\\192.168.55.32\HP Smart Tank 580-590 series" />
+			<entry title="Location" value="\Users\S-1-5-21-2486086051-87269998-976021668-1001\Printers\^\^\192.168.55.32^\HP Smart Tank 580-590 series" />
+			<section title="Driver">
+				<entry title="Date" value="6-21-2006" />
+				<entry title="Version" value="10.0.19041.6456" />
+			</section>
+		</section>
+		<section title="Printers">
+			<section title="\\SHAFIUR\Canon LBP3300">
+				<entry title="Share Name" value="Canon LBP3300" />
+				<entry title="Printer Port" value="USB001" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 dpi Monochrome" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Canon LBP3300 (v3.114)" />
+					<entry title="Driver Path" value="C:\Windows\system32\spool\DRIVERS\x64\3\CNAB5M.DLL" />
+				</section>
+			</section>
+			<section title="\\192.168.55.54\EPSON L130 Series">
+				<entry title="Share Name" value="EPSON L130 Series" />
+				<entry title="Printer Port" value="USB003" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="360 * 360 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="EPSON L130 Series (v2.00)" />
+					<entry title="Driver Path" value="C:\Windows\system32\spool\DRIVERS\x64\3\E_YMAIN6E.DLL" />
+				</section>
+			</section>
+			<section title="\\192.168.55.54\Canon LBP3300 (Default Printer)">
+				<entry title="Share Name" value="Canon LBP3300" />
+				<entry title="Printer Port" value="USB001" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 dpi Monochrome" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Canon LBP3300 (v3.114)" />
+					<entry title="Driver Path" value="C:\Windows\system32\spool\DRIVERS\x64\3\CNAB5M.DLL" />
+				</section>
+			</section>
+			<section title="\\192.168.55.36\Canon LBP3300">
+				<entry title="Share Name" value="Canon LBP3300" />
+				<entry title="Printer Port" value="USB001" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 dpi Monochrome" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Canon LBP3300 (v3.114)" />
+					<entry title="Driver Path" value="C:\Windows\system32\spool\DRIVERS\x64\3\CNAB5M.DLL" />
+				</section>
+			</section>
+			<section title="\\192.168.55.32\HP Smart Tank 580-590 series">
+				<entry title="Share Name" value="HP Smart Tank 580-590 series" />
+				<entry title="Printer Port" value="USB001" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft enhanced Point and Print driver (v6.03)" />
+					<entry title="Driver Path" value="C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+			<section title="Fax">
+				<entry title="Printer Port" value="SHRFAX:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="200 * 200 dpi Monochrome" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft Shared Fax Driver (v4.00)" />
+					<entry title="Driver Path" value="C:\Windows\system32\spool\DRIVERS\x64\3\FXSDRV.DLL" />
+				</section>
+			</section>
+			<section title="Microsoft Print to PDF">
+				<entry title="Printer Port" value="PORTPROMPT:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft Print To PDF (v6.03)" />
+					<entry title="Driver Path" value="C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+			<section title="Microsoft XPS Document Writer">
+				<entry title="Printer Port" value="PORTPROMPT:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft XPS Document Writer v4 (v6.03)" />
+					<entry title="Driver Path" value="C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+			<section title="Nitro PDF Creator">
+				<entry title="Printer Port" value="Nitro PDF 13 Port:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Nitro PDF Driver 13 (v6.03)" />
+					<entry title="Driver Path" value="C:\Windows\system32\spool\DRIVERS\x64\3\PSCRIPT5.DLL" />
+				</section>
+			</section>
+			<section title="OneNote for Windows 10">
+				<entry title="Printer Port" value="Microsoft.Office.OneNote_16001.14326.22594.0_x64__8wekyb3d8bbwe_microsoft.onenoteim_S-1-5-21-2486086051-87269998-976021668-1001" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="300 * 300 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft Software Printer Driver (v6.03)" />
+					<entry title="Driver Path" value="C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="Network" id="10">
+		<entry value="" />
+	</mainsection>
+</speccydata>

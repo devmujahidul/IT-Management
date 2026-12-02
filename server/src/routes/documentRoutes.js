@@ -3,7 +3,7 @@ import path from "node:path";
 import Employee from "../models/Employee.js";
 import Maintenance from "../models/Maintenance.js";
 import { requireAuth, requireRoles } from "../utils/auth.js";
-import { getBranding, pdfFromEmployeeTag, renderEmployeeHtml, renderServiceAcknowledgeBody, renderServiceTablesOnly, renderSpeccySections } from "../services/documentService.js";
+import { combineServiceRecords, getBranding, pdfFromEmployeeTag, renderEmployeeHtml, renderDeviceServiceAcknowledgeBody, renderServiceAcknowledgeBody, renderServiceTablesOnly, renderSpeccySections } from "../services/documentService.js";
 
 const router = express.Router();
 router.use(requireAuth);
@@ -11,6 +11,39 @@ router.use(requireAuth);
 router.get("/blank-service-tables", async (_request, response, next) => {
   try {
     const html = await renderEmployeeHtml({ employeeName: "", department: "" }, "Blank service record tables", renderServiceTablesOnly(), { barePrint: true });
+    response.type("html").send(html);
+  } catch (error) { next(error); }
+});
+
+router.get("/blank-device-service-tables", async (_request, response, next) => {
+  try {
+    const html = await renderEmployeeHtml({ employeeName: "", department: "" }, "Blank other device service tables", renderServiceTablesOnly(), { barePrint: true });
+    response.type("html").send(html);
+  } catch (error) { next(error); }
+});
+
+router.get("/blank-universal-service-form", async (_request, response, next) => {
+  try {
+    const html = await renderEmployeeHtml(
+      {},
+      "Universal IT Service Form",
+      renderDeviceServiceAcknowledgeBody(),
+      { deviceDocument: true, autoPrint: true }
+    );
+    response.type("html").send(html);
+  } catch (error) { next(error); }
+});
+
+router.get("/device/:maintenanceId", async (request, response, next) => {
+  try {
+    const record = await Maintenance.findById(request.params.maintenanceId).lean();
+    if (!record || record.serviceScope !== "device") return response.status(404).json({ message: "Device service record not found" });
+    const html = await renderEmployeeHtml(
+      { employeeName: record.deviceName || record.deviceType || "Unidentified device", department: record.location || "" },
+      "Universal IT Service Form",
+      renderDeviceServiceAcknowledgeBody(record),
+      { deviceDocument: true, autoPrint: true }
+    );
     response.type("html").send(html);
   } catch (error) { next(error); }
 });
@@ -37,7 +70,7 @@ function selectedDetails(sections, sectionTitle, titles) {
   });
 }
 
-function specificationBody(employee) {
+function specificationBody(employee, supersededBy = "") {
   const networkEntries = (employee.networkInterfaces || [])
     .filter((entry) => /mac|ipv4|ipv6|ip address|gateway|adapter|connection/i.test(`${entry.name} ${entry.value}`))
     .slice(0, 12)
@@ -51,7 +84,10 @@ function specificationBody(employee) {
     { title: "Storage", entries: [{ title: "Primary storage", value: employee.summary?.Storage || "" }, ...selectedDetails(employee.rawReport?.sections, "Storage", ["Manufacturer", "Model", "Serial Number", "Capacity", "Interface", "Firmware Version Number"])] },
     { title: "Network", entries: networkEntries.length ? networkEntries : [{ title: "Network details", value: "Not reported" }] }
   ];
-  return `<section class="print-page"><h3>Asset identity</h3><div class="identity-grid"><div><strong>Employee</strong>${employee.employeeName}</div><div><strong>Designation</strong>${employee.designation || ""}</div><div><strong>Department</strong>${employee.department || ""}</div><div><strong>Asset tag</strong>${employee.assetTag || "Not assigned"}</div><div><strong>Employee number</strong>${employee.employeeNumber || "Not assigned"}</div><div><strong>Assigned IP</strong>${employee.ipAddress || "Not assigned"}</div></div><h3>Basic PC information</h3>${renderSpeccySections(conciseSections)}</section>`;
+  const replacementReference = supersededBy
+    ? `<div class="replacement-reference">SUPERSEDED — Newer information page: ${supersededBy}</div>`
+    : "";
+  return `<section class="print-page">${replacementReference}<h3>Asset identity</h3><div class="identity-grid"><div><strong>PC / specification number</strong><span class="specification-number">${employee.pcNumber || "Not assigned"}</span></div><div><strong>Employee</strong>${employee.employeeName}</div><div><strong>Designation</strong>${employee.designation || ""}</div><div><strong>Department</strong>${employee.department || ""}</div><div><strong>Asset tag</strong>${employee.assetTag || "Not assigned"}</div><div><strong>Employee number</strong>${employee.employeeNumber || "Not assigned"}</div><div><strong>Assigned IP</strong>${employee.ipAddress || "Not assigned"}</div></div><h3>Basic PC information</h3>${renderSpeccySections(conciseSections)}</section>`;
 }
 
 function stripDocumentBody(html) {
@@ -63,7 +99,7 @@ function specificationTagCard(employee, branding) {
   const network = employee.networkInterfaces || [];
   const findNetwork = (pattern, fallback) => network.find((entry) => pattern.test(`${entry.name || ""} ${entry.value || ""}`))?.value || fallback;
   const logo = branding.logoPath ? `<img class="spec-tag-logo" src="/uploads/${encodeURIComponent(path.basename(branding.logoPath))}" alt="">` : "";
-  return `<article class="spec-tag-card">${logo}<div class="spec-tag-company">${text(branding.companyName || "Company")}</div><div class="spec-tag-address">${text(branding.address)}</div><h3>PC SPECIFICATION TAG</h3><strong class="spec-tag-number">${text(employee.employeeNumber || "Not assigned")}</strong><strong class="spec-tag-name">${text(employee.employeeName)}</strong><span>${text(employee.department || "Department not recorded")}</span><div class="spec-tag-grid"><b>CPU</b><span>${text(employee.summary?.CPU || "Not reported")}</span><b>RAM</b><span>${text(employee.summary?.RAM || "Not reported")}</span><b>Storage</b><span>${text(employee.summary?.Storage || "Not reported")}</span><b>IP</b><span>${text(findNetwork(/ipv4|ip address/i, employee.ipAddress || "Not captured"))}</span><b>MAC</b><span>${text(findNetwork(/mac/i, employee.macAddress || "MAC not captured"))}</span></div><small>IT Officer (IT Engineering): ${text(branding.developerName || "Mujahidul Islam")} | ${text(branding.developerRole || "IT Engineering")}</small></article>`;
+  return `<article class="spec-tag-card">${logo}<div class="spec-tag-company">${text(branding.companyName || "Company")}</div><div class="spec-tag-address">${text(branding.address)}</div><h3>PC SPECIFICATION TAG</h3><strong class="spec-tag-number">${text(employee.pcNumber || employee.employeeNumber || "Not assigned")}</strong><strong class="spec-tag-name">${text(employee.employeeName)}</strong><span>${text(employee.department || "Department not recorded")}</span><div class="spec-tag-grid"><b>CPU</b><span>${text(employee.summary?.CPU || "Not reported")}</span><b>RAM</b><span>${text(employee.summary?.RAM || "Not reported")}</span><b>Storage</b><span>${text(employee.summary?.Storage || "Not reported")}</span><b>IP</b><span>${text(findNetwork(/ipv4|ip address/i, employee.ipAddress || "Not captured"))}</span><b>MAC</b><span>${text(findNetwork(/mac/i, employee.macAddress || "MAC not captured"))}</span></div><small>IT Officer (IT Engineering): ${text(branding.developerName || "Mujahidul Islam")} | ${text(branding.developerRole || "IT Engineering")}</small></article>`;
 }
 
 router.get("/bulk", async (request, response, next) => {
@@ -99,11 +135,30 @@ router.get("/:employeeId/specification", async (request, response, next) => {
   } catch (error) { next(error); }
 });
 
+router.get("/:employeeId/specification/:pcNumber", async (request, response, next) => {
+  try {
+    const employee = await Employee.findById(request.params.employeeId).lean();
+    if (!employee) return response.status(404).json({ message: "Employee not found" });
+    const version = (employee.specificationHistory || []).find((item) => item.pcNumber === request.params.pcNumber);
+    if (!version) return response.status(404).json({ message: "PC specification history not found" });
+    const historicalEmployee = { ...employee, ...version };
+    const html = await renderEmployeeHtml(
+      historicalEmployee,
+      "Superseded PC Specification",
+      specificationBody(historicalEmployee, version.supersededBy),
+      { supersededBy: version.supersededBy }
+    );
+    if (request.query.format === "html") return response.type("html").send(html);
+    await pdfFromEmployeeTag(historicalEmployee, response, { supersededBy: version.supersededBy });
+  } catch (error) { next(error); }
+});
+
 router.get("/:employeeId/service-form", async (request, response, next) => {
   try {
     const employee = await Employee.findById(request.params.employeeId).lean();
     if (!employee) return response.status(404).json({ message: "Employee not found" });
-    const html = await renderEmployeeHtml(employee, "IT Service Acknowledge", renderServiceAcknowledgeBody(employee));
+    const records = await Maintenance.find({ employee: request.params.employeeId }).sort({ openedAt: 1, createdAt: 1 }).lean();
+    const html = await renderEmployeeHtml(employee, "IT Service Acknowledge", renderServiceAcknowledgeBody(employee, combineServiceRecords(records)));
     response.type("html").send(html);
   } catch (error) { next(error); }
 });
@@ -119,7 +174,12 @@ router.get("/:employeeId/service/:maintenanceId", async (request, response, next
   try {
     const [employee, record] = await Promise.all([Employee.findById(request.params.employeeId).lean(), Maintenance.findById(request.params.maintenanceId).lean()]);
     if (!employee || !record) return response.status(404).json({ message: "Service record not found" });
-    const html = await renderEmployeeHtml(employee, "IT Service Acknowledge", renderServiceAcknowledgeBody(employee, record));
+    const dayStart = new Date(record.openedAt);
+    dayStart.setHours(0, 0, 0, 0);
+    const dayEnd = new Date(dayStart);
+    dayEnd.setDate(dayEnd.getDate() + 1);
+    const records = await Maintenance.find({ employee: request.params.employeeId, openedAt: { $gte: dayStart, $lt: dayEnd } }).sort({ openedAt: 1, createdAt: 1 }).lean();
+    const html = await renderEmployeeHtml(employee, "IT Service Acknowledge", renderServiceAcknowledgeBody(employee, combineServiceRecords(records)));
     response.type("html").send(html);
   } catch (error) { next(error); }
 });
@@ -128,7 +188,12 @@ router.get("/:employeeId/service/:maintenanceId/tables", async (request, respons
   try {
     const [employee, record] = await Promise.all([Employee.findById(request.params.employeeId).lean(), Maintenance.findById(request.params.maintenanceId).lean()]);
     if (!employee || !record) return response.status(404).json({ message: "Service record not found" });
-    const html = await renderEmployeeHtml(employee, "Service request and work records", renderServiceTablesOnly(record), { barePrint: true });
+    const dayStart = new Date(record.openedAt);
+    dayStart.setHours(0, 0, 0, 0);
+    const dayEnd = new Date(dayStart);
+    dayEnd.setDate(dayEnd.getDate() + 1);
+    const records = await Maintenance.find({ employee: request.params.employeeId, openedAt: { $gte: dayStart, $lt: dayEnd } }).sort({ openedAt: 1, createdAt: 1 }).lean();
+    const html = await renderEmployeeHtml(employee, "Service request and work records", renderServiceTablesOnly(combineServiceRecords(records)), { barePrint: true });
     response.type("html").send(html);
   } catch (error) { next(error); }
 });

@@ -1,0 +1,2985 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<speccydata version="1.34.084" formatversion="2.0" languageID="0" time="20261124T064220" localtime="20261124T124220+0600">
+	<mainsection title="Summary">
+		<section title="Operating System" id="1">
+			<entry title="Windows 10 Pro 64-bit" value="" />
+		</section>
+		<section title="CPU" id="2">
+			<entry title="Intel Core i3 9100 @ 3.60GHz" value="61 °C" />
+			<entry title="Coffee Lake 14nm Technology" value="" />
+		</section>
+		<section title="RAM" id="3">
+			<entry title="4.00GB Single-Channel DDR4 @ 1200MHz (19-19-19-43)" value="" />
+		</section>
+		<section title="Motherboard" id="4">
+			<entry title="Gigabyte Technology Co., Ltd. H310M S2P 2.0 (U3E1)" value="17 °C" />
+		</section>
+		<section title="Graphics" id="5">
+			<entry title="VA2261 Series (1920x1080@60Hz)" value="" />
+			<entry title="Intel UHD Graphics 630 (Gigabyte)" value="" />
+		</section>
+		<section title="Storage" id="6">
+			<entry title="119GB KingFast (SATA (SSD))" value="45 °C" />
+		</section>
+		<section title="Optical Drives" id="7">
+			<entry title="No optical disk drives detected" value="" />
+		</section>
+		<section title="Audio" id="8">
+			<entry title="Intel Display Audio" value="" />
+		</section>
+	</mainsection>
+	<mainsection title="Operating System" id="1">
+		<entry>
+			<entry title="Model" value="Windows 10" />
+			<entry title="Edition" value="Pro" />
+			<entry title="Architecture" value="64-bit" />
+			<entry title="Service Pack" value="" />
+		</entry>
+		<entry value="Computer type: Desktop" />
+		<entry value="Installation Date: 18-09-26 5:10:37 AM" />
+		<section title="Windows Security Center">
+			<entry title="User Account Control (UAC)" value="Enabled" />
+			<entry title="Notify level" value="2 - Default" />
+			<entry title="Firewall" value="Enabled" />
+		</section>
+		<section title="Windows Update">
+			<entry title="AutoUpdate" value="Not configured" />
+		</section>
+		<section title="Windows Defender">
+			<entry title="Windows Defender" value="Enabled" />
+		</section>
+		<section title="Antivirus">
+			<entry title="Antivirus" value="Enabled" />
+			<entry title="Display Name" value="Windows Defender" />
+			<entry title="Virus Signature Database" value="Up to date" />
+		</section>
+		<section title=".NET Frameworks installed">
+			<entry title="v4.8 Full" value="" />
+			<entry title="v4.8 Client" value="" />
+		</section>
+		<section title="Internet Explorer">
+			<entry title="Version" value="11.3636.19041.0" />
+		</section>
+		<section title="PowerShell">
+			<entry title="Version" value="5.1.19041.1" />
+		</section>
+		<section title="Environment Variables">
+			<entry title="USERPROFILE" value="C:\Users\QS" />
+			<entry title="SystemRoot" value="C:\Windows" />
+			<section title="User Variables">
+				<entry title="OneDrive" value="C:\Users\QS\OneDrive" />
+				<entry title="Path" value="C:\Users\QS\AppData\Local\Microsoft\WindowsApps" />
+				<entry title="TEMP" value="C:\Users\QS\AppData\Local\Temp" />
+				<entry title="TMP" value="C:\Users\QS\AppData\Local\Temp" />
+			</section>
+			<section title="Machine Variables">
+				<entry title="ComSpec" value="C:\Windows\system32\cmd.exe" />
+				<entry title="DriverData" value="C:\Windows\System32\Drivers\DriverData" />
+				<entry title="NUMBER_OF_PROCESSORS" value="4" />
+				<entry title="OS" value="Windows_NT" />
+				<entry title="Path" value="C:\Windows\system32" />
+				<entry value="C:\Windows" />
+				<entry value="C:\Windows\System32\Wbem" />
+				<entry value="C:\Windows\System32\WindowsPowerShell\v1.0\" />
+				<entry value="C:\Windows\System32\OpenSSH\" />
+				<entry title="PATHEXT" value=".COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC" />
+				<entry title="PROCESSOR_ARCHITECTURE" value="AMD64" />
+				<entry title="PROCESSOR_IDENTIFIER" value="Intel64 Family 6 Model 158 Stepping 11, GenuineIntel" />
+				<entry title="PROCESSOR_LEVEL" value="6" />
+				<entry title="PROCESSOR_REVISION" value="9e0b" />
+				<entry title="PSModulePath" value="%ProgramFiles%\WindowsPowerShell\Modules" />
+				<entry value="C:\Windows\system32\WindowsPowerShell\v1.0\Modules" />
+				<entry title="TEMP" value="C:\Windows\TEMP" />
+				<entry title="TMP" value="C:\Windows\TEMP" />
+				<entry title="USERNAME" value="SYSTEM" />
+				<entry title="windir" value="C:\Windows" />
+			</section>
+		</section>
+		<section title="Power Profile">
+			<entry title="Active power scheme" value="Balanced" />
+			<entry title="Hibernation" value="Enabled" />
+			<entry title="Turn Off Monitor after: (On AC Power)" value="10 min" />
+			<entry title="Turn Off Hard Disk after: (On AC Power)" value="20 min" />
+			<entry title="Suspend after: (On AC Power)" value="30 min" />
+			<entry title="Screen saver" value="Disabled" />
+		</section>
+		<section title="Uptime">
+			<section title="Current Session">
+				<entry title="Current Time" value="24-11-26 12:42:20 PM" />
+				<entry title="Current Uptime" value="77 sec (0d, 00h, 01m, 17s)" />
+				<entry title="Last Boot Time" value="24-11-26 12:41:03 PM" />
+			</section>
+		</section>
+		<section title="Services">
+			<entry title="Running" value="AdobeUpdateService" />
+			<entry title="Running" value="Advanced SystemCare Service 19" />
+			<entry title="Running" value="Application Information" />
+			<entry title="Running" value="AppX Deployment Service (AppXSVC)" />
+			<entry title="Running" value="AVCTP service" />
+			<entry title="Running" value="Background Tasks Infrastructure Service" />
+			<entry title="Running" value="Base Filtering Engine" />
+			<entry title="Running" value="BitLocker Drive Encryption Service" />
+			<entry title="Running" value="Canon Inkjet Printer/Scanner/Fax Extended Survey Program" />
+			<entry title="Running" value="Capability Access Manager Service" />
+			<entry title="Running" value="Clipboard User Service_60540" />
+			<entry title="Running" value="CNG Key Isolation" />
+			<entry title="Running" value="COM+ Event System" />
+			<entry title="Running" value="Connected Devices Platform Service" />
+			<entry title="Running" value="Connected Devices Platform User Service_60540" />
+			<entry title="Running" value="CoreMessaging" />
+			<entry title="Running" value="Cryptographic Services" />
+			<entry title="Running" value="Data Usage" />
+			<entry title="Running" value="DCOM Server Process Launcher" />
+			<entry title="Running" value="Device Association Service" />
+			<entry title="Running" value="DevQuery Background Discovery Broker" />
+			<entry title="Running" value="DHCP Client" />
+			<entry title="Running" value="Diagnostic Policy Service" />
+			<entry title="Running" value="Diagnostic Service Host" />
+			<entry title="Running" value="Display Policy Service" />
+			<entry title="Running" value="Distributed Link Tracking Client" />
+			<entry title="Running" value="DNS Client" />
+			<entry title="Running" value="Epson Scanner Service" />
+			<entry title="Running" value="EPSON V3 Service4(06)" />
+			<entry title="Running" value="EPSON V3 Service4(11)" />
+			<entry title="Running" value="Function Discovery Provider Host" />
+			<entry title="Running" value="Function Discovery Resource Publication" />
+			<entry title="Running" value="Geolocation Service" />
+			<entry title="Running" value="Group Policy Client" />
+			<entry title="Running" value="Human Interface Device Service" />
+			<entry title="Running" value="Intel Content Protection HDCP Service" />
+			<entry title="Running" value="Intel Content Protection HECI Service" />
+			<entry title="Running" value="Intel HD Graphics Control Panel Service" />
+			<entry title="Running" value="Intel Storage Middleware Service" />
+			<entry title="Running" value="IObit Uninstaller Service" />
+			<entry title="Running" value="IP Helper" />
+			<entry title="Running" value="Local Session Manager" />
+			<entry title="Running" value="Microsoft Account Sign-in Assistant" />
+			<entry title="Running" value="Microsoft Defender Antivirus Network Inspection Service" />
+			<entry title="Running" value="Microsoft Defender Antivirus Service" />
+			<entry title="Running" value="Microsoft Defender Core Service" />
+			<entry title="Running" value="Microsoft Office Click-to-Run Service" />
+			<entry title="Running" value="Network Connected Devices Auto-Setup" />
+			<entry title="Running" value="Network Connection Broker" />
+			<entry title="Running" value="Network List Service" />
+			<entry title="Running" value="Network Location Awareness" />
+			<entry title="Running" value="Network Store Interface Service" />
+			<entry title="Running" value="Payments and NFC/SE Manager" />
+			<entry title="Running" value="Peer Name Resolution Protocol" />
+			<entry title="Running" value="Peer Networking Identity Manager" />
+			<entry title="Running" value="Plug and Play" />
+			<entry title="Running" value="Portable Device Enumerator Service" />
+			<entry title="Running" value="Power" />
+			<entry title="Running" value="Print Spooler" />
+			<entry title="Running" value="Program Compatibility Assistant Service" />
+			<entry title="Running" value="Radio Management Service" />
+			<entry title="Running" value="Realtek Audio Universal Service" />
+			<entry title="Running" value="Remote Access Connection Manager" />
+			<entry title="Running" value="Remote Procedure Call (RPC)" />
+			<entry title="Running" value="RPC Endpoint Mapper" />
+			<entry title="Running" value="RustDesk Service" />
+			<entry title="Running" value="Secondary Logon" />
+			<entry title="Running" value="Secure Socket Tunneling Protocol Service" />
+			<entry title="Running" value="Security Accounts Manager" />
+			<entry title="Running" value="Server" />
+			<entry title="Running" value="Shell Hardware Detection" />
+			<entry title="Running" value="SSDP Discovery" />
+			<entry title="Running" value="State Repository Service" />
+			<entry title="Running" value="SysMain" />
+			<entry title="Running" value="System Event Notification Service" />
+			<entry title="Running" value="System Events Broker" />
+			<entry title="Running" value="Task Scheduler" />
+			<entry title="Running" value="TCP/IP NetBIOS Helper" />
+			<entry title="Running" value="Themes" />
+			<entry title="Running" value="Time Broker" />
+			<entry title="Running" value="Touch Keyboard and Handwriting Panel Service" />
+			<entry title="Running" value="UltraViewer Service" />
+			<entry title="Running" value="Update Orchestrator Service" />
+			<entry title="Running" value="User Manager" />
+			<entry title="Running" value="User Profile Service" />
+			<entry title="Running" value="Web Account Manager" />
+			<entry title="Running" value="Windows Audio" />
+			<entry title="Running" value="Windows Audio Endpoint Builder" />
+			<entry title="Running" value="Windows Connection Manager" />
+			<entry title="Running" value="Windows Defender Firewall" />
+			<entry title="Running" value="Windows Event Log" />
+			<entry title="Running" value="Windows Font Cache Service" />
+			<entry title="Running" value="Windows Image Acquisition (WIA)" />
+			<entry title="Running" value="Windows Management Instrumentation" />
+			<entry title="Running" value="Windows Modules Installer" />
+			<entry title="Running" value="Windows Push Notifications System Service" />
+			<entry title="Running" value="Windows Push Notifications User Service_60540" />
+			<entry title="Running" value="Windows Search" />
+			<entry title="Running" value="Windows Security Service" />
+			<entry title="Running" value="WinHTTP Web Proxy Auto-Discovery Service" />
+			<entry title="Running" value="Workstation" />
+			<entry title="Stopped" value="ActiveX Installer (AxInstSV)" />
+			<entry title="Stopped" value="Agent Activation Runtime_60540" />
+			<entry title="Stopped" value="AllJoyn Router Service" />
+			<entry title="Stopped" value="App Readiness" />
+			<entry title="Stopped" value="Application Identity" />
+			<entry title="Stopped" value="Application Layer Gateway Service" />
+			<entry title="Stopped" value="Application Management" />
+			<entry title="Stopped" value="AssignedAccessManager Service" />
+			<entry title="Stopped" value="Auto Time Zone Updater" />
+			<entry title="Stopped" value="Background Intelligent Transfer Service" />
+			<entry title="Stopped" value="Block Level Backup Engine Service" />
+			<entry title="Stopped" value="Bluetooth Audio Gateway Service" />
+			<entry title="Stopped" value="Bluetooth Support Service" />
+			<entry title="Stopped" value="Bluetooth User Support Service_60540" />
+			<entry title="Stopped" value="BranchCache" />
+			<entry title="Stopped" value="CaptureService_60540" />
+			<entry title="Stopped" value="Cellular Time" />
+			<entry title="Stopped" value="Certificate Propagation" />
+			<entry title="Stopped" value="Client License Service (ClipSVC)" />
+			<entry title="Stopped" value="COM+ System Application" />
+			<entry title="Stopped" value="Connected User Experiences and Telemetry" />
+			<entry title="Stopped" value="ConsentUX_60540" />
+			<entry title="Stopped" value="Contact Data_60540" />
+			<entry title="Stopped" value="Credential Manager" />
+			<entry title="Stopped" value="CredentialEnrollmentManagerUserSvc_60540" />
+			<entry title="Stopped" value="Data Sharing Service" />
+			<entry title="Stopped" value="Declared Configuration(DC) service" />
+			<entry title="Stopped" value="Delivery Optimization" />
+			<entry title="Stopped" value="Device Install Service" />
+			<entry title="Stopped" value="Device Management Enrollment Service" />
+			<entry title="Stopped" value="Device Management Wireless Application Protocol (WAP) Push message Routing Service" />
+			<entry title="Stopped" value="Device Setup Manager" />
+			<entry title="Stopped" value="DeviceAssociationBroker_60540" />
+			<entry title="Stopped" value="DevicePicker_60540" />
+			<entry title="Stopped" value="DevicesFlow_60540" />
+			<entry title="Stopped" value="Diagnostic Execution Service" />
+			<entry title="Stopped" value="Diagnostic System Host" />
+			<entry title="Stopped" value="DialogBlockingService" />
+			<entry title="Stopped" value="Display Enhancement Service" />
+			<entry title="Stopped" value="Distributed Transaction Coordinator" />
+			<entry title="Stopped" value="Downloaded Maps Manager" />
+			<entry title="Stopped" value="Embedded Mode" />
+			<entry title="Stopped" value="Encrypting File System (EFS)" />
+			<entry title="Stopped" value="Enterprise App Management Service" />
+			<entry title="Stopped" value="Extensible Authentication Protocol" />
+			<entry title="Stopped" value="Fax" />
+			<entry title="Stopped" value="File History Service" />
+			<entry title="Stopped" value="FileSyncHelper" />
+			<entry title="Stopped" value="GameDVR and Broadcast User Service_60540" />
+			<entry title="Stopped" value="GameInput Service" />
+			<entry title="Stopped" value="GraphicsPerfSvc" />
+			<entry title="Stopped" value="HV Host Service" />
+			<entry title="Stopped" value="Hyper-V Data Exchange Service" />
+			<entry title="Stopped" value="Hyper-V Guest Service Interface" />
+			<entry title="Stopped" value="Hyper-V Guest Shutdown Service" />
+			<entry title="Stopped" value="Hyper-V Heartbeat Service" />
+			<entry title="Stopped" value="Hyper-V PowerShell Direct Service" />
+			<entry title="Stopped" value="Hyper-V Remote Desktop Virtualization Service" />
+			<entry title="Stopped" value="Hyper-V Time Synchronization Service" />
+			<entry title="Stopped" value="Hyper-V Volume Shadow Copy Requestor" />
+			<entry title="Stopped" value="IKE and AuthIP IPsec Keying Modules" />
+			<entry title="Stopped" value="Internet Connection Sharing (ICS)" />
+			<entry title="Stopped" value="IP Translation Configuration Service" />
+			<entry title="Stopped" value="IPsec Policy Agent" />
+			<entry title="Stopped" value="KtmRm for Distributed Transaction Coordinator" />
+			<entry title="Stopped" value="Language Experience Service" />
+			<entry title="Stopped" value="Link-Layer Topology Discovery Mapper" />
+			<entry title="Stopped" value="Local Profile Assistant Service" />
+			<entry title="Stopped" value="McpManagementService" />
+			<entry title="Stopped" value="MessagingService_60540" />
+			<entry title="Stopped" value="Microsoft Diagnostics Hub Standard Collector Service" />
+			<entry title="Stopped" value="Microsoft App-V Client" />
+			<entry title="Stopped" value="Microsoft Cloud Identity Service" />
+			<entry title="Stopped" value="Microsoft Copilot Elevation Service (MicrosoftCopilotElevationService)" />
+			<entry title="Stopped" value="Microsoft Edge Elevation Service (MicrosoftEdgeElevationService)" />
+			<entry title="Stopped" value="Microsoft Edge Update Service (edgeupdate)" />
+			<entry title="Stopped" value="Microsoft Edge Update Service (edgeupdatem)" />
+			<entry title="Stopped" value="Microsoft iSCSI Initiator Service" />
+			<entry title="Stopped" value="Microsoft Keyboard Filter" />
+			<entry title="Stopped" value="Microsoft Passport" />
+			<entry title="Stopped" value="Microsoft Passport Container" />
+			<entry title="Stopped" value="Microsoft Software Shadow Copy Provider" />
+			<entry title="Stopped" value="Microsoft Storage Spaces SMP" />
+			<entry title="Stopped" value="Microsoft Store Install Service" />
+			<entry title="Stopped" value="Microsoft Update Health Service" />
+			<entry title="Stopped" value="Microsoft Windows SMS Router Service." />
+			<entry title="Stopped" value="Natural Authentication" />
+			<entry title="Stopped" value="Net.Tcp Port Sharing Service" />
+			<entry title="Stopped" value="Netlogon" />
+			<entry title="Stopped" value="Network Connections" />
+			<entry title="Stopped" value="Network Connectivity Assistant" />
+			<entry title="Stopped" value="Network Setup Service" />
+			<entry title="Stopped" value="Offline Files" />
+			<entry title="Stopped" value="OneDrive Updater Service" />
+			<entry title="Stopped" value="OpenSSH Authentication Agent" />
+			<entry title="Stopped" value="Optimize drives" />
+			<entry title="Stopped" value="Parental Controls" />
+			<entry title="Stopped" value="Peer Networking Grouping" />
+			<entry title="Stopped" value="Performance Counter DLL Host" />
+			<entry title="Stopped" value="Performance Logs &amp; Alerts" />
+			<entry title="Stopped" value="Phone Service" />
+			<entry title="Stopped" value="PNRP Machine Name Publication Service" />
+			<entry title="Stopped" value="Printer Extensions and Notifications" />
+			<entry title="Stopped" value="PrintWorkflow_60540" />
+			<entry title="Stopped" value="Problem Reports Control Panel Support" />
+			<entry title="Stopped" value="Quality Windows Audio Video Experience" />
+			<entry title="Stopped" value="Recommended Troubleshooting Service" />
+			<entry title="Stopped" value="Remote Access Auto Connection Manager" />
+			<entry title="Stopped" value="Remote Desktop Configuration" />
+			<entry title="Stopped" value="Remote Desktop Services" />
+			<entry title="Stopped" value="Remote Desktop Services UserMode Port Redirector" />
+			<entry title="Stopped" value="Remote Procedure Call (RPC) Locator" />
+			<entry title="Stopped" value="Remote Registry" />
+			<entry title="Stopped" value="Retail Demo Service" />
+			<entry title="Stopped" value="Routing and Remote Access" />
+			<entry title="Stopped" value="Security Center" />
+			<entry title="Stopped" value="Sensor Data Service" />
+			<entry title="Stopped" value="Sensor Monitoring Service" />
+			<entry title="Stopped" value="Sensor Service" />
+			<entry title="Stopped" value="Shared PC Account Manager" />
+			<entry title="Stopped" value="Smart Card" />
+			<entry title="Stopped" value="Smart Card Device Enumeration Service" />
+			<entry title="Stopped" value="Smart Card Removal Policy" />
+			<entry title="Stopped" value="SNMP Trap" />
+			<entry title="Stopped" value="Software Protection" />
+			<entry title="Stopped" value="Spatial Data Service" />
+			<entry title="Stopped" value="Spot Verifier" />
+			<entry title="Stopped" value="Still Image Acquisition Events" />
+			<entry title="Stopped" value="Storage Service" />
+			<entry title="Stopped" value="Storage Tiers Management" />
+			<entry title="Stopped" value="Sync Host_60540" />
+			<entry title="Stopped" value="Telephony" />
+			<entry title="Stopped" value="Udk User Service_60540" />
+			<entry title="Stopped" value="UPnP Device Host" />
+			<entry title="Stopped" value="User Data Access_60540" />
+			<entry title="Stopped" value="User Data Storage_60540" />
+			<entry title="Stopped" value="User Experience Virtualization Service" />
+			<entry title="Stopped" value="Virtual Disk" />
+			<entry title="Stopped" value="Volume Shadow Copy" />
+			<entry title="Stopped" value="Volumetric Audio Compositor Service" />
+			<entry title="Stopped" value="WalletService" />
+			<entry title="Stopped" value="WarpJITSvc" />
+			<entry title="Stopped" value="WebClient" />
+			<entry title="Stopped" value="Wi-Fi Direct Services Connection Manager Service" />
+			<entry title="Stopped" value="Windows Backup" />
+			<entry title="Stopped" value="Windows Biometric Service" />
+			<entry title="Stopped" value="Windows Camera Frame Server" />
+			<entry title="Stopped" value="Windows Connect Now - Config Registrar" />
+			<entry title="Stopped" value="Windows Defender Advanced Threat Protection Service" />
+			<entry title="Stopped" value="Windows Encryption Provider Host Service" />
+			<entry title="Stopped" value="Windows Error Reporting Service" />
+			<entry title="Stopped" value="Windows Event Collector" />
+			<entry title="Stopped" value="Windows Insider Service" />
+			<entry title="Stopped" value="Windows Installer" />
+			<entry title="Stopped" value="Windows License Manager Service" />
+			<entry title="Stopped" value="Windows Management Service" />
+			<entry title="Stopped" value="Windows Media Player Network Sharing Service" />
+			<entry title="Stopped" value="Windows Mixed Reality OpenXR Service" />
+			<entry title="Stopped" value="Windows Mobile Hotspot Service" />
+			<entry title="Stopped" value="Windows Perception Service" />
+			<entry title="Stopped" value="Windows Perception Simulation Service" />
+			<entry title="Stopped" value="Windows PushToInstall Service" />
+			<entry title="Stopped" value="Windows Remote Management (WS-Management)" />
+			<entry title="Stopped" value="Windows Time" />
+			<entry title="Stopped" value="Windows Update" />
+			<entry title="Stopped" value="Windows Update Medic Service" />
+			<entry title="Stopped" value="Wired AutoConfig" />
+			<entry title="Stopped" value="WLAN AutoConfig" />
+			<entry title="Stopped" value="WMI Performance Adapter" />
+			<entry title="Stopped" value="Work Folders" />
+			<entry title="Stopped" value="WWAN AutoConfig" />
+			<entry title="Stopped" value="Xbox Accessory Management Service" />
+			<entry title="Stopped" value="Xbox Live Auth Manager" />
+			<entry title="Stopped" value="Xbox Live Game Save" />
+			<entry title="Stopped" value="Xbox Live Networking Service" />
+		</section>
+		<section title="TimeZone">
+			<entry title="TimeZone" value="GMT +6:00 Hours" />
+			<entry title="Language" value="English (United States)" />
+			<entry title="Location" value="United States" />
+			<entry title="Format" value="English (United States)" />
+			<entry title="Currency" value="$" />
+			<entry title="Date Format" value="dd-MM-yy" />
+			<entry title="Time Format" value="h:mm:ss tt" />
+		</section>
+		<section title="Scheduler">
+			<entry title="24-11-26 1:13 PM;" value="MicrosoftEdgeUpdateTaskMachineUA" />
+			<entry title="25-11-26 8:43 AM;" value="MicrosoftEdgeUpdateTaskMachineCore" />
+			<entry title="25-11-26 8:59 AM;" value="OneDrive Reporting Task-S-1-5-21-4065637627-2181112361-2987483523-1001" />
+			<entry title="25-11-26 9:04 AM;" value="OneDrive Per-Machine Standalone Update Task" />
+			<entry title="25-11-26 9:05 AM;" value="Launch Adobe CCXProcess" />
+			<entry value="ASC_PerformanceMonitor" />
+			<entry value="ASC_SkipUac_QS" />
+			<entry value="Driver Booster Scheduler" />
+			<entry value="Driver Booster SkipUAC (QS)" />
+			<entry value="Driver Booster Update" />
+			<entry value="IObit AS2026Sale (One-time)" />
+			<entry value="IObit BF2026Sale (One-time)" />
+			<entry value="KINGSOFT.WPS.OFFICE.INSTALLER.RETRY" />
+			<entry value="OneDrive Startup Task-S-1-5-21-4065637627-2181112361-2987483523-1001" />
+			<entry value="Uninstaller_SkipUac_QS" />
+		</section>
+		<section title="System Folders">
+			<entry title="Application Data" value="C:\ProgramData" />
+			<entry title="Cookies" value="C:\Users\QS\AppData\Local\Microsoft\Windows\INetCookies" />
+			<entry title="Desktop" value="C:\Users\QS\Desktop" />
+			<entry title="Documents" value="C:\Users\Public\Documents" />
+			<entry title="Fonts" value="C:\Windows\Fonts" />
+			<entry title="Global Favorites" value="C:\Users\QS\Favorites" />
+			<entry title="Internet History" value="C:\Users\QS\AppData\Local\Microsoft\Windows\History" />
+			<entry title="Local Application Data" value="C:\Users\QS\AppData\Local" />
+			<entry title="Music" value="C:\Users\Public\Music" />
+			<entry title="Path for burning CD" value="C:\Users\QS\AppData\Local\Microsoft\Windows\Burn\Burn" />
+			<entry title="Physical Desktop" value="C:\Users\QS\Desktop" />
+			<entry title="Pictures" value="C:\Users\Public\Pictures" />
+			<entry title="Program Files" value="C:\Program Files" />
+			<entry title="Public Desktop" value="C:\Users\Public\Desktop" />
+			<entry title="Start Menu" value="C:\ProgramData\Microsoft\Windows\Start Menu" />
+			<entry title="Start Menu Programs" value="C:\ProgramData\Microsoft\Windows\Start Menu\Programs" />
+			<entry title="Startup" value="C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Startup" />
+			<entry title="Templates" value="C:\ProgramData\Microsoft\Windows\Templates" />
+			<entry title="Temporary Internet Files" value="C:\Users\QS\AppData\Local\Microsoft\Windows\INetCache" />
+			<entry title="User Favorites" value="C:\Users\QS\Favorites" />
+			<entry title="Videos" value="C:\Users\Public\Videos" />
+			<entry title="Windows Directory" value="C:\Windows" />
+			<entry title="Windows/System" value="C:\Windows\system32" />
+		</section>
+		<section title="Process List">
+			<section title="Adobe Crash Processor.exe">
+				<entry title="Process ID" value="11256" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files\Adobe\Adobe Creative Cloud\ACC\Adobe Crash Processor.exe" />
+				<entry title="Memory Usage" value="7.85 MB" />
+				<entry title="Peak Memory Usage" value="8.09 MB" />
+			</section>
+			<section title="Adobe Crash Processor.exe">
+				<entry title="Process ID" value="10468" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files\Adobe\Adobe Creative Cloud\ACC\Adobe Crash Processor.exe" />
+				<entry title="Memory Usage" value="7.74 MB" />
+				<entry title="Peak Memory Usage" value="8.12 MB" />
+			</section>
+			<section title="AdobeIPCBroker.exe">
+				<entry title="Process ID" value="10896" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\IPCBox\AdobeIPCBroker.exe" />
+				<entry title="Memory Usage" value="7.72 MB" />
+				<entry title="Peak Memory Usage" value="8.54 MB" />
+			</section>
+			<section title="AdobeUpdateService.exe">
+				<entry title="Process ID" value="2776" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files (x86)\Common Files\Adobe\Adobe Desktop Common\ElevationManager\AdobeUpdateService.exe" />
+				<entry title="Memory Usage" value="3.86 MB" />
+				<entry title="Peak Memory Usage" value="7.59 MB" />
+			</section>
+			<section title="ASCService.exe">
+				<entry title="Process ID" value="1380" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files (x86)\IObit\Advanced SystemCare\ASCService.exe" />
+				<entry title="Memory Usage" value="5.75 MB" />
+				<entry title="Peak Memory Usage" value="16 MB" />
+			</section>
+			<section title="ASCTray.exe">
+				<entry title="Process ID" value="8892" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\IObit\Advanced SystemCare\ASCTray.exe" />
+				<entry title="Memory Usage" value="17 MB" />
+				<entry title="Peak Memory Usage" value="32 MB" />
+			</section>
+			<section title="Avro Keyboard.exe">
+				<entry title="Process ID" value="8444" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Avro Keyboard\Avro Keyboard.exe" />
+				<entry title="Memory Usage" value="4.11 MB" />
+				<entry title="Peak Memory Usage" value="28 MB" />
+			</section>
+			<section title="backgroundTaskHost.exe">
+				<entry title="Process ID" value="6728" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\backgroundTaskHost.exe" />
+				<entry title="Memory Usage" value="1.04 MB" />
+				<entry title="Peak Memory Usage" value="46 MB" />
+			</section>
+			<section title="backgroundTaskHost.exe">
+				<entry title="Process ID" value="7360" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\backgroundTaskHost.exe" />
+				<entry title="Memory Usage" value="1.05 MB" />
+				<entry title="Peak Memory Usage" value="46 MB" />
+			</section>
+			<section title="backgroundTaskHost.exe">
+				<entry title="Process ID" value="6768" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\backgroundTaskHost.exe" />
+				<entry title="Memory Usage" value="468 KB" />
+				<entry title="Peak Memory Usage" value="30 MB" />
+			</section>
+			<section title="BdeUISrv.exe">
+				<entry title="Process ID" value="11252" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\BdeUISrv.exe" />
+				<entry title="Memory Usage" value="7.65 MB" />
+				<entry title="Peak Memory Usage" value="7.66 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="10052" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="42 MB" />
+				<entry title="Peak Memory Usage" value="45 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="9716" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="76 MB" />
+				<entry title="Peak Memory Usage" value="79 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="9628" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="115 MB" />
+				<entry title="Peak Memory Usage" value="150 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="9440" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="17 MB" />
+				<entry title="Peak Memory Usage" value="18 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="9116" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="39 MB" />
+				<entry title="Peak Memory Usage" value="44 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="3064" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="119 MB" />
+				<entry title="Peak Memory Usage" value="155 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="744" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="7.43 MB" />
+				<entry title="Peak Memory Usage" value="7.62 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="9204" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="125 MB" />
+				<entry title="Peak Memory Usage" value="146 MB" />
+			</section>
+			<section title="copilotapp.exe">
+				<entry title="Process ID" value="10140" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe" />
+				<entry title="Memory Usage" value="29 MB" />
+				<entry title="Peak Memory Usage" value="31 MB" />
+			</section>
+			<section title="copilotapphost.exe">
+				<entry title="Process ID" value="11208" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\undocked_copilot\copilotapphost.exe" />
+				<entry title="Memory Usage" value="134 MB" />
+				<entry title="Peak Memory Usage" value="134 MB" />
+			</section>
+			<section title="Creative Cloud UI Helper.exe">
+				<entry title="Process ID" value="5936" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files\Adobe\Adobe Creative Cloud\ACC\Creative Cloud UI Helper.exe" />
+				<entry title="Memory Usage" value="60 MB" />
+				<entry title="Peak Memory Usage" value="60 MB" />
+			</section>
+			<section title="csrss.exe">
+				<entry title="Process ID" value="632" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\csrss.exe" />
+				<entry title="Memory Usage" value="3.93 MB" />
+				<entry title="Peak Memory Usage" value="5.59 MB" />
+			</section>
+			<section title="csrss.exe">
+				<entry title="Process ID" value="724" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\csrss.exe" />
+				<entry title="Memory Usage" value="5.21 MB" />
+				<entry title="Peak Memory Usage" value="14 MB" />
+			</section>
+			<section title="ctfmon.exe">
+				<entry title="Process ID" value="4932" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\ctfmon.exe" />
+				<entry title="Memory Usage" value="9.46 MB" />
+				<entry title="Peak Memory Usage" value="20 MB" />
+			</section>
+			<section title="dasHost.exe">
+				<entry title="Process ID" value="2908" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\dasHost.exe" />
+				<entry title="Memory Usage" value="8.15 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="DefenderAiPlatformHost.exe">
+				<entry title="Process ID" value="3548" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\DefenderAiPlatformHost.exe" />
+				<entry title="Memory Usage" value="1.64 MB" />
+				<entry title="Peak Memory Usage" value="5.30 MB" />
+			</section>
+			<section title="DefenderSessionHelper.exe">
+				<entry title="Process ID" value="4324" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\DefenderSessionHelper.exe" />
+				<entry title="Memory Usage" value="1.17 MB" />
+				<entry title="Peak Memory Usage" value="4.24 MB" />
+			</section>
+			<section title="dllhost.exe">
+				<entry title="Process ID" value="5676" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\dllhost.exe" />
+				<entry title="Memory Usage" value="488 KB" />
+				<entry title="Peak Memory Usage" value="6.99 MB" />
+			</section>
+			<section title="dllhost.exe">
+				<entry title="Process ID" value="5684" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\dllhost.exe" />
+				<entry title="Memory Usage" value="13 MB" />
+				<entry title="Peak Memory Usage" value="14 MB" />
+			</section>
+			<section title="dllhost.exe">
+				<entry title="Process ID" value="4440" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\dllhost.exe" />
+				<entry title="Memory Usage" value="3.43 MB" />
+				<entry title="Peak Memory Usage" value="11 MB" />
+			</section>
+			<section title="dwm.exe">
+				<entry title="Process ID" value="1140" />
+				<entry title="User" value="DWM-1" />
+				<entry title="Domain" value="Window Manager" />
+				<entry title="Path" value="C:\Windows\System32\dwm.exe" />
+				<entry title="Memory Usage" value="76 MB" />
+				<entry title="Peak Memory Usage" value="97 MB" />
+			</section>
+			<section title="E_S11RPB.EXE">
+				<entry title="Process ID" value="2676" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files\Common Files\EPSON\EPW!3 SSRP\E_S11RPB.EXE" />
+				<entry title="Memory Usage" value="2.65 MB" />
+				<entry title="Peak Memory Usage" value="5.30 MB" />
+			</section>
+			<section title="E_S60RPB.EXE">
+				<entry title="Process ID" value="2624" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files\Common Files\EPSON\EPW!3 SSRP\E_S60RPB.EXE" />
+				<entry title="Memory Usage" value="2.66 MB" />
+				<entry title="Peak Memory Usage" value="5.31 MB" />
+			</section>
+			<section title="E_YATIN6E.EXE">
+				<entry title="Process ID" value="8716" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\spool\drivers\x64\3\E_YATIN6E.EXE" />
+				<entry title="Memory Usage" value="9.98 MB" />
+				<entry title="Peak Memory Usage" value="13 MB" />
+			</section>
+			<section title="EEventManager.exe">
+				<entry title="Process ID" value="9684" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Epson Software\Event Manager\EEventManager.exe" />
+				<entry title="Memory Usage" value="14 MB" />
+				<entry title="Peak Memory Usage" value="21 MB" />
+			</section>
+			<section title="EPPCCMON.EXE">
+				<entry title="Process ID" value="7208" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Epson Software\Epson Printer Connection Checker\EPPCCMON.EXE" />
+				<entry title="Memory Usage" value="4.74 MB" />
+				<entry title="Peak Memory Usage" value="9.43 MB" />
+			</section>
+			<section title="escsvc64.exe">
+				<entry title="Process ID" value="2588" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\escsvc64.exe" />
+				<entry title="Memory Usage" value="6.66 MB" />
+				<entry title="Peak Memory Usage" value="6.68 MB" />
+			</section>
+			<section title="explorer.exe">
+				<entry title="Process ID" value="4380" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\explorer.exe" />
+				<entry title="Memory Usage" value="279 MB" />
+				<entry title="Peak Memory Usage" value="403 MB" />
+			</section>
+			<section title="fontdrvhost.exe">
+				<entry title="Process ID" value="1020" />
+				<entry title="User" value="UMFD-0" />
+				<entry title="Domain" value="Font Driver Host" />
+				<entry title="Path" value="C:\Windows\System32\fontdrvhost.exe" />
+				<entry title="Memory Usage" value="4.46 MB" />
+				<entry title="Peak Memory Usage" value="4.51 MB" />
+			</section>
+			<section title="fontdrvhost.exe">
+				<entry title="Process ID" value="68" />
+				<entry title="User" value="UMFD-1" />
+				<entry title="Domain" value="Font Driver Host" />
+				<entry title="Path" value="C:\Windows\System32\fontdrvhost.exe" />
+				<entry title="Memory Usage" value="8.25 MB" />
+				<entry title="Peak Memory Usage" value="8.28 MB" />
+			</section>
+			<section title="identity_helper.exe">
+				<entry title="Process ID" value="10560" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\158.0.4370.33\identity_helper.exe" />
+				<entry title="Memory Usage" value="16 MB" />
+				<entry title="Peak Memory Usage" value="16 MB" />
+			</section>
+			<section title="identity_helper.exe">
+				<entry title="Process ID" value="6072" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Copilot\Application\158.0.4370.33\identity_helper.exe" />
+				<entry title="Memory Usage" value="34 MB" />
+				<entry title="Peak Memory Usage" value="34 MB" />
+			</section>
+			<section title="igfxCUIService.exe">
+				<entry title="Process ID" value="1452" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\DriverStore\FileRepository\cui_dch.inf_amd64_ba5b1813656e5c27\igfxCUIService.exe" />
+				<entry title="Memory Usage" value="9.14 MB" />
+				<entry title="Peak Memory Usage" value="9.22 MB" />
+			</section>
+			<section title="igfxEM.exe">
+				<entry title="Process ID" value="5056" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\DriverStore\FileRepository\cui_dch.inf_amd64_ba5b1813656e5c27\igfxEM.exe" />
+				<entry title="Memory Usage" value="3.51 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="ijplmsvc.exe">
+				<entry title="Process ID" value="2648" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files (x86)\Canon\IJPLM\ijplmsvc.exe" />
+				<entry title="Memory Usage" value="4.41 MB" />
+				<entry title="Peak Memory Usage" value="7.61 MB" />
+			</section>
+			<section title="IntelCpHDCPSvc.exe">
+				<entry title="Process ID" value="2616" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_518f2921ba495409\IntelCpHDCPSvc.exe" />
+				<entry title="Memory Usage" value="4.11 MB" />
+				<entry title="Peak Memory Usage" value="7.82 MB" />
+			</section>
+			<section title="IntelCpHeciSvc.exe">
+				<entry title="Process ID" value="3052" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_518f2921ba495409\IntelCpHeciSvc.exe" />
+				<entry title="Memory Usage" value="3.57 MB" />
+				<entry title="Peak Memory Usage" value="7.25 MB" />
+			</section>
+			<section title="IUService.exe">
+				<entry title="Process ID" value="2564" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files (x86)\IObit\IObit Uninstaller\IUService.exe" />
+				<entry title="Memory Usage" value="11 MB" />
+				<entry title="Peak Memory Usage" value="11 MB" />
+			</section>
+			<section title="LockApp.exe">
+				<entry title="Process ID" value="7096" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe" />
+				<entry title="Memory Usage" value="13 MB" />
+				<entry title="Peak Memory Usage" value="73 MB" />
+			</section>
+			<section title="lsass.exe">
+				<entry title="Process ID" value="868" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\lsass.exe" />
+				<entry title="Memory Usage" value="18 MB" />
+				<entry title="Peak Memory Usage" value="18 MB" />
+			</section>
+			<section title="Memory Compression">
+				<entry title="Process ID" value="1708" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Memory Usage" value="158 MB" />
+				<entry title="Peak Memory Usage" value="175 MB" />
+			</section>
+			<section title="Monitor.exe">
+				<entry title="Process ID" value="4844" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\IObit\Advanced SystemCare\Monitor.exe" />
+				<entry title="Memory Usage" value="3.88 MB" />
+				<entry title="Peak Memory Usage" value="63 MB" />
+			</section>
+			<section title="MoUsoCoreWorker.exe">
+				<entry title="Process ID" value="6200" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\MoUsoCoreWorker.exe" />
+				<entry title="Memory Usage" value="608 KB" />
+				<entry title="Peak Memory Usage" value="14 MB" />
+			</section>
+			<section title="MpDefenderCoreService.exe">
+				<entry title="Process ID" value="2752" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpDefenderCoreService.exe" />
+				<entry title="Memory Usage" value="5.97 MB" />
+				<entry title="Peak Memory Usage" value="21 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="8300" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="40 MB" />
+				<entry title="Peak Memory Usage" value="42 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="9028" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="105 MB" />
+				<entry title="Peak Memory Usage" value="119 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="8436" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="30 MB" />
+				<entry title="Peak Memory Usage" value="36 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="9500" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="17 MB" />
+				<entry title="Peak Memory Usage" value="21 MB" />
+			</section>
+			<section title="msedge.exe">
+				<entry title="Process ID" value="9140" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" />
+				<entry title="Memory Usage" value="7.40 MB" />
+				<entry title="Peak Memory Usage" value="7.60 MB" />
+			</section>
+			<section title="MsMpEng.exe">
+				<entry title="Process ID" value="2684" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MsMpEng.exe" />
+				<entry title="Memory Usage" value="193 MB" />
+				<entry title="Peak Memory Usage" value="819 MB" />
+			</section>
+			<section title="NisSrv.exe">
+				<entry title="Process ID" value="7952" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\NisSrv.exe" />
+				<entry title="Memory Usage" value="9.23 MB" />
+				<entry title="Peak Memory Usage" value="13 MB" />
+			</section>
+			<section title="OfficeClickToRun.exe">
+				<entry title="Process ID" value="2916" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files\Common Files\microsoft shared\ClickToRun\OfficeClickToRun.exe" />
+				<entry title="Memory Usage" value="4.53 MB" />
+				<entry title="Peak Memory Usage" value="38 MB" />
+			</section>
+			<section title="OneDrive.exe">
+				<entry title="Process ID" value="3584" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files\Microsoft OneDrive\OneDrive.exe" />
+				<entry title="Memory Usage" value="25 MB" />
+				<entry title="Peak Memory Usage" value="76 MB" />
+			</section>
+			<section title="PDFUtils.exe">
+				<entry title="Process ID" value="8736" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Users\QS\AppData\Local\Programs\PDFedia\PDFUtils.exe" />
+				<entry title="Memory Usage" value="24 MB" />
+				<entry title="Peak Memory Usage" value="100 MB" />
+			</section>
+			<section title="PhoneExperienceHost.exe">
+				<entry title="Process ID" value="8152" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files\WindowsApps\Microsoft.YourPhone_1.25072.81.0_x64__8wekyb3d8bbwe\PhoneExperienceHost.exe" />
+				<entry title="Memory Usage" value="42 MB" />
+				<entry title="Peak Memory Usage" value="131 MB" />
+			</section>
+			<section title="Registry">
+				<entry title="Process ID" value="108" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Memory Usage" value="64 MB" />
+				<entry title="Peak Memory Usage" value="99 MB" />
+			</section>
+			<section title="RstMwService.exe">
+				<entry title="Process ID" value="2732" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\DriverStore\FileRepository\iaahcic.inf_amd64_ec6acb81b9300f24\RstMwService.exe" />
+				<entry title="Memory Usage" value="4.56 MB" />
+				<entry title="Peak Memory Usage" value="8.16 MB" />
+			</section>
+			<section title="RtkAudUService64.exe">
+				<entry title="Process ID" value="2640" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\RtkAudUService64.exe" />
+				<entry title="Memory Usage" value="5.70 MB" />
+				<entry title="Peak Memory Usage" value="9.79 MB" />
+			</section>
+			<section title="RtkAudUService64.exe">
+				<entry title="Process ID" value="8024" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\RtkAudUService64.exe" />
+				<entry title="Memory Usage" value="4.70 MB" />
+				<entry title="Peak Memory Usage" value="8.68 MB" />
+			</section>
+			<section title="RuntimeBroker.exe">
+				<entry title="Process ID" value="5776" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\RuntimeBroker.exe" />
+				<entry title="Memory Usage" value="10 MB" />
+				<entry title="Peak Memory Usage" value="42 MB" />
+			</section>
+			<section title="RuntimeBroker.exe">
+				<entry title="Process ID" value="7184" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\RuntimeBroker.exe" />
+				<entry title="Memory Usage" value="11 MB" />
+				<entry title="Peak Memory Usage" value="24 MB" />
+			</section>
+			<section title="RuntimeBroker.exe">
+				<entry title="Process ID" value="3800" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\RuntimeBroker.exe" />
+				<entry title="Memory Usage" value="7.28 MB" />
+				<entry title="Peak Memory Usage" value="31 MB" />
+			</section>
+			<section title="RuntimeBroker.exe">
+				<entry title="Process ID" value="6096" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\RuntimeBroker.exe" />
+				<entry title="Memory Usage" value="8.55 MB" />
+				<entry title="Peak Memory Usage" value="38 MB" />
+			</section>
+			<section title="rustdesk.exe">
+				<entry title="Process ID" value="8508" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files\RustDesk\rustdesk.exe" />
+				<entry title="Memory Usage" value="9.87 MB" />
+				<entry title="Peak Memory Usage" value="19 MB" />
+			</section>
+			<section title="rustdesk.exe">
+				<entry title="Process ID" value="2600" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files\RustDesk\rustdesk.exe" />
+				<entry title="Memory Usage" value="15 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="rustdesk.exe">
+				<entry title="Process ID" value="8492" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files\RustDesk\rustdesk.exe" />
+				<entry title="Memory Usage" value="39 MB" />
+				<entry title="Peak Memory Usage" value="97 MB" />
+			</section>
+			<section title="rustdesk.exe">
+				<entry title="Process ID" value="3664" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files\RustDesk\rustdesk.exe" />
+				<entry title="Memory Usage" value="155 MB" />
+				<entry title="Peak Memory Usage" value="164 MB" />
+			</section>
+			<section title="SearchApp.exe">
+				<entry title="Process ID" value="6292" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe" />
+				<entry title="Memory Usage" value="109 MB" />
+				<entry title="Peak Memory Usage" value="203 MB" />
+			</section>
+			<section title="SearchFilterHost.exe">
+				<entry title="Process ID" value="5332" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\SearchFilterHost.exe" />
+				<entry title="Memory Usage" value="184 KB" />
+				<entry title="Peak Memory Usage" value="7.13 MB" />
+			</section>
+			<section title="SearchIndexer.exe">
+				<entry title="Process ID" value="4688" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\SearchIndexer.exe" />
+				<entry title="Memory Usage" value="8.37 MB" />
+				<entry title="Peak Memory Usage" value="25 MB" />
+			</section>
+			<section title="SearchProtocolHost.exe">
+				<entry title="Process ID" value="5288" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\SearchProtocolHost.exe" />
+				<entry title="Memory Usage" value="2.86 MB" />
+				<entry title="Peak Memory Usage" value="14 MB" />
+			</section>
+			<section title="SecurityHealthService.exe">
+				<entry title="Process ID" value="8116" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\SecurityHealthService.exe" />
+				<entry title="Memory Usage" value="9.88 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="SecurityHealthSystray.exe">
+				<entry title="Process ID" value="8036" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\SecurityHealthSystray.exe" />
+				<entry title="Memory Usage" value="5.48 MB" />
+				<entry title="Peak Memory Usage" value="9.00 MB" />
+			</section>
+			<section title="services.exe">
+				<entry title="Process ID" value="832" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\services.exe" />
+				<entry title="Memory Usage" value="8.53 MB" />
+				<entry title="Peak Memory Usage" value="8.77 MB" />
+			</section>
+			<section title="sihost.exe">
+				<entry title="Process ID" value="4712" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\sihost.exe" />
+				<entry title="Memory Usage" value="11 MB" />
+				<entry title="Peak Memory Usage" value="28 MB" />
+			</section>
+			<section title="smartscreen.exe">
+				<entry title="Process ID" value="7808" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\smartscreen.exe" />
+				<entry title="Memory Usage" value="13 MB" />
+				<entry title="Peak Memory Usage" value="23 MB" />
+			</section>
+			<section title="smBootTimeBase.exe">
+				<entry title="Process ID" value="1252" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files (x86)\IObit\Advanced SystemCare\smBootTimeBase.exe" />
+				<entry title="Memory Usage" value="14 MB" />
+				<entry title="Peak Memory Usage" value="14 MB" />
+			</section>
+			<section title="smss.exe">
+				<entry title="Process ID" value="432" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\smss.exe" />
+				<entry title="Memory Usage" value="600 KB" />
+				<entry title="Peak Memory Usage" value="1.18 MB" />
+			</section>
+			<section title="Speccy64.exe">
+				<entry title="Process ID" value="6740" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Program Files\Speccy\Speccy64.exe" />
+				<entry title="Memory Usage" value="42 MB" />
+				<entry title="Peak Memory Usage" value="42 MB" />
+			</section>
+			<section title="splwow64.exe">
+				<entry title="Process ID" value="2100" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\splwow64.exe" />
+				<entry title="Memory Usage" value="5.04 MB" />
+				<entry title="Peak Memory Usage" value="12 MB" />
+			</section>
+			<section title="spoolsv.exe">
+				<entry title="Process ID" value="2264" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\spoolsv.exe" />
+				<entry title="Memory Usage" value="4.77 MB" />
+				<entry title="Peak Memory Usage" value="21 MB" />
+			</section>
+			<section title="StartMenuExperienceHost.exe">
+				<entry title="Process ID" value="5840" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe" />
+				<entry title="Memory Usage" value="44 MB" />
+				<entry title="Peak Memory Usage" value="80 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="992" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="13 MB" />
+				<entry title="Peak Memory Usage" value="28 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1624" />
+				<entry title="User" value="NETWORK SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="19 MB" />
+				<entry title="Peak Memory Usage" value="19 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1588" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="12 MB" />
+				<entry title="Peak Memory Usage" value="12 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1320" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="7.88 MB" />
+				<entry title="Peak Memory Usage" value="7.91 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1268" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.67 MB" />
+				<entry title="Peak Memory Usage" value="31 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="4732" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="13 MB" />
+				<entry title="Peak Memory Usage" value="40 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="5136" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="2.43 MB" />
+				<entry title="Peak Memory Usage" value="8.64 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="4284" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="16 MB" />
+				<entry title="Peak Memory Usage" value="23 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1196" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="28 MB" />
+				<entry title="Peak Memory Usage" value="62 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="5460" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.49 MB" />
+				<entry title="Peak Memory Usage" value="17 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3408" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="4.06 MB" />
+				<entry title="Peak Memory Usage" value="13 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1156" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="12 MB" />
+				<entry title="Peak Memory Usage" value="28 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1104" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="13 MB" />
+				<entry title="Peak Memory Usage" value="24 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="784" />
+				<entry title="User" value="NETWORK SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="14 MB" />
+				<entry title="Peak Memory Usage" value="14 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2556" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="9.39 MB" />
+				<entry title="Peak Memory Usage" value="9.39 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2300" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="21 MB" />
+				<entry title="Peak Memory Usage" value="24 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="8084" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="8.02 MB" />
+				<entry title="Peak Memory Usage" value="8.02 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="3980" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="2.73 MB" />
+				<entry title="Peak Memory Usage" value="11 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2988" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.95 MB" />
+				<entry title="Peak Memory Usage" value="13 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2148" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="9.80 MB" />
+				<entry title="Peak Memory Usage" value="9.82 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2140" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="6.66 MB" />
+				<entry title="Peak Memory Usage" value="6.70 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="2076" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="9.45 MB" />
+				<entry title="Peak Memory Usage" value="9.45 MB" />
+			</section>
+			<section title="svchost.exe">
+				<entry title="Process ID" value="1716" />
+				<entry title="User" value="LOCAL SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\svchost.exe" />
+				<entry title="Memory Usage" value="11 MB" />
+				<entry title="Peak Memory Usage" value="19 MB" />
+			</section>
+			<section title="System">
+				<entry title="Process ID" value="4" />
+				<entry title="Memory Usage" value="432 KB" />
+				<entry title="Peak Memory Usage" value="9.28 MB" />
+			</section>
+			<section title="System Idle Process">
+				<entry title="Process ID" value="0" />
+			</section>
+			<section title="taskhostw.exe">
+				<entry title="Process ID" value="4792" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\System32\taskhostw.exe" />
+				<entry title="Memory Usage" value="6.67 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="TextInputHost.exe">
+				<entry title="Process ID" value="7628" />
+				<entry title="User" value="QS" />
+				<entry title="Domain" value="ROBIN-QS" />
+				<entry title="Path" value="C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe" />
+				<entry title="Memory Usage" value="16 MB" />
+				<entry title="Peak Memory Usage" value="48 MB" />
+			</section>
+			<section title="TiWorker.exe">
+				<entry title="Process ID" value="5984" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\WinSxS\amd64_microsoft-windows-servicingstack_31bf3856ad364e35_10.0.19041.6449_none_7e0d59887c8e1467\TiWorker.exe" />
+				<entry title="Memory Usage" value="720 KB" />
+				<entry title="Peak Memory Usage" value="11 MB" />
+			</section>
+			<section title="TrustedInstaller.exe">
+				<entry title="Process ID" value="5920" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\servicing\TrustedInstaller.exe" />
+				<entry title="Memory Usage" value="624 KB" />
+				<entry title="Peak Memory Usage" value="7.30 MB" />
+			</section>
+			<section title="UltraViewer_Service.exe">
+				<entry title="Process ID" value="2656" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Program Files (x86)\UltraViewer\UltraViewer_Service.exe" />
+				<entry title="Memory Usage" value="6.38 MB" />
+				<entry title="Peak Memory Usage" value="50 MB" />
+			</section>
+			<section title="wininit.exe">
+				<entry title="Process ID" value="716" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\wininit.exe" />
+				<entry title="Memory Usage" value="4.01 MB" />
+				<entry title="Peak Memory Usage" value="7.11 MB" />
+			</section>
+			<section title="winlogon.exe">
+				<entry title="Process ID" value="812" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\winlogon.exe" />
+				<entry title="Memory Usage" value="9.46 MB" />
+				<entry title="Peak Memory Usage" value="20 MB" />
+			</section>
+			<section title="WmiPrvSE.exe">
+				<entry title="Process ID" value="4080" />
+				<entry title="User" value="NETWORK SERVICE" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\wbem\WmiPrvSE.exe" />
+				<entry title="Memory Usage" value="15 MB" />
+				<entry title="Peak Memory Usage" value="15 MB" />
+			</section>
+			<section title="WmiPrvSE.exe">
+				<entry title="Process ID" value="10660" />
+				<entry title="User" value="SYSTEM" />
+				<entry title="Domain" value="NT AUTHORITY" />
+				<entry title="Path" value="C:\Windows\System32\wbem\WmiPrvSE.exe" />
+				<entry title="Memory Usage" value="9.10 MB" />
+				<entry title="Peak Memory Usage" value="9.10 MB" />
+			</section>
+		</section>
+		<section title="Device Tree">
+			<section title="ACPI x64-based PC">
+				<section title="Microsoft ACPI-Compliant System">
+					<entry value="ACPI Fan" />
+					<entry value="ACPI Fan" />
+					<entry value="ACPI Fan" />
+					<entry value="ACPI Fan" />
+					<entry value="ACPI Fan" />
+					<entry value="ACPI Fixed Feature Button" />
+					<entry value="ACPI Power Button" />
+					<entry value="ACPI Processor Aggregator" />
+					<entry value="ACPI Sleep Button" />
+					<entry value="ACPI Thermal Zone" />
+					<entry value="ACPI Thermal Zone" />
+					<entry value="ACPI Thermal Zone" />
+					<entry value="ACPI Wake Alarm" />
+					<entry value="Intel Core i3-9100 CPU @ 3.60GHz" />
+					<entry value="Intel Core i3-9100 CPU @ 3.60GHz" />
+					<entry value="Intel Core i3-9100 CPU @ 3.60GHz" />
+					<entry value="Intel Core i3-9100 CPU @ 3.60GHz" />
+					<entry value="Intel Power Engine Plug-in" />
+					<entry value="Microsoft Windows Management Interface for ACPI" />
+					<entry value="Motherboard resources" />
+					<section title="PCI Express Root Complex">
+						<entry value="Intel Gaussian Mixture Model - 1911" />
+						<entry value="Intel PCI Express Root Port #11 - A29A" />
+						<entry value="Intel PCI Express Root Port #5 - A294" />
+						<entry value="Intel PCI Express Root Port #7 - A296" />
+						<entry value="Intel PMC - A2A1" />
+						<entry value="Intel SMBUS - A2A3" />
+						<entry value="Motherboard resources" />
+						<entry value="Motherboard resources" />
+						<entry value="Motherboard resources" />
+						<entry value="Motherboard resources" />
+						<entry value="Motherboard resources" />
+						<entry value="PCI standard host CPU bridge" />
+						<section title="Intel(R) UHD Graphics 630">
+							<entry value="Generic PnP Monitor" />
+							<entry value="Intel Graphics Command Center" />
+							<entry value="Intel Graphics Control Panel" />
+						</section>
+						<section title="Intel(R) USB 3.0 eXtensible Host Controller - 1.0 (Microsoft)">
+							<section title="USB Root Hub (USB 3.0)">
+								<section title="USB Composite Device">
+									<section title="USB Input Device">
+										<entry value="HID Keyboard Device" />
+									</section>
+									<section title="USB Input Device">
+										<entry value="HID-compliant consumer control device" />
+										<entry value="HID-compliant consumer control device" />
+										<entry value="HID-compliant system controller" />
+									</section>
+								</section>
+								<section title="USB Printing Support">
+									<section title="EPSON L130 Series">
+										<entry value="EPSON L130 Series" />
+									</section>
+								</section>
+								<section title="USB Input Device">
+									<section title="HID-compliant Optical Wheel Mouse">
+										<entry value="Logitech HID Device" />
+										<entry value="Logitech Pointing Device" />
+									</section>
+								</section>
+							</section>
+						</section>
+						<section title="Intel(R) Management Engine Interface #1">
+							<entry value="Generic software component" />
+							<entry value="Generic software component" />
+							<entry value="Generic software component" />
+						</section>
+						<section title="Intel(R) 300 Series Chipset Family SATA AHCI Controller">
+							<entry value="KingFast" />
+						</section>
+						<section title="Intel(R) PCI Express Root Port #6 - A295">
+							<entry value="PCI-to-PCI Bridge" />
+						</section>
+						<section title="Intel(R) PCI Express Root Port #8 - A297">
+							<entry value="Realtek Gaming GbE Family Controller" />
+						</section>
+						<section title="Intel(R) 300 Series Chipset Family LPC Controller (H310) - A2CA">
+							<entry value="Communications Port (COM1)" />
+							<entry value="Communications Port (COM2)" />
+							<entry value="High precision event timer" />
+							<entry value="Legacy device" />
+							<entry value="Motherboard resources" />
+							<entry value="Motherboard resources" />
+							<entry value="Motherboard resources" />
+							<entry value="Motherboard resources" />
+							<entry value="Numeric data processor" />
+							<entry value="Programmable interrupt controller" />
+							<entry value="System timer" />
+							<section title="Printer Port (LPT1)">
+								<entry value="Printer Port Logical Interface" />
+							</section>
+						</section>
+						<section title="High Definition Audio Controller">
+							<entry value="Intel Display Audio" />
+							<section title="Realtek(R) Audio">
+								<entry value="Realtek Audio Effects Component" />
+								<entry value="Realtek Audio Universal Service" />
+								<entry value="Realtek Hardware Support Application" />
+							</section>
+						</section>
+					</section>
+				</section>
+				<section title="Microsoft UEFI-Compliant System">
+					<entry value="System Firmware" />
+				</section>
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="CPU" id="2">
+		<section title="Intel Core i3 9100">
+			<entry title="Cores" value="4" />
+			<entry title="Threads" value="4" />
+			<entry title="Name" value="Intel Core i3 9100" />
+			<entry title="Code Name" value="Coffee Lake" />
+			<entry title="Package" value="Socket 1151 LGA" />
+			<entry title="Technology" value="14nm" />
+			<entry title="Specification" value="Intel Core i3-9100 CPU @ 3.60GHz" />
+			<entry title="Family" value="6" />
+			<entry title="Extended Family" value="6" />
+			<entry title="Model" value="E" />
+			<entry title="Extended Model" value="9E" />
+			<entry title="Stepping" value="B" />
+			<entry title="Revision" value="B0" />
+			<entry title="Instructions" value="MMX, SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, Intel 64, NX, VMX, AES, AVX, AVX2, FMA3" />
+			<entry title="Virtualization" value="Supported, Enabled" />
+			<entry title="Hyperthreading" value="Not supported" />
+			<entry title="Fan Speed" value="1642 RPM" />
+			<entry title="Bus Speed" value="100.0 MHz" />
+			<entry title="Stock Core Speed" value="3600 MHz" />
+			<entry title="Stock Bus Speed" value="100 MHz" />
+			<entry title="Average Temperature" value="61 °C" />
+			<section title="Caches">
+				<entry title="L1 Data Cache Size" value="4 x 32 KBytes" />
+				<entry title="L1 Instructions Cache Size" value="4 x 32 KBytes" />
+				<entry title="L2 Unified Cache Size" value="4 x 256 KBytes" />
+				<entry title="L3 Unified Cache Size" value="6144 KBytes" />
+			</section>
+			<section title="Cores">
+				<section title="Core 0">
+					<entry title="Core Speed" value="3999.0 MHz" />
+					<entry title="Multiplier" value="x 40.0" />
+					<entry title="Bus Speed" value="100.0 MHz" />
+					<entry title="Temperature" value="62 °C" />
+					<entry title="Threads" value="APIC ID: 0" />
+				</section>
+				<section title="Core 1">
+					<entry title="Core Speed" value="3999.0 MHz" />
+					<entry title="Multiplier" value="x 40.0" />
+					<entry title="Bus Speed" value="100.0 MHz" />
+					<entry title="Temperature" value="58 °C" />
+					<entry title="Threads" value="APIC ID: 2" />
+				</section>
+				<section title="Core 2">
+					<entry title="Core Speed" value="3999.0 MHz" />
+					<entry title="Multiplier" value="x 40.0" />
+					<entry title="Bus Speed" value="100.0 MHz" />
+					<entry title="Temperature" value="61 °C" />
+					<entry title="Threads" value="APIC ID: 4" />
+				</section>
+				<section title="Core 3">
+					<entry title="Core Speed" value="3999.0 MHz" />
+					<entry title="Multiplier" value="x 40.0" />
+					<entry title="Bus Speed" value="100.0 MHz" />
+					<entry title="Temperature" value="63 °C" />
+					<entry title="Threads" value="APIC ID: 6" />
+				</section>
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="RAM" id="3">
+		<section title="Memory slots">
+			<entry title="Total memory slots" value="4" />
+			<entry title="Used memory slots" value="1" />
+			<entry title="Free memory slots" value="3" />
+		</section>
+		<section title="Memory">
+			<entry title="Type" value="DDR4" />
+			<entry title="Size" value="4096 MBytes" />
+			<entry title="Channels #" value="Single" />
+			<entry title="DRAM Frequency" value="1199.7 MHz" />
+			<entry title="CAS# Latency (CL)" value="19 clocks" />
+			<entry title="RAS# to CAS# Delay (tRCD)" value="19 clocks" />
+			<entry title="RAS# Precharge (tRP)" value="19 clocks" />
+			<entry title="Cycle Time (tRAS)" value="43 clocks" />
+			<entry title="Command Rate (CR)" value="2T" />
+		</section>
+		<section title="Physical Memory">
+			<entry title="Memory Usage" value="96 %" />
+			<entry title="Total Physical" value="2.94 GB" />
+			<entry title="Available Physical" value="118 MB" />
+			<entry title="Total Virtual" value="6.56 GB" />
+			<entry title="Available Virtual" value="3.11 GB" />
+		</section>
+		<section title="SPD">
+			<entry title="Number Of SPD Modules" value="1" />
+			<section title="Slot #1">
+				<entry title="Type" value="DDR4" />
+				<entry title="Size" value="4096 MBytes" />
+				<entry title="Manufacturer" value="Transcend Information" />
+				<entry title="Max Bandwidth" value="DDR4-2666 (1333 MHz)" />
+				<entry title="Part Number" value="JM2666HLD-4G" />
+				<entry title="Serial Number" value="00006509" />
+				<entry title="Week/year" value="07 / 20" />
+				<section title="Timing table">
+					<section title="JEDEC #1">
+						<entry title="Frequency" value="633.3 MHz" />
+						<entry title="CAS# Latency" value="9.0" />
+						<entry title="RAS# To CAS#" value="10" />
+						<entry title="RAS# Precharge" value="10" />
+						<entry title="tRAS" value="21" />
+						<entry title="tRC" value="30" />
+						<entry title="Voltage" value="1.200 V" />
+					</section>
+					<section title="JEDEC #2">
+						<entry title="Frequency" value="700.0 MHz" />
+						<entry title="CAS# Latency" value="10.0" />
+						<entry title="RAS# To CAS#" value="10" />
+						<entry title="RAS# Precharge" value="10" />
+						<entry title="tRAS" value="23" />
+						<entry title="tRC" value="33" />
+						<entry title="Voltage" value="1.200 V" />
+					</section>
+					<section title="JEDEC #3">
+						<entry title="Frequency" value="766.7 MHz" />
+						<entry title="CAS# Latency" value="11.0" />
+						<entry title="RAS# To CAS#" value="11" />
+						<entry title="RAS# Precharge" value="11" />
+						<entry title="tRAS" value="25" />
+						<entry title="tRC" value="36" />
+						<entry title="Voltage" value="1.200 V" />
+					</section>
+					<section title="JEDEC #4">
+						<entry title="Frequency" value="833.3 MHz" />
+						<entry title="CAS# Latency" value="12.0" />
+						<entry title="RAS# To CAS#" value="12" />
+						<entry title="RAS# Precharge" value="12" />
+						<entry title="tRAS" value="27" />
+						<entry title="tRC" value="39" />
+						<entry title="Voltage" value="1.200 V" />
+					</section>
+					<section title="JEDEC #5">
+						<entry title="Frequency" value="900.0 MHz" />
+						<entry title="CAS# Latency" value="13.0" />
+						<entry title="RAS# To CAS#" value="13" />
+						<entry title="RAS# Precharge" value="13" />
+						<entry title="tRAS" value="29" />
+						<entry title="tRC" value="42" />
+						<entry title="Voltage" value="1.200 V" />
+					</section>
+					<section title="JEDEC #6">
+						<entry title="Frequency" value="966.7 MHz" />
+						<entry title="CAS# Latency" value="14.0" />
+						<entry title="RAS# To CAS#" value="14" />
+						<entry title="RAS# Precharge" value="14" />
+						<entry title="tRAS" value="31" />
+						<entry title="tRC" value="45" />
+						<entry title="Voltage" value="1.200 V" />
+					</section>
+					<section title="JEDEC #7">
+						<entry title="Frequency" value="1066.7 MHz" />
+						<entry title="CAS# Latency" value="15.0" />
+						<entry title="RAS# To CAS#" value="16" />
+						<entry title="RAS# Precharge" value="16" />
+						<entry title="tRAS" value="35" />
+						<entry title="tRC" value="50" />
+						<entry title="Voltage" value="1.200 V" />
+					</section>
+					<section title="JEDEC #8">
+						<entry title="Frequency" value="1133.3 MHz" />
+						<entry title="CAS# Latency" value="16.0" />
+						<entry title="RAS# To CAS#" value="17" />
+						<entry title="RAS# Precharge" value="17" />
+						<entry title="tRAS" value="37" />
+						<entry title="tRC" value="53" />
+						<entry title="Voltage" value="1.200 V" />
+					</section>
+					<section title="JEDEC #9">
+						<entry title="Frequency" value="1200.0 MHz" />
+						<entry title="CAS# Latency" value="17.0" />
+						<entry title="RAS# To CAS#" value="18" />
+						<entry title="RAS# Precharge" value="18" />
+						<entry title="tRAS" value="39" />
+						<entry title="tRC" value="56" />
+						<entry title="Voltage" value="1.200 V" />
+					</section>
+					<section title="JEDEC #10">
+						<entry title="Frequency" value="1266.7 MHz" />
+						<entry title="CAS# Latency" value="18.0" />
+						<entry title="RAS# To CAS#" value="19" />
+						<entry title="RAS# Precharge" value="19" />
+						<entry title="tRAS" value="41" />
+						<entry title="tRC" value="59" />
+						<entry title="Voltage" value="1.200 V" />
+					</section>
+					<section title="JEDEC #11">
+						<entry title="Frequency" value="1333.0 MHz" />
+						<entry title="CAS# Latency" value="19.0" />
+						<entry title="RAS# To CAS#" value="19" />
+						<entry title="RAS# Precharge" value="19" />
+						<entry title="tRAS" value="43" />
+						<entry title="tRC" value="62" />
+						<entry title="Voltage" value="1.200 V" />
+					</section>
+					<section title="JEDEC #12">
+						<entry title="Frequency" value="1333.0 MHz" />
+						<entry title="CAS# Latency" value="20.0" />
+						<entry title="RAS# To CAS#" value="19" />
+						<entry title="RAS# Precharge" value="19" />
+						<entry title="tRAS" value="43" />
+						<entry title="tRC" value="62" />
+						<entry title="Voltage" value="1.200 V" />
+					</section>
+				</section>
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="Motherboard" id="4">
+		<entry title="Manufacturer" value="Gigabyte Technology Co., Ltd." />
+		<entry title="Model" value="H310M S2P 2.0 (U3E1)" />
+		<entry title="Version" value="x.x" />
+		<entry title="Chipset Vendor" value="Intel" />
+		<entry title="Chipset Model" value="Coffee Lake" />
+		<entry title="Chipset Revision" value="08" />
+		<entry title="Southbridge Vendor" value="Intel" />
+		<entry title="Southbridge Model" value="H310" />
+		<entry title="Southbridge Revision" value="00" />
+		<entry title="System Temperature" value="17 °C" />
+		<section title="BIOS">
+			<entry title="Brand" value="American Megatrends Inc." />
+			<entry title="Version" value="F12" />
+			<entry title="Date" value="17-05-19" />
+		</section>
+		<section title="Voltage">
+			<entry title="CPU CORE" value="1.080 V" />
+			<entry title="MEMORY CONTROLLER" value="1.980 V" />
+			<entry title="VIN2" value="2.004 V" />
+			<entry title="VIN3" value="2.028 V" />
+			<entry title="VIN5" value="1.068 V" />
+			<entry title="VIN6" value="1.224 V" />
+			<entry title="VIN7" value="1.692 V" />
+			<entry title="VIN8" value="1.536 V" />
+			<entry title="VIN4" value="0.768 V" />
+		</section>
+		<section title="PCI Data">
+			<section title="Slot PCI">
+				<entry title="Slot Type" value="PCI" />
+				<entry title="Slot Usage" value="Available" />
+				<entry title="Data lanes" value="x16" />
+				<entry title="Slot Designation" value="PCI-Express" />
+				<entry title="Characteristics" value="3.3V, PME" />
+				<entry title="Slot Number" value="0" />
+			</section>
+			<section title="Slot PCI">
+				<entry title="Slot Type" value="PCI" />
+				<entry title="Slot Usage" value="In Use" />
+				<entry title="Data lanes" value="x1" />
+				<entry title="Slot Designation" value="PCI-Express 6" />
+				<entry title="Characteristics" value="3.3V, PME" />
+				<entry title="Slot Number" value="1" />
+			</section>
+			<section title="Slot PCI">
+				<entry title="Slot Type" value="PCI" />
+				<entry title="Slot Usage" value="In Use" />
+				<entry title="Data lanes" value="x1" />
+				<entry title="Slot Designation" value="PCI-Express 7" />
+				<entry title="Characteristics" value="3.3V, PME" />
+				<entry title="Slot Number" value="2" />
+			</section>
+			<section title="Slot PCI">
+				<entry title="Slot Type" value="PCI" />
+				<entry title="Slot Usage" value="Available" />
+				<entry title="Data lanes" value="x4" />
+				<entry title="Slot Designation" value="PCI-Express 8" />
+				<entry title="Characteristics" value="3.3V, PME" />
+				<entry title="Slot Number" value="3" />
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="Graphics" id="5">
+		<section title="Monitor">
+			<entry title="Name" value="VA2261 Series on Intel UHD Graphics 630" />
+			<entry title="Current Resolution" value="1920x1080 pixels" />
+			<entry title="Work Resolution" value="1920x1040 pixels" />
+			<entry title="State" value="Enabled, Primary" />
+			<entry title="Monitor Width" value="1920" />
+			<entry title="Monitor Height" value="1080" />
+			<entry title="Monitor BPP" value="32 bits per pixel" />
+			<entry title="Monitor Frequency" value="60 Hz" />
+			<entry title="Device" value="\\.\DISPLAY1\Monitor0" />
+		</section>
+		<section title="Intel UHD Graphics 630">
+			<entry title="Manufacturer" value="Intel" />
+			<entry title="Model" value="UHD Graphics 630" />
+			<entry title="Device ID" value="8086-3E91" />
+			<entry title="Subvendor" value="Gigabyte (1458)" />
+			<entry title="Current Performance Level" value="Level 0" />
+			<entry title="Driver version" value="26.20.100.7642" />
+			<section title="Count of performance levels : 1">
+				<entry title='Level 1 - &quot;Perf Level 0&quot;' value="" />
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="Storage" id="6">
+		<section title="Hard drives">
+			<section title="KingFast (SSD)">
+				<entry title="Heads" value="16" />
+				<entry title="Cylinders" value="15,566" />
+				<entry title="Tracks" value="3,969,330" />
+				<entry title="Sectors" value="250,067,790" />
+				<entry title="SATA type" value="SATA-III 6.0Gb/s" />
+				<entry title="Device type" value="Fixed" />
+				<entry title="Serial Number" value="12252224E3979" />
+				<entry title="Firmware Version Number" value="HT3C09B7" />
+				<entry title="LBA Size" value="48-bit LBA" />
+				<entry title="Power On Count" value="709 times" />
+				<entry title="Power On Time" value="119.2 days" />
+				<entry title="Speed" value="Not used (SSD Drive)" />
+				<entry title="Features" value="S.M.A.R.T., NCQ, TRIM, SSD" />
+				<entry title="Max. Transfer Mode" value="SATA III 6.0Gb/s" />
+				<entry title="Used Transfer Mode" value="SATA III 6.0Gb/s" />
+				<entry title="Interface" value="SATA" />
+				<entry title="Capacity" value="119 GB" />
+				<entry title="Real size" value="128,035,676,160 bytes" />
+				<entry title="RAID Type" value="None" />
+				<section title="S.M.A.R.T">
+					<entry title="Status" value="Good" />
+					<entry title="Temperature" value="45 °C" />
+					<entry title="Temperature Range" value="OK (less than 50 °C)" />
+					<section title="S.M.A.R.T attributes">
+						<section title="01">
+							<entry title="Attribute name" value="Read Error Rate" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="05">
+							<entry title="Attribute name" value="Reallocated Sectors Count" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="09">
+							<entry title="Attribute name" value="Power-On Hours (POH)" />
+							<entry title="Real value" value="119d 5h" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="0000000B2D" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="0C">
+							<entry title="Attribute name" value="Device Power Cycle Count" />
+							<entry title="Real value" value="709" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="00000002C5" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="A0">
+							<entry title="Attribute name" value="Uncorrectable Sector Count when Read/Write" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="A1">
+							<entry title="Attribute name" value="Number of Valid Spare Block" />
+							<entry title="Real value" value="11,364" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="0000002C64" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="A3">
+							<entry title="Attribute name" value="Number of Initial Invalid Block" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="A4">
+							<entry title="Attribute name" value="Total Erase Count" />
+							<entry title="Real value" value="106" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="000000006A" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="A5">
+							<entry title="Attribute name" value="Maximum Erase Count" />
+							<entry title="Real value" value="165" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="00000000A5" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="A6">
+							<entry title="Attribute name" value="Minimum Erase Count" />
+							<entry title="Real value" value="15" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="000000000F" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="A7">
+							<entry title="Attribute name" value="Average Erase Count" />
+							<entry title="Real value" value="93" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="000000005D" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="AF">
+							<entry title="Attribute name" value="Program Fail Count (Chip)" />
+							<entry title="Real value" value="0" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="0000000000" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="B0">
+							<entry title="Attribute name" value="Erase Fail Count" />
+							<entry title="Real value" value="459,687" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="00000703A7" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="B1">
+							<entry title="Attribute name" value="Wear Leveling Count" />
+							<entry title="Real value" value="20,107,235" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="000132CFE3" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="B2">
+							<entry title="Attribute name" value="Unexpected Power Loss" />
+							<entry title="Real value" value="1" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="0000000001" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="C0">
+							<entry title="Attribute name" value="Power-off Retract Count" />
+							<entry title="Real value" value="236" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="00000000EC" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="C2">
+							<entry title="Attribute name" value="Temperature" />
+							<entry title="Real value" value="45 °C" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="000000002D" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="E8">
+							<entry title="Attribute name" value="Endurance Remaining" />
+							<entry title="Real value" value="100" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="0000000064" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="F1">
+							<entry title="Attribute name" value="Total LBAs Written" />
+							<entry title="Real value" value="55,747" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="000000D9C3" />
+							<entry title="Status" value="Good" />
+						</section>
+						<section title="F2">
+							<entry title="Attribute name" value="Total LBAs Read" />
+							<entry title="Real value" value="150,789" />
+							<entry title="Current" value="100" />
+							<entry title="Worst" value="100" />
+							<entry title="Threshold" value="50" />
+							<entry title="Raw Value" value="0000024D05" />
+							<entry title="Status" value="Good" />
+						</section>
+					</section>
+				</section>
+				<section title="Partition 0">
+					<entry title="Partition ID" value="Disk #0, Partition #0" />
+					<entry title="File System" value="FAT32" />
+					<entry title="Volume Serial Number" value="7AD6A61E" />
+					<entry title="Size" value="96 MB" />
+					<entry title="Used Space" value="28 MB (29%)" />
+					<entry title="Free Space" value="68 MB (71%)" />
+				</section>
+				<section title="Partition 1">
+					<entry title="Partition ID" value="Disk #0, Partition #1" />
+					<entry title="Disk Letter" value="C:" />
+					<entry title="File System" value="NTFS" />
+					<entry title="Volume Serial Number" value="A6D865CE" />
+					<entry title="Size" value="118 GB" />
+					<entry title="Used Space" value="57 GB (48%)" />
+					<entry title="Free Space" value="61 GB (52%)" />
+				</section>
+				<section title="Partition 2">
+					<entry title="Partition ID" value="Disk #0, Partition #2" />
+					<entry title="File System" value="NTFS" />
+					<entry title="Volume Serial Number" value="34A0BD05" />
+					<entry title="Size" value="521 MB" />
+					<entry title="Used Space" value="437 MB (83%)" />
+					<entry title="Free Space" value="84 MB (17%)" />
+				</section>
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="Optical Drives" id="7">
+		<entry title="No optical disk drives detected" value="" />
+	</mainsection>
+	<mainsection title="Audio" id="8">
+		<section title="Sound Cards">
+			<entry title="Intel Display Audio" value="" />
+			<entry title="Realtek High Definition Audio" value="" />
+		</section>
+		<section title="Speaker Configuration">
+			<entry title="Speaker type" value="Stereo" />
+		</section>
+		<section title="Speaker Configuration">
+			<entry title="Speaker type" value="Stereo" />
+		</section>
+		<section title="Speaker Configuration">
+			<entry title="Speaker type" value="Stereo" />
+		</section>
+	</mainsection>
+	<mainsection title="Peripherals" id="9">
+		<section title="HID Keyboard Device">
+			<entry title="Device Kind" value="Keyboard" />
+			<entry title="Device Name" value="HID Keyboard Device" />
+			<entry title="Vendor" value="Logitech" />
+			<entry title="Location" value="USB Input Device" />
+			<section title="Driver">
+				<entry title="Date" value="6-21-2006" />
+				<entry title="Version" value="10.0.19041.1" />
+				<entry title="File" value="C:\Windows\system32\DRIVERS\kbdhid.sys" />
+				<entry title="File" value="C:\Windows\system32\DRIVERS\kbdclass.sys" />
+			</section>
+		</section>
+		<section title="HID-compliant Optical Wheel Mouse">
+			<entry title="Device Kind" value="Mouse" />
+			<entry title="Device Name" value="HID-compliant Optical Wheel Mouse" />
+			<entry title="Vendor" value="Logitech" />
+			<entry title="Location" value="USB Input Device" />
+			<section title="Driver">
+				<entry title="Date" value="4-3-2018" />
+				<entry title="Version" value="5.92.28.0" />
+				<entry title="File" value="C:\Windows\system32\DRIVERS\LHidFilt.Sys" />
+				<entry title="File" value="C:\Windows\system32\DRIVERS\LMouFilt.Sys" />
+				<entry title="File" value="C:\Windows\system32\DRIVERS\mouhid.sys" />
+				<entry title="File" value="C:\Windows\system32\DRIVERS\mouclass.sys" />
+				<entry title="File" value="C:\Windows\system32\LkmdfCoInst.dll" />
+				<entry title="File" value="C:\Windows\system32\LMouFiltCoInst.dll" />
+			</section>
+		</section>
+		<section title="EPSON L130 Series">
+			<entry title="Device Kind" value="Printer" />
+			<entry title="Device Name" value="EPSON L130 Series" />
+			<entry title="Vendor" value="EPSON" />
+			<entry title="Location" value="USB Printing Support" />
+			<section title="Driver">
+				<entry title="Date" value="10-9-2025" />
+				<entry title="Version" value="2.60.0.0" />
+				<entry title="File" value="C:\Windows\system32\E_GCINST.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\drivers\color\Epson IJ Printer 07.icc" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YMAIN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDSPN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJBCN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUMRN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YB301N6E.BIN" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YCONN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YAUDN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YREDN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_WATO46.EXE" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YTSN6E.EXE" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YTSN6E.DAT" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YVIFN6E.VIF" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUICN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUI1N6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIPN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TCXN6A.CFX" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TCXN6E.CFX" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TCXN6E.USX" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TCXN6E.DCX" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TCF0N6E.DEV" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YGRCN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YPRUN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YPREN6E.EXE" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YLMWN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHIN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TPLWN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YPLWN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJACN6E.EXE" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YBILN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\EPSET32.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\EPSET64.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\EPDI2X86.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\EPDI2X64.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YHM0N6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YMW0N6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YHT0N6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YSR0N6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YHUTN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YHUTN6E.EXE" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YINSN6E.EXE" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YINSN6E.DAT" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YINSN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YARNN6E.EXE" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASKN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YAPRN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YATIN6E.EXE" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YBCSN6E.EXE" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YAIFN6E.DAT" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YGEPN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASON6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_S60RPB.EXE" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YAUTN6E.UDC" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YLGRN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TBA7N6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YBA7N6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TBL6N6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YBL6N6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TBIDN6E.LMD" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TBEWN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YBEWN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TERSN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YERSN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\ENAGENT.EXE" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\ENSETAG6.DLL" />
+				<entry title="File" value="C:\Windows\system32\E_YLMBN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\E_YD4BN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUBN6E.EXE" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUWN6E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YVIFN6E.ESI" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YLC1N6E.XML" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0401.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0401.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0401.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0401.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0401.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0401.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0401.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0401.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0401.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0402.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0402.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0402.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0402.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0402.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0402.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0402.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0402.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0402.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0403.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0403.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0403.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0403.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0403.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0403.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0403.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0403.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0403.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0404.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0404.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0404.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0404.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0404.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0404.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0404.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0404.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0404.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0405.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0405.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0405.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0405.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0405.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0405.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0405.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0405.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0405.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0406.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0406.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0406.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0406.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0406.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0406.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0406.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0406.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0406.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0407.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0407.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0407.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0407.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0407.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0407.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0407.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0407.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0407.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0408.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0408.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0408.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0408.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0408.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0408.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0408.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0408.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0408.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.040B.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.040B.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.040B.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.040B.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.040B.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.040B.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.040B.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.040B.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.040B.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.040C.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.040C.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.040C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.040C.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.040C.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.040C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.040C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.040C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.040C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.040D.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.040D.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.040D.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.040D.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.040D.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.040D.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.040D.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.040D.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.040D.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.040E.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.040E.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.040E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.040E.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.040E.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.040E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.040E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.040E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.040E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0410.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0410.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0410.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0410.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0410.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0410.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0410.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0410.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0410.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0411.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0411.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0411.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0411.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0411.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0411.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0411.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0411.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0411.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0412.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0412.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0412.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0412.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0412.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0412.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0412.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0412.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0412.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0413.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0413.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0413.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0413.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0413.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0413.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0413.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0413.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0413.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.041A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.041A.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.041A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.041A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.041A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.041A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.041A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.041A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.041A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0421.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0421.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0421.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0421.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0421.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0421.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0421.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0421.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0421.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0423.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0423.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0423.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0423.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0423.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0423.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0423.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0423.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0423.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0425.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0425.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0425.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0425.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0425.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0425.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0425.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0425.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0425.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.042C.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.042C.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.042C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.042C.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.042C.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.042C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.042C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.042C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.042C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0439.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0439.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0439.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0439.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0439.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0439.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0439.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0439.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0439.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.043F.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.043F.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.043F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.043F.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.043F.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.043F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.043F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.043F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.043F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0441.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0441.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0441.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0441.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0441.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0441.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0441.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0441.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0441.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0804.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0804.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0804.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0804.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0804.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0804.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0804.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0804.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0804.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0C0C.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0C0C.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0C0C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0C0C.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0C0C.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0C0C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0C0C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0C0C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0C0C.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YLC2N6E.XML" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.040A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.040A.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.040A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.040A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.040A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.040A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.040A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.040A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.040A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0414.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0414.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0414.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0414.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0414.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0414.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0414.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0414.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0414.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0415.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0415.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0415.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0415.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0415.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0415.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0415.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0415.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0415.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0416.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0416.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0416.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0416.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0416.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0416.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0416.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0416.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0416.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0418.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0418.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0418.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0418.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0418.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0418.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0418.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0418.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0418.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0419.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0419.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0419.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0419.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0419.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0419.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0419.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0419.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0419.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.041B.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.041B.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.041B.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.041B.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.041B.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.041B.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.041B.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.041B.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.041B.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.041D.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.041D.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.041D.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.041D.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.041D.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.041D.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.041D.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.041D.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.041D.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.041E.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.041E.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.041E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.041E.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.041E.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.041E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.041E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.041E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.041E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.041F.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.041F.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.041F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.041F.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.041F.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.041F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.041F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.041F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.041F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0422.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0422.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0422.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0422.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0422.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0422.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0422.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0422.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0422.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0424.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0424.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0424.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0424.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0424.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0424.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0424.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0424.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0424.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0426.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0426.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0426.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0426.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0426.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0426.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0426.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0426.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0426.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0427.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0427.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0427.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0427.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0427.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0427.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0427.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0427.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0427.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0429.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0429.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0429.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0429.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0429.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0429.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0429.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0429.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0429.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.042A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.042A.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.042A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.042A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.042A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.042A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.042A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.042A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.042A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.042F.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.042F.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.042F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.042F.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.042F.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.042F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.042F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.042F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.042F.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.043E.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.043E.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.043E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.043E.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.043E.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.043E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.043E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.043E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.043E.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0442.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0442.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0442.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0442.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0442.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0442.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0442.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0442.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0442.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0443.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0443.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0443.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0443.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0443.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0443.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0443.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0443.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0443.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0450.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0450.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0450.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0450.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0450.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0450.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0450.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0450.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0450.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.080A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.080A.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.080A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.080A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.080A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.080A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.080A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.080A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.080A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.0816.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.0816.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.0816.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.0816.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.0816.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.0816.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.0816.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.0816.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.0816.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_TJAHN6E.081A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YALSN6E.081A.STR" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YASRN6E.081A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLMPN6E.081A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_THLPVN6E.081A.CHM" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YURN6E.081A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YUIRN6E.081A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YDHRN6E.081A.DLL" />
+				<entry title="File" value="C:\Windows\system32\spool\DRIVERS\x64\{E090C88F-81ED-495F-BADC-725052143682}\E_YJARN6E.081A.DLL" />
+			</section>
+		</section>
+		<section title="Printers">
+			<section title="EPSON L130 Series (Default Printer)">
+				<entry title="Share Name" value="EPSON L130 Series (Robin)" />
+				<entry title="Printer Port" value="USB002" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="360 * 360 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="EPSON L130 Series (v2.00)" />
+					<entry title="Driver Path" value="C:\Windows\system32\spool\DRIVERS\x64\3\E_YMAIN6E.DLL" />
+				</section>
+			</section>
+			<section title="Fax">
+				<entry title="Printer Port" value="SHRFAX:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="200 * 200 dpi Monochrome" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft Shared Fax Driver (v4.00)" />
+					<entry title="Driver Path" value="C:\Windows\system32\spool\DRIVERS\x64\3\FXSDRV.DLL" />
+				</section>
+			</section>
+			<section title="Microsoft Print to PDF">
+				<entry title="Printer Port" value="PORTPROMPT:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft Print To PDF (v6.03)" />
+					<entry title="Driver Path" value="C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+			<section title="Microsoft XPS Document Writer">
+				<entry title="Printer Port" value="PORTPROMPT:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft XPS Document Writer v4 (v6.03)" />
+					<entry title="Driver Path" value="C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+			<section title="Nitro PDF Creator">
+				<entry title="Printer Port" value="Nitro PDF 13 Port:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Nitro PDF Driver 13 (v6.03)" />
+					<entry title="Driver Path" value="C:\Windows\system32\spool\DRIVERS\x64\3\PSCRIPT5.DLL" />
+				</section>
+			</section>
+			<section title="OneNote (Desktop)">
+				<entry title="Printer Port" value="nul:" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="600 * 600 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Send to Microsoft OneNote 16 Driver (v6.03)" />
+					<entry title="Driver Path" value="C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+			<section title="OneNote for Windows 10">
+				<entry title="Printer Port" value="Microsoft.Office.OneNote_16001.14326.22594.0_x64__8wekyb3d8bbwe_microsoft.onenoteim_S-1-5-21-4065637627-2181112361-2987483523-1001" />
+				<entry title="Print Processor" value="winprint" />
+				<entry title="Availability" value="Always" />
+				<entry title="Priority" value="1" />
+				<entry title="Duplex" value="None" />
+				<entry title="Print Quality" value="300 * 300 dpi Color" />
+				<entry title="Status" value="Unknown" />
+				<section title="Driver">
+					<entry title="Driver Name" value="Microsoft Software Printer Driver (v6.03)" />
+					<entry title="Driver Path" value="C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_amd64_20ea026aadec8898\Amd64\mxdwdrv.dll" />
+				</section>
+			</section>
+		</section>
+	</mainsection>
+	<mainsection title="Network" id="10">
+		<entry title="You are connected to the internet" value="" />
+		<entry title="Connected through" value="Realtek Gaming GbE Family Controller" />
+		<entry title="IP Address" value="192.168.55.65" />
+		<entry title="Subnet mask" value="255.255.255.0" />
+		<entry title="Gateway server" value="192.168.55.1" />
+		<entry title="Preferred DNS server" value="1.1.1.1" />
+		<entry title="Alternate DNS server" value="8.8.8.8" />
+		<entry title="DHCP" value="Disabled" />
+		<entry title="Adapter Type" value="Ethernet" />
+		<entry title="NetBIOS over TCP/IP" value="Enabled via DHCP" />
+		<entry title="NETBIOS Node Type" value="Hybrid node" />
+		<entry title="Link Speed" value="185.9 KBps" />
+		<section title="Computer Name">
+			<entry title="NetBIOS Name" value="ROBIN-QS" />
+			<entry title="DNS Name" value="ROBIN-QS" />
+			<entry title="Membership" value="Part of workgroup" />
+			<entry title="Workgroup" value="WORKGROUP" />
+		</section>
+		<section title="Remote Desktop">
+			<entry title="Disabled" value="" />
+			<section title="Console">
+				<entry title="State" value="Active" />
+				<entry title="Domain" value="ROBIN-QS" />
+			</section>
+		</section>
+		<section title="WinInet Info">
+			<entry value="LAN Connection" />
+			<entry value="Local system uses a local area network to connect to the Internet" />
+			<entry value="Local system has RAS to connect to the Internet" />
+		</section>
+		<section title="Wi-Fi Info">
+			<entry value="Wi-Fi not enabled" />
+		</section>
+		<section title="WinHTTPInfo">
+			<entry title="WinHTTPSessionProxyType" value="No proxy" />
+			<entry title="Session Proxy" value="" />
+			<entry title="Session Proxy Bypass" value="" />
+			<entry title="Connect Retries" value="5" />
+			<entry title="Connect Timeout (ms)" value="60,000" />
+			<entry title="HTTP Version" value="HTTP 1.1" />
+			<entry title="Max Connects Per 1.0 Servers" value="INFINITE" />
+			<entry title="Max Connects Per Servers" value="INFINITE" />
+			<entry title="Max HTTP automatic redirects" value="10" />
+			<entry title="Max HTTP status continue" value="10" />
+			<entry title="Send Timeout (ms)" value="30,000" />
+			<entry title="IEProxy Auto Detect" value="Yes" />
+			<entry title="IEProxy Auto Config" value="" />
+			<entry title="IEProxy" value="" />
+			<entry title="IEProxy Bypass" value="" />
+			<entry title="Default Proxy Config Access Type" value="No proxy" />
+			<entry title="Default Config Proxy" value="" />
+			<entry title="Default Config Proxy Bypass" value="" />
+		</section>
+		<section title="Sharing and Discovery">
+			<entry title="Network Discovery" value="Enabled" />
+			<entry title="File and Printer Sharing" value="Enabled" />
+			<entry title="File and printer sharing service" value="Enabled" />
+			<entry title="Simple File Sharing" value="Enabled" />
+			<entry title="Administrative Shares" value="Enabled" />
+			<entry title="Network access: Sharing and security model for local accounts" value="Classic - local users authenticate as themselves" />
+		</section>
+		<section title="Adapters List">
+			<section title="Enabled">
+				<section title="Realtek Gaming GbE Family Controller">
+					<entry title="Connection Name" value="Ethernet" />
+					<entry title="NetBIOS over TCPIP" value="Yes" />
+					<entry title="DHCP enabled" value="No" />
+					<entry title="MAC Address" value="B4-2E-99-74-F1-A1" />
+					<entry title="IP Address" value="192.168.55.65" />
+					<entry title="Subnet mask" value="255.255.255.0" />
+					<entry title="Gateway server" value="192.168.55.1" />
+					<entry title="DNS Server" value="1.1.1.1" />
+					<entry value="8.8.8.8" />
+				</section>
+			</section>
+		</section>
+		<section title="Network Shares">
+			<entry title="EPSON L130 Series (Robin)" value="EPSON L130 Series,LocalsplOnly" />
+		</section>
+		<section title="Current TCP Connections">
+			<section title="C:\Program Files (x86)\Epson Software\Event Manager\EEventManager.exe (9684)">
+				<entry title="Local 0.0.0.0:2968" value="LISTEN" />
+			</section>
+			<section title="C:\Program Files (x86)\Microsoft\Copilot\Application\copilotapp.exe (9116)">
+				<entry title="Local 192.168.55.65:49757" value="FIN-WAIT-2 Remote 20.184.175.14:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49754" value="FIN-WAIT-2 Remote 20.184.175.14:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49772" value="ESTABLISHED Remote 13.89.179.15:443 (HTTPS)" />
+			</section>
+			<section title="C:\Program Files (x86)\Microsoft\Copilot\Application\undocked_copilot\copilotapphost.exe (11208)">
+				<entry title="Local 192.168.55.65:49779" value="ESTABLISHED Remote 74.151.238.135:443 (HTTPS)" />
+			</section>
+			<section title="C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe (8300)">
+				<entry title="Local 192.168.55.65:49745" value="FIN-WAIT-2 Remote 150.171.27.11:443 (HTTPS)" />
+			</section>
+			<section title="C:\Program Files\Microsoft OneDrive\OneDrive.exe (3584)">
+				<entry title="Local 192.168.55.65:49735" value="ESTABLISHED Remote 150.171.110.84:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49736" value="ESTABLISHED Remote 2.17.106.68:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49738" value="ESTABLISHED Remote 20.42.65.92:443 (HTTPS)" />
+			</section>
+			<section title="C:\Program Files\Speccy\Speccy64.exe (6740)">
+				<entry title="Local 192.168.55.65:49781" value="SYN-SENT Remote 2.17.106.78:80 (HTTP)" />
+			</section>
+			<section title="C:\Windows\explorer.exe (4380)">
+				<entry title="Local 192.168.55.65:49709" value="ESTABLISHED Remote 150.171.27.12:443 (HTTPS)" />
+			</section>
+			<section title="C:\Windows\System32\backgroundTaskHost.exe (6768)">
+				<entry title="Local 192.168.55.65:49720" value="ESTABLISHED Remote 150.171.27.12:443 (HTTPS)" />
+			</section>
+			<section title="C:\Windows\System32\smartscreen.exe (7808)">
+				<entry title="Local 192.168.55.65:49734" value="ESTABLISHED Remote 52.140.232.67:443 (HTTPS)" />
+			</section>
+			<section title="C:\Windows\System32\svchost.exe (4732)">
+				<entry title="Local 192.168.55.65:49707" value="ESTABLISHED Remote 104.69.175.173:80 (HTTP)" />
+				<entry title="Local 192.168.55.65:49706" value="ESTABLISHED Remote 23.207.192.55:443 (HTTPS)" />
+			</section>
+			<section title="C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe (7096)">
+				<entry title="Local 192.168.55.65:49724" value="ESTABLISHED Remote 125.56.219.26:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49722" value="ESTABLISHED Remote 23.199.66.26:443 (HTTPS)" />
+			</section>
+			<section title="C:\Windows\SystemApps\Microsoft.Windows.Search_cw5n1h2txyewy\SearchApp.exe (6292)">
+				<entry title="Local 192.168.55.65:49712" value="ESTABLISHED Remote 104.86.188.195:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49714" value="ESTABLISHED Remote 204.79.197.222:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49715" value="ESTABLISHED Remote 4.150.240.254:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49716" value="ESTABLISHED Remote 4.150.240.10:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49718" value="CLOSE-WAIT Remote 40.90.65.226:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49780" value="SYN-SENT Remote 13.107.4.254:443 (HTTPS)" />
+			</section>
+			<section title="dasHost.exe (2908)">
+				<entry title="Local 192.168.55.65:49672" value="ESTABLISHED Remote 192.168.55.206:80 (HTTP)" />
+				<entry title="Local 192.168.55.65:49689" value="ESTABLISHED Remote 192.168.55.204:80 (HTTP)" />
+			</section>
+			<section title="lsass.exe (868)">
+				<entry title="Local 0.0.0.0:49664" value="LISTEN" />
+			</section>
+			<section title="OfficeClickToRun.exe (2916)">
+				<entry title="Local 192.168.55.65:49708" value="ESTABLISHED Remote 51.132.193.108:443 (HTTPS)" />
+			</section>
+			<section title="rustdesk.exe (3664)">
+				<entry title="Local 192.168.55.65:49737" value="LISTEN" />
+				<entry title="Local 192.168.55.65:49737" value="ESTABLISHED Remote 192.168.55.253:64402" />
+				<entry title="Local 192.168.55.65:49775" value="ESTABLISHED Remote 192.168.55.253:21116" />
+				<entry title="Local 192.168.55.65:49758" value="ESTABLISHED Remote 192.168.55.253:21116" />
+			</section>
+			<section title="services.exe (832)">
+				<entry title="Local 0.0.0.0:49670" value="LISTEN" />
+			</section>
+			<section title="spoolsv.exe (2264)">
+				<entry title="Local 0.0.0.0:49668" value="LISTEN" />
+			</section>
+			<section title="svchost.exe (1156)">
+				<entry title="Local 0.0.0.0:49666" value="LISTEN" />
+			</section>
+			<section title="svchost.exe (1196)">
+				<entry title="Local 192.168.55.65:49710" value="ESTABLISHED Remote 40.126.35.84:443 (HTTPS)" />
+				<entry title="Local 0.0.0.0:49667" value="LISTEN" />
+				<entry title="Local 192.168.55.65:49705" value="ESTABLISHED Remote 4.213.25.241:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49711" value="ESTABLISHED Remote 40.126.35.84:443 (HTTPS)" />
+			</section>
+			<section title="svchost.exe (1268)">
+				<entry title="Local 0.0.0.0:5040" value="LISTEN" />
+			</section>
+			<section title="svchost.exe (784)">
+				<entry title="Local 0.0.0.0:135 (DCE)" value="LISTEN" />
+			</section>
+			<section title="System Process">
+				<entry title="Local 192.168.55.65:49684" value="TIME-WAIT Remote 192.168.55.74:5357" />
+				<entry title="Local 192.168.55.65:49732" value="TIME-WAIT Remote 192.168.55.253:21116" />
+				<entry title="Local 192.168.55.65:49769" value="TIME-WAIT Remote 104.18.18.203:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49766" value="TIME-WAIT Remote 8.8.8.8:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49756" value="TIME-WAIT Remote 150.171.28.11:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49755" value="TIME-WAIT Remote 20.184.175.14:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49751" value="TIME-WAIT Remote 150.171.27.11:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49750" value="TIME-WAIT Remote 135.149.173.69:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49748" value="TIME-WAIT Remote 150.171.27.11:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49770" value="TIME-WAIT Remote 13.89.179.15:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49774" value="TIME-WAIT Remote 150.171.27.11:443 (HTTPS)" />
+				<entry title="Local 127.0.0.1:49673" value="TIME-WAIT Remote 127.0.0.1:5357" />
+				<entry title="Local 192.168.55.65:49777" value="TIME-WAIT Remote 74.151.238.99:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49765" value="TIME-WAIT Remote 162.159.61.3:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49678" value="TIME-WAIT Remote 192.168.55.36:5357" />
+				<entry title="Local 192.168.55.65:49680" value="TIME-WAIT Remote 51.132.193.108:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49681" value="TIME-WAIT Remote 192.168.55.96:5357" />
+				<entry title="Local 192.168.55.65:49764" value="TIME-WAIT Remote 8.8.8.8:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49763" value="TIME-WAIT Remote 172.64.41.3:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49762" value="TIME-WAIT Remote 8.8.8.8:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49692" value="TIME-WAIT Remote 192.168.55.53:5357" />
+				<entry title="Local 192.168.55.65:49699" value="TIME-WAIT Remote 192.168.55.56:5357" />
+				<entry title="Local 192.168.55.65:49733" value="TIME-WAIT Remote 192.168.55.253:21116" />
+				<entry title="Local 192.168.55.65:49761" value="TIME-WAIT Remote 162.159.61.3:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49760" value="TIME-WAIT Remote 20.197.123.213:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49759" value="TIME-WAIT Remote 13.107.9.202:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49768" value="TIME-WAIT Remote 8.8.8.8:443 (HTTPS)" />
+				<entry title="Local 192.168.55.65:49744" value="TIME-WAIT Remote 150.171.28.11:80 (HTTP)" />
+			</section>
+			<section title="System Process">
+				<entry title="Local 0.0.0.0:445 (Windows shares)" value="LISTEN" />
+				<entry title="Local 0.0.0.0:5357" value="LISTEN" />
+				<entry title="Local 192.168.55.65:139 (NetBIOS session service)" value="LISTEN" />
+			</section>
+			<section title="UltraViewer_Service.exe (2656)">
+				<entry title="Local 192.168.55.65:49683" value="ESTABLISHED Remote 42.112.21.208:443 (HTTPS)" />
+			</section>
+			<section title="wininit.exe (716)">
+				<entry title="Local 0.0.0.0:49665" value="LISTEN" />
+			</section>
+		</section>
+	</mainsection>
+</speccydata>

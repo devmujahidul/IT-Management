@@ -3,6 +3,7 @@ import { IpAssignment, IpRange } from "../models/Network.js";
 import Employee from "../models/Employee.js";
 import { addressRangeDetails, cidrDetails, rangeAddresses } from "../utils/ip.js";
 import { requireAuth, requireRoles } from "../utils/auth.js";
+import { extractNetworkInfo } from "../services/speccyParser.js";
 
 const router = express.Router();
 router.use(requireAuth);
@@ -15,15 +16,21 @@ function normalizeIp(value) {
 router.get("/summary", async (_request, response, next) => {
   try {
     const [ranges, assignments] = await Promise.all([IpRange.find().lean(), IpAssignment.find().populate("employee", "employeeName employeeNumber").lean()]);
-    const employees = await Employee.find().select("employeeName employeeNumber department ipAddress macAddress networkInterfaces").lean();
-    await Promise.all(assignments.map((assignment) => assignment.employee
-      ? assignment.status !== "free"
-        ? Employee.findByIdAndUpdate(assignment.employee, { ipAddress: assignment.ipAddress, macAddress: assignment.macAddress || "" })
-        : Employee.findByIdAndUpdate(assignment.employee, { $unset: { ipAddress: "", macAddress: "" } })
-      : Promise.resolve()));
+    const employees = await Employee.find().select("employeeName employeeNumber department ipAddress macAddress networkInterfaces rawReport.sections").lean();
+    await Promise.all(assignments.map((assignment) => {
+      if (!assignment.employee) return Promise.resolve();
+      if (assignment.status === "free") {
+        return Employee.findByIdAndUpdate(assignment.employee, { $unset: { ipAddress: "", macAddress: "" } });
+      }
+      const update = {};
+      if (assignment.ipAddress) update.ipAddress = assignment.ipAddress;
+      if (assignment.macAddress) update.macAddress = assignment.macAddress;
+      return Object.keys(update).length ? Employee.findByIdAndUpdate(assignment.employee, { $set: update }) : Promise.resolve();
+    }));
     const capacity = ranges.reduce((sum, range) => sum + rangeAddresses(range).length, 0);
     const employeeNetworks = employees.map((employee) => {
-      const entries = employee.networkInterfaces || [];
+      const stored = employee.networkInterfaces || [];
+      const entries = stored.length ? stored : extractNetworkInfo(employee.rawReport?.sections).networkInterfaces;
       const find = (pattern, fallback = "") => entries.find((entry) => pattern.test(`${entry.name || ""} ${entry.value || ""}`))?.value || fallback;
       return {
         employee: employee._id,
@@ -123,7 +130,9 @@ router.post("/assignments", requireRoles("admin", "it_manager", "technician"), a
     }
     const assignment = await IpAssignment.create(request.body);
     if (assignment.employee) {
-      await Employee.findByIdAndUpdate(assignment.employee, { ipAddress: assignment.ipAddress, macAddress: assignment.macAddress || "" });
+      const update = { ipAddress: assignment.ipAddress };
+      if (assignment.macAddress) update.macAddress = assignment.macAddress;
+      await Employee.findByIdAndUpdate(assignment.employee, { $set: update });
     }
     response.status(201).json(assignment);
   } catch (error) { next(error); }
@@ -138,7 +147,9 @@ router.patch("/assignments/:id", requireRoles("admin", "it_manager", "technician
       await Employee.findByIdAndUpdate(previous.employee, { $unset: { ipAddress: "", macAddress: "" } });
     }
     if (assignment.employee && assignment.status !== "free") {
-      await Employee.findByIdAndUpdate(assignment.employee, { ipAddress: assignment.ipAddress, macAddress: assignment.macAddress || "" });
+      const update = { ipAddress: assignment.ipAddress };
+      if (assignment.macAddress) update.macAddress = assignment.macAddress;
+      await Employee.findByIdAndUpdate(assignment.employee, { $set: update });
     }
     response.json(assignment);
   } catch (error) { next(error); }
